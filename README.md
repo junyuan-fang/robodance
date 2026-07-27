@@ -1,2 +1,29 @@
-# robodance
-  ▎ Making 12 heterogeneous humanoid robots dance — from web dance videos to choreographed robot fleets, via monocular mocap and motion retargeting.
+# robodance 🤖🕺
+
+**Making 12 heterogeneous humanoid robots dance — from web dance videos to choreographed robot fleets, via monocular mocap and motion retargeting.**
+
+![12 humanoid robots dancing the Kemusan flashmob](media/teaser.gif)
+
+▶️ **[Watch the full video with music (35s, 1080p)](media/robot_dance_kemusan_flashmob.mp4)** — 12 different humanoid robots dancing 科目三 (Kemusan) in flashmob formation, with the original dance in picture-in-picture.
+
+## What is this?
+
+An end-to-end pipeline that turns a dance video from the internet into a synchronized multi-robot performance:
+
+```
+web dance video
+  → monocular human motion capture (SMPL)
+  → cross-morphology motion retargeting (12 humanoid robots, 18–31 DoF)
+  → whole-sequence trajectory optimization (GPU-batched)
+  → cinematic multi-robot rendering (MuJoCo)
+```
+
+The fleet includes Unitree G1 / H1 / H2, AgiBot X2, Tienkung, Booster T1, PND Adam, EngineAI PM01, Kuavo, Noetix N2, LimX Oli and more — each with its own morphology, all dancing the same choreography.
+
+## Notes
+
+- Videos are rendered kinematically in MuJoCo from retargeted trajectories.
+- Robot models belong to their respective vendors — get them from the official repos.
+- This is a showcase repository (not actively maintained).
+
+*More dances (APT, shuffle, Miku) coming soon.*
