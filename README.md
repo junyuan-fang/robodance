@@ -2,9 +2,11 @@
 
 **Making 12 heterogeneous humanoid robots dance — from web dance videos to choreographed robot fleets, via monocular mocap and motion retargeting.**
 
-![12 humanoid robots dancing the Kemusan flashmob](media/teaser.gif)
+https://github.com/junyuan-fang/robodance/raw/master/media/robot_dance_kemusan_flashmob.mp4
 
-▶️ **[Watch the full video with music (35s, 1080p)](media/robot_dance_kemusan_flashmob.mp4)** — 12 different humanoid robots dancing 科目三 (Kemusan) in flashmob formation, with the original dance in picture-in-picture.
+*12 different humanoid robots dancing 科目三 (Kemusan) in flashmob formation — 35s, 1080p, with the original dance in picture-in-picture. If the player above doesn't load, [click here](media/robot_dance_kemusan_flashmob.mp4).*
+
+![teaser](media/teaser.gif)
 
 ## What is this?
 
