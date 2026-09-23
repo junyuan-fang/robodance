@@ -1,0 +1,72 @@
+{
+ "dance": "dance1",
+ "preset": "no_collision",
+ "pkl_out": "/home/xinmiao/code/dancefleet/results/wp2_v1/g1_lafan_dance1_wp2_no_collision_20260721_131958.pkl",
+ "T": 3944,
+ "n_iters": 600,
+ "wall_time_s": 2.443021059036255,
+ "mean_track_err_mm": 19.597923755645752,
+ "max_track_err_mm": 234.7666174173355,
+ "jerk_q_before": 0.02549373358488083,
+ "jerk_q_after": 0.00010540465154917911,
+ "jerk_root_before": 4.1979801608249545e-05,
+ "jerk_root_after": 3.4474115295779484e-07,
+ "selfcoll_frames_before": 2357,
+ "selfcoll_frames_after": 2327,
+ "weights": {
+  "tracking": 30.0,
+  "smooth": 2000.0,
+  "selfcoll": 0.0,
+  "contact": 10.0,
+  "root_smooth": 100000.0,
+  "use_toe_contact": true,
+  "tracking_huber_delta": 0.0
+ },
+ "history_tail": [
+  {
+   "iter": 595,
+   "loss": 0.2673010230064392,
+   "track_rmse_m": 0.026221957057714462,
+   "smooth": 0.00010592975013423711,
+   "root_smooth": 3.4604988741193665e-07,
+   "selfcoll": 0.000402500998461619,
+   "contact": 2.088061773974914e-05
+  },
+  {
+   "iter": 596,
+   "loss": 0.26706841588020325,
+   "track_rmse_m": 0.026224730536341667,
+   "smooth": 0.00010582448885543272,
+   "root_smooth": 3.457886350588524e-07,
+   "selfcoll": 0.00040248717414215207,
+   "contact": 2.0850695364060812e-05
+  },
+  {
+   "iter": 597,
+   "loss": 0.26683565974235535,
+   "track_rmse_m": 0.026227502152323723,
+   "smooth": 0.00010571933671599254,
+   "root_smooth": 3.4552340366644785e-07,
+   "selfcoll": 0.0004024735535494983,
+   "contact": 2.0821062207687646e-05
+  },
+  {
+   "iter": 598,
+   "loss": 0.26660358905792236,
+   "track_rmse_m": 0.02623027376830578,
+   "smooth": 0.00010561431554378942,
+   "root_smooth": 3.4526203762652585e-07,
+   "selfcoll": 0.00040245964191854,
+   "contact": 2.0792102077393793e-05
+  },
+  {
+   "iter": 599,
+   "loss": 0.2663719952106476,
+   "track_rmse_m": 0.026233039796352386,
+   "smooth": 0.00010550942533882335,
+   "root_smooth": 3.450037127095129e-07,
+   "selfcoll": 0.0004024458467029035,
+   "contact": 2.076149030472152e-05
+  }
+ ]
+}

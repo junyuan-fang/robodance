@@ -1,0 +1,320 @@
+[
+  {
+    "seq": "walk1",
+    "variant": "baseline",
+    "fps": 30.0,
+    "T": 7840,
+    "torque": {
+      "contact_active_frame_frac": 0.005487493619193466,
+      "any_joint_violation_frac": 0.04058192955589587,
+      "upperbody_violation_frac": 0.04058192955589587,
+      "leg_violation_frac_CONTAMINATED": 0.0005104645227156713,
+      "upperbody_max_util_p95": 0.9460327999825062,
+      "worst_joints": [
+        [
+          "left_wrist_yaw_joint",
+          0.029351710056151097
+        ],
+        [
+          "right_wrist_yaw_joint",
+          0.011613067891781521
+        ],
+        [
+          "waist_roll_joint",
+          0.00408371618172537
+        ],
+        [
+          "left_shoulder_roll_joint",
+          0.003956100051046452
+        ],
+        [
+          "left_shoulder_pitch_joint",
+          0.0038284839203675345
+        ],
+        [
+          "left_elbow_joint",
+          0.0038284839203675345
+        ]
+      ]
+    },
+    "friction": {
+      "reqGRF_over_BW_p50": 0.9971775294472831,
+      "reqGRF_over_BW_p95": 1.309102602227363,
+      "unilaterality_violation_frac": 0.0,
+      "mu_req_p50": 0.17165849591764118,
+      "mu_req_p95": 0.434412277677668,
+      "friction_slip_frac": 0.009315977539561001,
+      "mu_floor": 0.6
+    },
+    "balance": {
+      "zmp_out_of_support_frac": 0.155014034192396,
+      "zmp_dist_out_p95_cm": 6.465721994268471,
+      "zmp_support_margin_m": 0.1
+    }
+  },
+  {
+    "seq": "walk1",
+    "variant": "optimized",
+    "fps": 30.0,
+    "T": 7840,
+    "torque": {
+      "contact_active_frame_frac": 0.0010209290454313426,
+      "any_joint_violation_frac": 0.11038795303726391,
+      "upperbody_violation_frac": 0.001403777437468096,
+      "leg_violation_frac_CONTAMINATED": 0.11000510464522716,
+      "upperbody_max_util_p95": 0.4944477053812889,
+      "worst_joints": [
+        [
+          "right_ankle_roll_joint",
+          0.06584992343032159
+        ],
+        [
+          "left_ankle_roll_joint",
+          0.04389994895354773
+        ],
+        [
+          "right_hip_pitch_joint",
+          0.0016590096988259315
+        ],
+        [
+          "right_ankle_pitch_joint",
+          0.001276161306789178
+        ],
+        [
+          "waist_pitch_joint",
+          0.0008933129147524247
+        ],
+        [
+          "right_hip_roll_joint",
+          0.0005104645227156713
+        ]
+      ]
+    },
+    "friction": {
+      "reqGRF_over_BW_p50": 0.9978422622392087,
+      "reqGRF_over_BW_p95": 1.209536885025823,
+      "unilaterality_violation_frac": 0.0005104645227156713,
+      "mu_req_p50": 0.14438925122873775,
+      "mu_req_p95": 0.41162117783000646,
+      "friction_slip_frac": 0.008555740007661856,
+      "mu_floor": 0.6
+    },
+    "balance": {
+      "zmp_out_of_support_frac": 0.09300842051543762,
+      "zmp_dist_out_p95_cm": 3.1215690117354105,
+      "zmp_support_margin_m": 0.1
+    }
+  },
+  {
+    "seq": "dance1",
+    "variant": "baseline",
+    "fps": 30.0,
+    "T": 3944,
+    "torque": {
+      "contact_active_frame_frac": 0.07563451776649746,
+      "any_joint_violation_frac": 0.6946700507614213,
+      "upperbody_violation_frac": 0.6936548223350254,
+      "leg_violation_frac_CONTAMINATED": 0.04010152284263959,
+      "upperbody_max_util_p95": 11.76903762159699,
+      "worst_joints": [
+        [
+          "right_wrist_yaw_joint",
+          0.4294416243654822
+        ],
+        [
+          "left_wrist_yaw_joint",
+          0.39695431472081216
+        ],
+        [
+          "left_wrist_pitch_joint",
+          0.22030456852791877
+        ],
+        [
+          "right_wrist_pitch_joint",
+          0.1802030456852792
+        ],
+        [
+          "waist_roll_joint",
+          0.10634517766497462
+        ],
+        [
+          "right_wrist_roll_joint",
+          0.10609137055837563
+        ]
+      ]
+    },
+    "friction": {
+      "reqGRF_over_BW_p50": 1.0020017145236535,
+      "reqGRF_over_BW_p95": 1.5721483432400323,
+      "unilaterality_violation_frac": 0.006598984771573604,
+      "mu_req_p50": 0.19225926209514865,
+      "mu_req_p95": 1.0020980178454537,
+      "friction_slip_frac": 0.11889542316543084,
+      "mu_floor": 0.6
+    },
+    "balance": {
+      "zmp_out_of_support_frac": 0.49746321664129883,
+      "zmp_dist_out_p95_cm": 153.82233298981177,
+      "zmp_support_margin_m": 0.1
+    }
+  },
+  {
+    "seq": "dance1",
+    "variant": "optimized",
+    "fps": 30.0,
+    "T": 3944,
+    "torque": {
+      "contact_active_frame_frac": 0.024619289340101522,
+      "any_joint_violation_frac": 0.3538071065989848,
+      "upperbody_violation_frac": 0.29796954314720814,
+      "leg_violation_frac_CONTAMINATED": 0.09974619289340102,
+      "upperbody_max_util_p95": 14.319594040353469,
+      "worst_joints": [
+        [
+          "left_wrist_yaw_joint",
+          0.11573604060913706
+        ],
+        [
+          "right_wrist_yaw_joint",
+          0.1017766497461929
+        ],
+        [
+          "waist_pitch_joint",
+          0.0715736040609137
+        ],
+        [
+          "left_shoulder_yaw_joint",
+          0.06015228426395939
+        ],
+        [
+          "right_ankle_roll_joint",
+          0.05939086294416244
+        ],
+        [
+          "waist_roll_joint",
+          0.03553299492385787
+        ]
+      ]
+    },
+    "friction": {
+      "reqGRF_over_BW_p50": 0.9998415269522626,
+      "reqGRF_over_BW_p95": 1.3555314784456105,
+      "unilaterality_violation_frac": 0.0015228426395939086,
+      "mu_req_p50": 0.15826008837592664,
+      "mu_req_p95": 0.5631716501638624,
+      "friction_slip_frac": 0.04296974319857615,
+      "mu_floor": 0.6
+    },
+    "balance": {
+      "zmp_out_of_support_frac": 0.358701166920345,
+      "zmp_dist_out_p95_cm": 34.08697872291215,
+      "zmp_support_margin_m": 0.1
+    }
+  },
+  {
+    "seq": "fight1",
+    "variant": "baseline",
+    "fps": 30.0,
+    "T": 7347,
+    "torque": {
+      "contact_active_frame_frac": 0.027781560670025875,
+      "any_joint_violation_frac": 0.15198147895955333,
+      "upperbody_violation_frac": 0.14871306005719734,
+      "leg_violation_frac_CONTAMINATED": 0.01729538335830042,
+      "upperbody_max_util_p95": 2.138130301012167,
+      "worst_joints": [
+        [
+          "right_wrist_yaw_joint",
+          0.07721639656816015
+        ],
+        [
+          "left_wrist_yaw_joint",
+          0.05147759771210677
+        ],
+        [
+          "right_wrist_pitch_joint",
+          0.030232874846792865
+        ],
+        [
+          "right_shoulder_yaw_joint",
+          0.026147351218847883
+        ],
+        [
+          "right_elbow_joint",
+          0.023423668800217894
+        ],
+        [
+          "left_wrist_pitch_joint",
+          0.023151300558354897
+        ]
+      ]
+    },
+    "friction": {
+      "reqGRF_over_BW_p50": 0.999121741683275,
+      "reqGRF_over_BW_p95": 1.7035408165944321,
+      "unilaterality_violation_frac": 0.005311180716328476,
+      "mu_req_p50": 0.19935821396707007,
+      "mu_req_p95": 0.7323154818033495,
+      "friction_slip_frac": 0.07922149122807018,
+      "mu_floor": 0.6
+    },
+    "balance": {
+      "zmp_out_of_support_frac": 0.3409121851599728,
+      "zmp_dist_out_p95_cm": 87.56987705420404,
+      "zmp_support_margin_m": 0.1
+    }
+  },
+  {
+    "seq": "fight1",
+    "variant": "optimized",
+    "fps": 30.0,
+    "T": 7347,
+    "torque": {
+      "contact_active_frame_frac": 0.01320985973035544,
+      "any_joint_violation_frac": 0.223069590085796,
+      "upperbody_violation_frac": 0.10486177311725453,
+      "leg_violation_frac_CONTAMINATED": 0.14639793000136184,
+      "upperbody_max_util_p95": 6.16747668056822,
+      "worst_joints": [
+        [
+          "waist_pitch_joint",
+          0.08225520904262563
+        ],
+        [
+          "right_ankle_roll_joint",
+          0.07844205365654365
+        ],
+        [
+          "left_ankle_roll_joint",
+          0.05052430886558627
+        ],
+        [
+          "waist_roll_joint",
+          0.014707885060601934
+        ],
+        [
+          "right_hip_pitch_joint",
+          0.010077624948930955
+        ],
+        [
+          "left_hip_pitch_joint",
+          0.009532888465204958
+        ]
+      ]
+    },
+    "friction": {
+      "reqGRF_over_BW_p50": 1.001889727748649,
+      "reqGRF_over_BW_p95": 1.471989192919873,
+      "unilaterality_violation_frac": 0.0019065776930409914,
+      "mu_req_p50": 0.17391078540998,
+      "mu_req_p95": 0.5527702206823794,
+      "friction_slip_frac": 0.039328144203195414,
+      "mu_floor": 0.6
+    },
+    "balance": {
+      "zmp_out_of_support_frac": 0.22845473110959835,
+      "zmp_dist_out_p95_cm": 22.88667221527359,
+      "zmp_support_margin_m": 0.1
+    }
+  }
+]

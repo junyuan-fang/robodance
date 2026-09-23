@@ -1,0 +1,74 @@
+{
+ "robot": "unitree_h1",
+ "seq": "r_m2_hop",
+ "preset": "pareto_v0",
+ "pkl_out": "/home/xinmiao/code/dancefleet/curobo/../results/amass_v0/unitree_h1/unitree_h1_amass_r_m2_hop_pareto_v0_20260722_144414.pkl",
+ "reference_pkl": "/home/xinmiao/code/GMR/outputs/h1_amass_r_m2_hop.pkl",
+ "T": 135,
+ "n_iters": 600,
+ "wall_time_s": 1.9587244987487793,
+ "mean_track_err_mm": 12.490466795861721,
+ "max_track_err_mm": 96.58413380384445,
+ "jerk_q_before": 0.005379437003284693,
+ "jerk_q_after": 5.269632674753666e-05,
+ "jerk_root_before": 5.1948532927781343e-05,
+ "jerk_root_after": 1.4350598576129414e-06,
+ "selfcoll_frames_before": 2,
+ "selfcoll_frames_after": 0,
+ "weights": {
+  "tracking": 30.0,
+  "smooth": 100.0,
+  "selfcoll": 7.5,
+  "contact": 0.5,
+  "root_smooth": 100000.0,
+  "use_toe_contact": true,
+  "tracking_huber_delta": 0.0
+ },
+ "history_tail": [
+  {
+   "iter": 595,
+   "loss": 0.1565455198287964,
+   "track_rmse_m": 0.015520302578806877,
+   "smooth": 5.2776191296288744e-05,
+   "root_smooth": 1.4403744899027515e-06,
+   "selfcoll": 0.0,
+   "contact": 8.11870995676145e-06
+  },
+  {
+   "iter": 596,
+   "loss": 0.15644195675849915,
+   "track_rmse_m": 0.015524488873779774,
+   "smooth": 5.276017327560112e-05,
+   "root_smooth": 1.4393158380698878e-06,
+   "selfcoll": 0.0,
+   "contact": 8.126141437969636e-06
+  },
+  {
+   "iter": 597,
+   "loss": 0.1563376784324646,
+   "track_rmse_m": 0.01552868727594614,
+   "smooth": 5.274416980682872e-05,
+   "root_smooth": 1.43824991027941e-06,
+   "selfcoll": 0.0,
+   "contact": 8.135555617627688e-06
+  },
+  {
+   "iter": 598,
+   "loss": 0.15623317658901215,
+   "track_rmse_m": 0.015532872639596462,
+   "smooth": 5.272818452795036e-05,
+   "root_smooth": 1.4371818224390154e-06,
+   "selfcoll": 0.0,
+   "contact": 8.144043022184633e-06
+  },
+  {
+   "iter": 599,
+   "loss": 0.15612909197807312,
+   "track_rmse_m": 0.015537063591182232,
+   "smooth": 5.2712257456732914e-05,
+   "root_smooth": 1.4361179410116165e-06,
+   "selfcoll": 0.0,
+   "contact": 8.136133146763314e-06
+  }
+ ]
+}

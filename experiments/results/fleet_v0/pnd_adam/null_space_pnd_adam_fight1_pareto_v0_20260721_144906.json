@@ -1,0 +1,49 @@
+{
+ "robot": "pnd_adam",
+ "dof_actuated": 25,
+ "dof_total_incl_floating_base": 31,
+ "seq": "fight1",
+ "opt_pkl": "/home/xinmiao/code/dancefleet/results/fleet_v0/pnd_adam/pnd_adam_lafan_fight1_pareto_v0_20260721_144444.pkl",
+ "T": 7347,
+ "fd_verification": {
+  "max_abs_err_m": 0.00015279650688171387,
+  "n_frames_checked": 5,
+  "n_dofs_checked": 6,
+  "passed": true
+ },
+ "at_q_ik": {
+  "n_frames_total": 7347,
+  "n_frames_valid": 7347,
+  "ratio_mean": 0.8723249435424805,
+  "ratio_median": 0.9010700583457947,
+  "ratio_p10": 0.7275890111923218,
+  "ratio_p90": 0.9733893275260925,
+  "ratio_min": 0.27767911553382874,
+  "ratio_max": 0.9991358518600464,
+  "min_sval_mean": 0.06658504158258438,
+  "rank_deficient_frame_frac": 0.0,
+  "cond_mean": 41.478416442871094,
+  "high_cond_frame_frac": 0.0
+ },
+ "at_q_opt": {
+  "n_frames_total": 7347,
+  "n_frames_valid": 7347,
+  "ratio_mean": 0.8696044087409973,
+  "ratio_median": 0.8985577821731567,
+  "ratio_p10": 0.7257016897201538,
+  "ratio_p90": 0.9728098511695862,
+  "ratio_min": 0.23644086718559265,
+  "ratio_max": 0.9980615973472595,
+  "min_sval_mean": 0.06790117174386978,
+  "rank_deficient_frame_frac": 0.0,
+  "cond_mean": 41.18577194213867,
+  "high_cond_frame_frac": 0.0
+ },
+ "tool_frames_used_for_J": [
+  "pelvis",
+  "wristYawLeft",
+  "wristYawRight",
+  "toeLeft",
+  "toeRight"
+ ]
+}

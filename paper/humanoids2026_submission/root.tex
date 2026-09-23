@@ -1,0 +1,846 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% root.tex -- IEEE-RAS Humanoids 2026 submission (main track, double-anonymous).
+% Official RAS PaperPlaza template: ieeeconf.cls (letterpaper, 10pt, conference).
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\documentclass[letterpaper, 10pt, conference]{ieeeconf}
+\IEEEoverridecommandlockouts
+\overrideIEEEmargins
+
+\usepackage{cite}
+\usepackage{amsmath,amssymb}
+% ieeeconf.cls predefines \proof/\endproof; free them so amsthm can redefine.
+\let\proof\relax
+\let\endproof\relax
+\usepackage{amsthm}
+% ieeeconf expects Times (ptm); under the XeTeX engine that mapping is absent,
+% so load the Times-compatible newtx text+math fonts explicitly.
+\usepackage{newtxtext}
+\usepackage{newtxmath}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{url}
+\usepackage{xcolor}
+\usepackage{cuted} % full-width non-floating "strip" for the page-1 teaser
+
+\newtheorem{proposition}{Proposition}
+
+\title{\LARGE \bf Retargeting Artifacts Live in the Task Null Space:\\
+Why Kinematic Cleanup Is (Almost) Free}
+
+% Double-anonymous review: author block redacted for submission.
+% (Camera-ready author line is kept outside this file.)
+\author{Anonymous Author(s)}
+
+\begin{document}
+
+\maketitle
+
+\begin{strip}
+\centering
+\includegraphics[width=\textwidth]{figures/fig0_teaser}\\[3pt]
+\refstepcounter{figure}\label{fig:teaser}%
+\parbox{\textwidth}{\footnotesize \textbf{Fig.~\thefigure.}\quad
+Per-frame IK retargeting (B1) injects physical-consistency artifacts that our
+whole-sequence \emph{kinematic} optimizer removes (Unitree~G1, LAFAN1;
+rendered kinematically from the \emph{real} trajectories, no physics
+rollout). \textbf{Left} -- foot skate (\texttt{walk1}): a planted toe slides
+in the baseline (red ghost trail; drift RMS 2.7\,cm) and stays put for ours
+(green; 1.1\,cm). \textbf{Right} -- self-collision (\texttt{dance1}): the
+forearm interpenetrates the hip by up to 5.5\,cm (red circle); the same frame
+is collision-free for ours. All numbers are measured by the metric pipeline
+(Sec.~\ref{sec:baselines}).}
+\end{strip}
+
+\begin{abstract}
+Per-frame inverse kinematics (IK) is the dominant way to retarget human
+motion onto humanoid robots, but it solves every frame in isolation: on a
+12-robot, 10-sequence LAFAN1 benchmark it leaves feet sliding at up to
+84~cm/s during nominal ground contact, joint jerk above 1800~rad/s$^3$, and
+self-collision in up to 61\% of frames. This paper asks how much of that
+damage can be repaired \emph{without dynamics} -- and why the repair is so
+cheap. We optimize whole sequences at once, warm-starting from the IK
+solution and adding only smoothness, self-collision, and foot-contact
+costs; cuRobo's batched GPU kernels solve each clip in 1.5--2.6~s,
+30--155$\times$ faster than cuRobo's own native retargeter. A single weight
+setting, chosen once on three Unitree G1 sequences, transfers frozen across
+all ten LAFAN1 sequences (smoothness and self-collision improve on ten of
+ten, foot skate on nine), all twelve robots (18--31~DOF), and an
+out-of-distribution dataset (AMASS), and it matches or beats four baselines
+on every measured artifact axis. Our central result explains \emph{why}:
+80--93\% of the optimizer's correction lies in the null space of the
+tracking Jacobian, 0.16 above the floor a random correction of the same
+dimension achieves ($p\approx10^{-10}$) -- consistency cleanup barely
+competes with tracking, so it is nearly free. The same lens shows
+\emph{where kinematics ends}: against a kinodynamic oracle, the method
+already captures 59--95\% of achievable friction-cone feasibility
+(34--42\% of balance) on dynamic sequences, and the residual lies
+$\approx$98\% \emph{outside} the null space -- coupled to tracking,
+closable only by trading fidelity. One geometric quantity thus predicts
+both what kinematic cleanup gets for free and where dynamics is truly
+required.
+\end{abstract}
+
+\section{Introduction}
+
+Retargeting human motion-capture data onto a humanoid's own kinematic
+structure is the entry point for nearly every downstream application in
+this space -- imitation-learning datasets, whole-body
+teleoperation~\cite{h2o2024,omnih2o2024}, and choreographed demonstrations
+alike. The dominant tool is sequential per-frame IK, warm-started from the
+previous frame (as in GMR~\cite{gmr2026} and similar pipelines). It is fast
+and simple, but it solves every frame in isolation: no term in the
+objective ever sees the trajectory as a whole, so nothing can trade a
+millimeter of per-frame tracking for temporal smoothness, self-collision
+avoidance, or consistent foot contact. The damage is not cosmetic
+(Fig.~\ref{fig:teaser}): across 10 LAFAN1 sequences and our 12-robot
+fleet, per-frame IK leaves feet sliding at 46--84~cm/s during nominal
+ground contact on the most dynamic sequence, joint jerk beyond
+1000~rad/s$^3$ on dance sequences, and self-collision in up to 61\% of
+frames. Nor is the problem solved in practice: Unitree's own published
+LAFAN1$\to$G1 retarget (baseline B5), explicitly engineered against foot
+slip, still exhibits \emph{worse} foot skate than plain per-frame IK on
+all 9 comparable sequences.
+
+The natural fix is to optimize the whole sequence at once. Concurrent work
+agrees: SPARK~\cite{spark2026} formulates exactly such a trajectory
+optimization -- kinodynamically, with an inverse-dynamics stage -- but
+evaluates its constrained optimizer on a single robot
+(Sec.~\ref{sec:related}), and a kinodynamic pipeline needs actuator and
+inertia parameters that most budget humanoids in a large fleet simply do
+not have. We therefore study the \emph{purely kinematic} version of the
+problem: a whole-sequence optimizer that starts from the per-frame-IK
+solution and adds only smoothness, self-collision, and foot-contact costs,
+made fast by cuRobo's batched GPU kernels. A single weight setting, chosen
+once by a systematic sweep on three G1 sequences, transfers frozen to all
+ten LAFAN1 sequences, all twelve robots (18--31~DOF), and a second
+dataset.
+
+Our main contribution, however, is not the optimizer but an explanation of
+\emph{why} it works so well and \emph{where} it must stop. Both answers
+turn out to be one geometric quantity: the fraction of a correction that
+lies in the null space of the tracking Jacobian. The optimizer's
+consistency corrections concentrate there -- far beyond what a random
+correction of the same dimension would achieve -- so cleaning up artifacts
+barely competes with tracking at all: it is nearly free (Finding~1).
+Conversely, the dynamics-feasibility residual that a kinodynamic oracle
+still has to fix lies almost entirely \emph{outside} that null space
+(Finding~2): it cannot be removed without moving the tracked keypoints
+themselves. One quantity thus separates what kinematic cleanup gets for
+free from what fundamentally requires dynamics.
+
+This paper's contributions:
+\begin{enumerate}
+\item \textbf{A unifying null-space characterization}: the consistency
+  corrections exceed the derived random-correction floor
+  $\sqrt{(n-9)/(n+6)}$ on every robot (0.80--0.93 vs.\ 0.61--0.77; mean
+  excess $+0.16$, $p\approx10^{-10}$), replicated on a second dataset
+  (Finding~1), while the dynamics-feasibility residual is $\approx$98\%
+  tracking-coupled (Finding~2).
+\item \textbf{The kinematic ceiling}: a contact-model-free kinodynamic oracle
+  used as an upper bound, showing that on dynamic sequences the purely
+  kinematic method already captures 59--95\% of achievable friction-cone
+  feasibility (34--42\% of balance) for free, with the residual concentrated
+  at dynamic foot-plant / high-center-of-mass (CoM) transitions -- the precise
+  point at which dynamics stops being optional.
+\item \textbf{A systematically characterized Pareto frontier}: the trade-off
+  between tracking fidelity and physical-consistency artifacts, found via a
+  weight sweep rather than hand-tuning, resolving an apparent
+  sequence-dependence that turned out to be an over-regularization artifact.
+\item \textbf{A GPU-batched whole-clip optimizer}: cuRobo-accelerated
+  (tracking + smoothness + self-collision + contact, warm-started from
+  per-frame IK), converging in 1.5--2.6~s regardless of sequence length
+  (300--8194 frames), 30--155$\times$ faster than cuRobo's own native
+  per-frame retargeter, with full-constraint-set evaluation across all 12
+  robots (18--31~DOF) -- not just an upstream IK-calibration step as in prior
+  multi-robot tables.
+\end{enumerate}
+
+\section{Related Work}
+\label{sec:related}
+
+The closest prior work is \textbf{SPARK}~\cite{spark2026}, a two-stage
+pipeline: IK calibration, then a progressive
+kinematic$\to$inverse-dynamics$\to$kinodynamic trajectory optimization.
+Its constrained stage uses essentially the same four-term family we do --
+task-space tracking, an acceleration/torque smoothness regularizer,
+self-collision-avoidance constraints, and foot-contact constraints -- so
+the formulations overlap directly. The differences are in evaluation and
+analysis. SPARK's multi-robot table (5 robots) evaluates only the upstream
+IK-calibration step's per-body position error; every experiment exercising
+the actual constrained kinodynamic optimizer is demonstrated on Unitree G1
+only. SPARK also contains no GPU-batching or throughput framing, no
+Pareto-frontier characterization, and no null-space analysis of any kind
+(verified by full-text search, zero hits for all three terms). And being
+kinodynamic, it carries the actuator/inertia parameter burden noted in the
+introduction, which our purely kinematic formulation deliberately avoids.
+
+The remaining pipelines each lack a different ingredient of our study.
+\textbf{Zhang et al.}~\cite{kdmr2026} propose a two-stage
+kinematic-IK-then-dynamics-NLP pipeline, evaluated only on G1 against GMR
+and with \emph{no} self-collision term at all. \textbf{GMR}~\cite{gmr2026},
+the base tool our own pipeline builds on, is itself per-frame sequential
+IK: despite broad architectural robot support it is quantitatively
+evaluated on G1 only, with no self-collision term and no Pareto/null-space
+content. \textbf{Human2Humanoid}~\cite{human2humanoid2026}
+and \textbf{ReActor}~\cite{reactor2026} are different method families
+entirely -- CycleGAN-based learned retargeting and RL bilevel optimization,
+respectively -- evaluated on 1--2 robots quantitatively; NMR~\cite{nmr2026}
+likewise replaces optimization with a learned (CNN-Transformer) retargeting
+model.
+\textbf{cuRoboV2}~\cite{curobov2_2026} is a general-purpose GPU
+trajectory optimizer; its retargeting-specific section is single-robot
+per-frame local IK against a PyRoki baseline, not our dense whole-sequence
+formulation. None of these works combines GPU-batched throughput, a
+Pareto-frontier characterization, a null-space mechanism analysis, and
+full-constraint evaluation across more than 2--3 heterogeneous robot
+morphologies (Table~\ref{tab:related}) -- the four axes on which our
+contribution is jointly novel.
+
+\begin{table}[t]
+\centering
+\caption{Positioning against the closest prior work.}
+\label{tab:related}
+\resizebox{\columnwidth}{!}{%
+\small
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+Work & Full-constr. & Self- & Con- & GPU- & Pareto/ \\
+     & robots        & coll. & tact & batch& null-space \\
+\midrule
+SPARK~\cite{spark2026}       & 1 (G1) & yes & yes & no  & no \\
+Zhang et al.~\cite{kdmr2026} & 1 (G1) & \textbf{no} & yes & no  & no \\
+GMR~\cite{gmr2026}           & 1 (G1) & no  & no  & no  & no \\
+Human2Humanoid~\cite{human2humanoid2026} & 1 (G1) & n/a & n/a & no & no \\
+cuRoboV2~\cite{curobov2_2026}& 1, IK  & yes (gen.) & n/a & yes$^{*}$ & no \\
+cuRobo \texttt{MotionRetargeter} & n/a & via IK & no & no & no \\
+\textbf{Ours}                & \textbf{12} & yes & yes & \textbf{yes} & \textbf{yes} \\
+\bottomrule
+\end{tabular}}
+\vspace{2pt}
+{\footnotesize $^{*}$GPU-batched for general trajopt, not for the
+retargeting task itself.}
+\end{table}
+
+We compare directly against four baselines (Sec.~\ref{sec:baselines}): B1
+(GMR per-frame IK), B3 (Butterworth low-pass + foot-lock), B5 (Unitree's
+published LAFAN1$\to$G1 retarget), and B6 (cuRobo's own native
+\texttt{MotionRetargeter}~\cite{curobo2023}, the natural ``why not just use
+NVIDIA's own tool'' comparison); the non-sequential labels retain their
+designations from a larger internal baseline suite. No public SPARK code
+was found as of our survey, so it is discussed qualitatively.
+
+\section{Method}
+
+To repair these artifacts without dynamics, we keep the per-frame pipeline
+as-is and add one stage after it: its output becomes both the warm start
+and the tracking target of a whole-sequence optimization with three added
+consistency costs.
+
+\textbf{Formulation.} Let $q_t\in\mathbb{R}^{d}$ be the robot configuration at
+frame $t$, with $d=n+6$ ($n$ actuated joints plus a 6-DOF floating base). Let
+$\phi_l:\mathbb{R}^{d}\!\to\!\mathbb{R}^{3}$ be the forward-kinematics (FK)
+map of a tracked link $l$ in a small set $\mathcal{K}$: pelvis, both wrists, and
+both ankles/toes, so $|\mathcal{K}|=5$ (for three short-armed robots the
+most-distal tracked arm link is the elbow -- Sec.~\ref{sec:nullspace}).
+Given a per-frame IK reference trajectory
+$q^{IK}_{1:T}$ (from B1/GMR) with FK-derived keypoint targets
+$x^*_{l,t}=\phi_l(q^{IK}_t)$, we solve for $q_{1:T}$ minimizing
+\begin{equation}
+\mathcal{L}(q_{1:T}) = w_{\text{tr}}\mathcal{L}_{\text{tr}} +
+  w_{\text{sm}}\mathcal{L}_{\text{sm}} +
+  w_{\text{sc}}\mathcal{L}_{\text{sc}} +
+  w_{\text{ct}}\mathcal{L}_{\text{ct}},
+\label{eq:loss}
+\end{equation}
+a four-term objective (tracking, smoothness, self-collision, contact) whose
+tracking term is the squared FK-position error over tracked links and frames,
+\begin{equation}
+\mathcal{L}_{\text{tr}} = \sum_{t=1}^{T}\sum_{l\in\mathcal{K}}
+  \bigl\lVert \phi_l(q_t) - x^*_{l,t}\bigr\rVert_2^{2}.
+\label{eq:track}
+\end{equation}
+$\mathcal{L}_{\text{sm}}$ is the mean squared third-difference (jerk) of the
+actuated-joint columns; base translation carries its own separately-weighted
+third-difference regularizer so that base jerk cannot dominate the loss
+(smoothness thus contributes two weights for one conceptual term).
+$\mathcal{L}_{\text{sc}}$ is a differentiable pairwise
+sphere-penetration penalty over the robot's fitted collision-sphere model, and
+$\mathcal{L}_{\text{ct}}$ penalizes horizontal foot-link velocity during
+detected ground-contact windows.
+
+The optimizer is warm-started directly from $q^{IK}_{1:T}$, so the
+optimization directly measures how far the consistency terms pull the
+trajectory from its highest-fidelity starting point -- exactly the
+trade-off this paper studies. We optimize the \emph{whole clip at once},
+up to 8194 frames, with no chunking or blending scheme. None is needed: a
+standalone convergence study showed a 300-frame whole-clip problem
+converges to sub-centimeter tracking error in under 2~s with plain
+Adam~\cite{adam2015}, and the full 4-term optimizer at full sequence length
+(3944--8194 frames) still converges in 1.5--2.6~s regardless of length.
+
+\textbf{Why cuRobo as a kernel library, not \texttt{TrajOptSolver}.}
+cuRobo's native trajectory optimizer is architecturally a
+\emph{goal-reaching} solver: its cost kernels broadcast a single
+per-problem target across the whole horizon, not a per-frame-varying dense
+tracking target. We confirmed this at the CUDA-kernel argument level; it is
+corroborated by NVIDIA's own \texttt{MotionRetargeter} looping frame-by-frame
+in Python rather than handing a whole clip to the optimizer. We instead build
+a custom PyTorch outer loop directly on cuRobo's lower-level primitives --
+batched differentiable forward kinematics and the batched self-collision
+distance CUDA kernel -- both operating natively on
+\texttt{[batch, horizon, ...]}-shaped tensors with no horizon-length
+assumption. Sec.~\ref{sec:baselines} compares directly against B6.
+
+\section{Experiments}
+
+Our experiments proceed in six steps: we quantify the artifacts per-frame IK
+leaves (IV-A); find a single operating point via a systematic sweep and
+validate it out-of-sample on all ten sequences (IV-B); run it unmodified
+across the 12-robot fleet (IV-C); establish the null-space mechanism against
+its dimensional control and replicate it cross-dataset (IV-D); bound how far
+kinematics can go against a kinodynamic oracle (IV-E); and compare against
+four baselines (IV-F).
+
+\textbf{Data.} LAFAN1 (Ubisoft)~\cite{lafan1_2020}, 10 sequences spanning
+calm locomotion, athletic motion, and dynamic/acrobatic motion, 30~fps,
+3944--8194 frames per sequence -- our main, citable, reproducible
+quantitative benchmark.
+
+\textbf{Fleet.} Twelve target humanoid morphologies spanning 18--31 actuated
+DOF. All 12 have per-frame-IK (B1) baseline numbers on the full 10-sequence
+LAFAN1 grid, and the full 4-term optimizer and null-space analysis are
+validated on \textbf{all 12 robots} (unitree\_g1
+29, unitree\_h1 19, unitree\_h2 31, unitree\_h1\_2 27, pnd\_adam 25, tienkung
+29, agibot\_x2 31, pm01 24, booster\_t1 23, kuavo 29, noetix\_n2 18, limx\_oli
+31). The three MJCF-only robots (kuavo, noetix\_n2, limx\_oli) required a
+mechanical MJCF$\to$URDF conversion first, reusing each robot's existing
+per-link meshes.
+
+\subsection{Per-frame IK leaves large, morphology-dominated artifacts}
+
+Fleet-wide, per-frame IK (B1) leaves every artifact class at a severity
+that matters: foot skate reaches 46--84~cm/s for several robots on the
+hardest sequence, joint jerk on dance sequences regularly exceeds
+1000--2000~rad/s$^3$, and self-collision reaches 59--61\% of frames for two
+robots on their worst sequences -- and up to 94\% for one robot, root-caused
+to a mesh-geometry defect rather than a motion artifact. Severity is,
+however, not simply a function of how hard the motion is. Only joint jerk
+correlates significantly with joint-space intensity (Spearman $\rho=0.89$,
+$p=0.001$); foot skate and self-collision show no significant correlation
+with either a root-speed or joint-velocity intensity proxy ($\rho=-0.08$ to
+$0.41$, all $p>0.24$) and are instead dominated by per-robot morphology.
+Nor does engineering against one artifact guarantee removing it: Unitree's
+own published, anti-foot-slip-engineered B5 retarget has \emph{worse} foot
+skate than vanilla B1 on all 9 comparable sequences (e.g.\ \texttt{walk1}:
+11.21~cm/s for B1 vs.\ 22.65~cm/s for B5), trading it for lower jerk.
+
+\subsection{A single swept operating point beats hand-tuning}
+
+Rather than hand-tune the consistency weights, we sweep a single
+multiplier $k$ scaling the tuned smoothness:self-collision:contact weight
+ratio (tracking weight and a separately-tuned root-smoothness weight held
+fixed) across
+$k \in \{0, 0.05, 0.1, 0.2, 0.3, 1, 3, 10\}$ on three representative
+sequences -- \texttt{walk1} (calm), \texttt{dance1} (moderate), \texttt{fight1}
+(most acrobatic) -- 24 optimization runs total. Foot skate vs.\ $k$ is
+U-shaped and consistent in location across all three sequences, with the
+minimum at $k=0.05$ (Table~\ref{tab:pareto}). The swept knee \emph{dominates
+on both axes} the earlier hand-picked default: on \texttt{fight1}, $k{=}0.05$
+beats $k{=}1.0$ on both skate (17.0 vs.\ 34.5~cm/s) and tracking fidelity
+(9.8 vs.\ 18.9~mm), and even $k{=}0$ (best tracking) has worse skate than the
+knee -- the over-regularization trap the systematic sweep exposes.
+
+\begin{table}[t]
+\centering
+\caption{Pareto sweep on Unitree G1: foot-skate \%$\Delta$ vs.\ B1. The
+swept knee $k{=}0.05$ (preset \texttt{pareto\_v0}) wins on all three
+sequences.}
+\label{tab:pareto}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+sequence & $k{=}0$ & $\mathbf{k{=}0.05}$ & $k{=}1.0$ \\
+\midrule
+walk1  (base 11.21 cm/s) & +18.4\% & \textbf{$-$34.8\%} & +9.8\% \\
+dance1 (base 11.55 cm/s) & +26.1\% & \textbf{$-$12.1\%} & +25.2\% \\
+fight1 (base 18.15 cm/s) & +30.5\% & \textbf{$-$6.3\%}  & +90.0\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+We adopt the knee as our single frozen preset, \texttt{pareto\_v0}
+($k{=}0.05$: \texttt{tracking=30, smooth=100, selfcoll=7.5, contact=0.5,
+root\_smooth=1e5}). At this setting skate is at or below baseline on all
+three sequences while joint jerk ($-$80\% to $-$90\%), root jerk ($-$80\%
+to $-$89\%), and self-collision ($-$55\% to $-$93\%) all remain
+substantially improved. The sweep also overturns a wrong earlier
+conclusion: a more heavily regularized hand-picked default ($k{=}1.0$) had
+left \texttt{fight1}'s skate +90.0\% worse than baseline, which appeared to
+indicate \texttt{fight1} needed a genuinely different operating point. The
+sweep instead shows the $k{=}1.0$ default was simply over-regularized for
+\emph{all three} sequences -- and a coarser grid stopping at $k{=}0.1$
+would have missed that $k{=}0.05$, not $k{=}0$ or $k{=}0.1$, is the actual
+minimum. One residual multi-objective trade-off is genuine: self-collision
+keeps improving monotonically past the skate-optimal point, so $k{=}0.05$
+resolves skate (the metric the sweep targeted) while giving up some
+self-collision gain available at higher $k$.
+
+The in-sample choice generalizes out-of-sample. Applying the \emph{frozen}
+preset -- no per-sequence re-tuning -- to all ten LAFAN1 sequences on G1:
+jerk, root jerk, and self-collision improve on 10/10 sequences ($-55\%$ to
+$-98\%$), and foot skate, the metric the knee protects, improves on 9/10
+($-2\%$ to $-61\%$). The single exception is \texttt{dance2} ($+11\%$
+skate), a fast planted-foot dance where the kinematic contact term
+overcorrects; its other three metrics still improve. The null-space excess
+over the random-correction floor (derived in Sec.~\ref{sec:nullspace}) also
+holds on all ten (ratio 0.88--0.95, mean excess $+0.165$) -- the operating
+point is robust, not lucky.
+
+\textbf{Ablations.} Each consistency term does real, independently verified
+work protecting the metric it targets. At the adopted
+\texttt{pareto\_v0}/$k{=}0.05$ operating point, we zero one term at a time
+on all three sequences. On \texttt{dance1}: removing self-collision erases
+essentially the entire self-collision gain (2.46\%$\to$7.48\%, $\approx$
+baseline's 7.56\%); removing smoothness makes joint jerk \emph{worse than
+doing nothing at all} (191.3$\to$3428.6~rad/s$^3$ vs.\ baseline's 1856.0);
+removing contact makes skate substantially worse than the full run and
+above baseline (10.15$\to$21.91~cm/s vs.\ baseline's 11.55). The same
+pattern replicates on \texttt{walk1} and \texttt{fight1} -- each ablated
+term's protected metric degrades past both the full method and raw IK --
+and these conclusions hold at the lighter \texttt{pareto\_v0}
+regularization the paper advocates.
+
+\textbf{Mechanism: null-space projection.} Where do these corrections live
+relative to the tracking task? For each sequence at the
+$k{=}0.05$ operating point, we compute the tracking Jacobian $J_t$
+(for G1: 5 tracked links $\times$ 3 axes = 15 rows, 35 columns = 6
+floating-base + 29 actuated DOF) via autograd at every frame, and project the optimizer's
+correction $\Delta q_t = q^{opt}_t - q^{IK}_t$ onto $J_t$'s null space using
+the standard pseudoinverse projector $P_{\text{null}} = I - J^{+}J$. On G1,
+\textbf{91--95\% of the correction magnitude lies in the null space of the
+tracking Jacobian} across all three sequences (walk1 92.8\%, dance1 95.5\%,
+fight1 91.2\%), verified via finite-difference cross-checks
+(max error $4.7\!\times\!10^{-5}$--$8.7\!\times\!10^{-5}$~m) and stable
+under a sensitivity check re-evaluating $J$ at $q^{opt}$ instead of
+$q^{IK}$ (agrees within $\sim$1 percentage point). $J$ is full row rank and
+well-conditioned at essentially every frame (mean condition number
+42--58), ruling out a near-singular-configuration artifact.
+
+\subsection{One preset transfers to all 12 robots}
+
+The frozen preset transfers across the fleet with \textbf{zero
+optimizer-method changes}. We ran \texttt{pareto\_v0} \textbf{unmodified}
+on the 11 non-G1 robots against their own B1 baselines; each new cuRobo
+config was verified against an independent MuJoCo~\cite{mujoco2012}
+forward-kinematics reference (max link-position error 0.001~mm) before use.
+Three reusable URDF-toolchain pitfalls were found and fixed along the way:
+tienkung's \texttt{floating}-type root joint, a joint type cuRobo's URDF
+parser does not handle; pm01's and limx\_oli's genuinely tilted revolute
+axes, each split into an aligned joint plus a compensating fixed joint
+(the parser supports only axis-aligned ones; FK preserved exactly); and the
+MJCF$\to$URDF conversion itself for the three MJCF-only robots.
+
+The gains hold. Skate, jerk, and root-jerk improvements match or exceed
+G1's on all 33 (robot, sequence) cells (skate $-$10\% to $-$73\% vs.\ G1's own
+$-$6\% to $-$35\%, jerk $-$77\% to $-$90\%, root-jerk $-$82\% to $-$93\%), and
+self-collision improves wherever the baseline has headroom.
+\texttt{fight1} is consistently the smallest-improving sequence on every robot --
+evidence this is a property of fast/short-contact motion generally, not a
+G1-specific quirk. (booster\_t1's self-collision \emph{delta} is uninformative --
+a known thigh/calf MJCF defect flags 75--94\% of frames nearly pose-independently
+-- but its other metrics and null-space point are unaffected.)
+
+\subsection{Consistency corrections are null-space-aligned far beyond chance}
+\label{sec:nullspace}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig2_nullspace_floor}
+\caption{Null-space alignment against the dimensional control (each point:
+one robot's mean over walk1/dance1/fight1 at \texttt{pareto\_v0}).
+\emph{Left}: the observed ratio sits well above the random-correction floor
+$\sqrt{(n-9)/(n+6)}$ on every robot, and the floor rises \emph{faster} with
+DOF than the observed ratio -- the raw upward trend is dimensional, not an
+optimizer property. \emph{Right}: the excess (observed $-$ floor) is positive
+on all 12 robots and flat in DOF; red triangles mark the three elbow-tracked
+robots (Sec.~\ref{sec:nullspace}).}
+\label{fig:nullspace}
+\end{figure*}
+
+\textbf{The dimensional floor, derived.} How much of the alignment just
+measured is surprising? The right control is not a
+near-singular Jacobian but the null-space alignment a \emph{structureless}
+correction already has by dimension counting, which we state precisely.
+
+\begin{proposition}[Random-correction null-space floor]
+\label{prop:floor}
+Let the stacked tracking Jacobian
+$J_t=\bigl[\,\partial\phi_l/\partial q\,\bigr]_{l\in\mathcal{K}}
+\in\mathbb{R}^{m\times d}$ ($m=3|\mathcal{K}|=15$ rows, $d=n+6$ columns) have
+full row rank $m$, and let $P_{\text{null}}=I-J_t^{+}J_t$ be the orthogonal
+projector onto $\ker J_t$, of rank $d-m=n-9$. For a correction $\Delta q$ drawn
+isotropically ($\mathbb{E}[\Delta q\,\Delta q^{\top}]=\sigma^2 I$),
+\begin{equation}
+\frac{\mathbb{E}\lVert P_{\text{null}}\Delta q\rVert^2}
+     {\mathbb{E}\lVert\Delta q\rVert^2}
+= \frac{\operatorname{tr}(P_{\text{null}})}{d} = \frac{d-m}{d}
+= \frac{n-9}{n+6},
+\label{eq:floor}
+\end{equation}
+and the norm ratio $\lVert P_{\text{null}}\Delta q\rVert/\lVert\Delta q\rVert$
+concentrates about $\sqrt{(n-9)/(n+6)}$.
+\end{proposition}
+
+\begin{proof}
+$P_{\text{null}}$ is symmetric idempotent, so
+$\lVert P_{\text{null}}\Delta q\rVert^2=\Delta q^{\top}P_{\text{null}}\Delta q$
+and $\mathbb{E}\lVert P_{\text{null}}\Delta q\rVert^2
+=\mathbb{E}\operatorname{tr}(P_{\text{null}}\Delta q\Delta q^{\top})
+=\sigma^2\operatorname{tr}(P_{\text{null}})=\sigma^2(d-m)$, using
+$\operatorname{tr}(P_{\text{null}})=\operatorname{rank}(P_{\text{null}})=d-m$;
+likewise $\mathbb{E}\lVert\Delta q\rVert^2=\sigma^2 d$, giving
+\eqref{eq:floor}, and $d-m=n-9$ since $m=15$. For Gaussian $\Delta q$ the
+squared ratio is $\mathrm{Beta}(\tfrac{d-m}{2},\tfrac{m}{2})$-distributed with
+mean exactly $(d-m)/d$; in dimension $d=24$--$37$ it concentrates, so
+$\mathbb{E}[\lVert P_{\text{null}}\Delta q\rVert/\lVert\Delta q\rVert]
+=\sqrt{(n-9)/(n+6)}$ up to an $O(1/d)$ Jensen correction.
+\end{proof}
+
+The floor $\sqrt{(n-9)/(n+6)}$ rises from $0.61$ at 18~DOF to $0.77$ at
+31~DOF. We compute it per robot from each robot's real per-frame Jacobian,
+using the \emph{same} pseudoinverse projector as the observed ratio. The
+effective rank is $15.00$ at every frame of every robot, matching
+Prop.~\ref{prop:floor}'s full-rank hypothesis, and a Monte Carlo
+cross-check agrees to within $0.01$, confirming the small Jensen gap.
+Because the same mixed-unit $\Delta q$ (base meters +
+joint radians) enters observed and floor through the same projector, the
+comparison is unit-convention-invariant.
+
+\textbf{Headline result: the corrections land far more in the null space than
+chance -- but this is not a DOF scaling law.} For each robot $i$ let $r_i$ be
+its observed mean ratio and $f_i=\sqrt{(n_i-9)/(n_i+6)}$ its floor
+(Prop.~\ref{prop:floor}); the paper's central measured quantity is the
+\emph{excess}
+\begin{equation}
+E_i = r_i - f_i,
+\label{eq:excess}
+\end{equation}
+the null-space alignment not explained by dimension counting.
+
+\smallskip\noindent\textbf{Finding 1 (null-space excess).} \emph{The
+optimizer's physical-consistency corrections are null-space-aligned far beyond
+the random floor: $E_i>0$ on every robot ($+0.115$ to $+0.189$; mean $+0.159$;
+one-sample $t=22.7$, $p=1.4\!\times\!10^{-10}$ against
+$H_0\!:\overline{E}\le0$; observed $0.80$--$0.93$ vs.\ floor
+$0.61$--$0.77$)} (Fig.~\ref{fig:nullspace} left; per-robot values in
+Table~\ref{tab:floor_full}).
+
+\begin{table}[t]
+\centering
+\caption{Per-robot null-space alignment (LAFAN1, mean over
+walk1/dance1/fight1 at \texttt{pareto\_v0}; Finding~1).
+$^\ddagger$\,elbow-tracked robot.}
+\label{tab:floor_full}
+\small
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Robot & DOF $n$ & Observed & Floor & Excess \\
+\midrule
+noetix\_n2$^\ddagger$  & 18 & 0.801 & 0.612 & $+0.188$ \\
+unitree\_h1$^\ddagger$ & 19 & 0.821 & 0.632 & $+0.189$ \\
+booster\_t1            & 23 & 0.816 & 0.695 & $+0.121$ \\
+pm01$^\ddagger$        & 24 & 0.876 & 0.707 & $+0.169$ \\
+pnd\_adam              & 25 & 0.891 & 0.718 & $+0.172$ \\
+unitree\_h1\_2         & 27 & 0.909 & 0.738 & $+0.170$ \\
+kuavo                  & 29 & 0.899 & 0.756 & $+0.143$ \\
+tienkung               & 29 & 0.928 & 0.756 & $+0.172$ \\
+unitree\_g1            & 29 & 0.931 & 0.756 & $+0.176$ \\
+agibot\_x2             & 31 & 0.918 & 0.771 & $+0.147$ \\
+limx\_oli              & 31 & 0.887 & 0.771 & $+0.116$ \\
+unitree\_h2            & 31 & 0.918 & 0.771 & $+0.146$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\smallskip
+Equation~\eqref{eq:floor} makes the ``isn't this just the definition of null
+space'' objection quantitative: a structureless correction already lands
+$\sim$61--77\% in $\ker J_t$ by dimension alone. The optimizer, however, is
+soft-weighted and unconstrained: it is free to move in the row space of
+$J_t$, and at $k{=}0$ vs.\ higher $k$ it demonstrably \emph{does} trade
+fidelity for consistency. Yet it places $\sim$80--93\% of its correction in
+$\ker J_t$, about 16 points more than chance. The excess $E_i$
+\eqref{eq:excess}, measured w.r.t.\ the tracked keypoints, is thus an
+empirical property of the optimizer's solution, not an identity: nothing forced
+the corrections there.
+
+\textbf{The DOF dependence is the floor, not the optimizer.} The raw ratio does
+rise with DOF (Pearson $r=0.882$, slope $+0.0088$), but the dimensional floor
+rises \emph{faster} (slope $+0.0117$), and the \emph{excess} over the floor has
+\emph{no} significant DOF trend -- it is flat-to-slightly-negative (slope
+$-0.0028$, Pearson $r=-0.53$, $p=0.074$; Spearman $\rho=-0.52$, $p=0.080$;
+Fig.~\ref{fig:nullspace} right). We therefore do \emph{not} claim a
+morphological scaling law: the apparent DOF trend in the raw ratio is a
+dimensional artifact. A second confound compounds it: the most-distal
+tracked arm link is \emph{not} uniform across robots -- an elbow for the low-DOF
+noetix\_n2, unitree\_h1, and pm01, whose short arms have no wrist link to
+track; a wrist or hand for the rest -- so tracked-chain depth is entangled with
+DOF. Within the uniform wrist/hand-tracked subgroup (9 robots) the excess-vs-DOF
+trend vanishes entirely ($r=-0.06$, slope $\approx0$). What survives is the
+robust, non-obvious result this control was designed to test: the
+optimizer's consistency corrections are far more null-space-aligned than a
+random correction of the same dimension, uniformly across an 18--31-DOF fleet.
+This ratio is measured at the fixed \texttt{pareto\_v0} operating point and is
+not weight-independent -- a higher tracking weight would push it mechanically
+toward 100\%.
+
+\textbf{Cross-dataset replication (AMASS/ACCAD).}
+\label{sec:amass}%
+Both the artifact reductions and the null-space excess replicate on a
+second, out-of-distribution dataset: 12
+AMASS/ACCAD~\cite{amass2019} sequences (walk/run/martial-arts) $\times$ the 12-robot fleet
+$=$ 144 cells, with \texttt{pareto\_v0} and every cuRobo config unchanged.
+The artifact reductions hold at the same magnitudes: jerk and root jerk improve
+on 144/144 cells (aggregate $-85\%$ and $-90\%$), and foot-skate improves
+on 130/144 (median $-60\%$).
+The null-space excess over the dataset-independent floor is again large,
+positive on every robot, and flat-in-DOF (mean $+0.138$, one-sample $t=16.1$,
+$p=5.5\!\times\!10^{-9}$; per-robot excess $r=0.92$ with LAFAN1) -- confirming
+the raw ratio's DOF trend is the dimensional floor, not a scaling law. The
+AMASS excess sits a uniform $\sim$0.02 below LAFAN1's, and G1 skate regresses
+on two short, mostly-airborne running clips where the kinematic contact term
+overcorrects during flight -- the same hard case as LAFAN1 \texttt{fight1}.
+
+\subsection{The kinematic ceiling: how far kinematics goes, and where dynamics
+becomes unavoidable}
+\label{sec:ceiling}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig4_kinematic_ceiling}
+\caption{One null space explains both halves. \emph{(a)} The optimizer's
+artifact corrections lie 0.80--0.93 in $\ker J$ (Finding~1), while the
+dynamics-feasibility residual lies only $\approx$0.02 in $\ker J$ --
+$\approx$98\% tracking-coupled (Finding~2). \emph{(b)} Fraction of the
+dynamics-feasibility gain over raw IK captured for free by the kinematic
+method on dynamic sequences; H1's ZMP is quarantined
+(Table~\ref{tab:ceiling}), and G1 walking (near-feasible) and H1 walk1
+(91\% captured) are omitted (Sec.~\ref{sec:ceiling}).}
+\label{fig:ceiling}
+\end{figure*}
+
+To bound how much physical plausibility a purely kinematic reference can attain,
+we compare our method against a kinodynamic \emph{oracle}. \textbf{The oracle is
+not our method}: our contribution is purely kinematic, whereas the oracle is a
+SPARK-like~\cite{spark2026} kinodynamic \emph{upper bound} that additionally
+optimizes dynamics-feasibility terms and is used only to contextualize how far
+kinematics goes. It re-solves the same whole-sequence problem, warm-started from
+our kinematic solution, with three added \emph{contact-model-free}
+dynamics-feasibility penalties: friction cone $|F_h|/F_z\le\mu$, ground-force
+unilaterality, and a point-mass zero-moment-point (ZMP)-in-support proxy. All
+three derive from the floating-base residual wrench $F_{\text{ground}}=m(a_{\text{com}}
++g\hat z)$, are functions of the CoM trajectory alone, and are differentiable through
+MuJoCo's analytic CoM Jacobian (validated $3\!\times\!10^{-8}$ vs.\ finite
+difference) -- no inverse dynamics is threaded through the optimizer.
+Feasibility is scored \emph{independently} post hoc by full inverse dynamics
+(MuJoCo \texttt{mj\_inverse}, validated to machine precision against static
+gravity compensation: base force $=$ mass$\cdot g$ to four decimals). We run G1
+and H1 on walk1/dance1/fight1 (a deliberately small 6-cell oracle scope).
+
+\textbf{Metric quarantine (why friction is primary).} In retargeted motion the
+feet float $\sim$5\,cm above the sim floor, so inverse dynamics runs
+free-floating and \emph{per-leg-joint torque limits are contaminated} (a planted
+foot's load is misattributed to the ankle actuator); we therefore exclude leg
+torques. The friction cone and ZMP are properties of the whole-body momentum
+residual and are immune to foot-float, so they carry the clean signal. We
+further quarantine \emph{H1's} ZMP: H1's \texttt{ankle\_link} sits $\sim$8\,cm
+above the sole, mislocating its support-region proxy, so H1 ZMP pins near 0.97
+for all variants and is uninformative. Friction (support-region-free) is thus
+the robust primary for both robots; G1's ZMP (\texttt{ankle\_roll\_link}
+$\approx$ sole) is a reliable secondary.
+
+\textbf{How much is captured for free} (Table~\ref{tab:ceiling},
+Fig.~\ref{fig:ceiling}b). On friction-cone feasibility the purely kinematic
+method already removes 59\% (G1 \texttt{fight1}) to 95\% (H1 \texttt{fight1}) of
+the achievable improvement over raw IK. The oracle closes the remainder, driving
+friction infeasibility to 0.1--5.7\% of frames, at a fidelity cost of only
+0.29--0.65\,cm mean keypoint deviation (concentrated at the pelvis, whose own
+deviation is 0.32--0.73\,cm). On
+G1 balance (ZMP) the kinematic method captures only 34\% (\texttt{dance1}) to
+56\% (\texttt{walk1}) -- balance/CoM feasibility is where the dynamics oracle
+earns most of its keep. A clear quasi-static$\to$dynamic gradient emerges: on
+quasi-static walking there is essentially nothing to capture (G1 friction
+infeasible in 0.9\% of frames for both raw IK and our method). On
+dynamic dance/combat a residual remains, concentrated at foot-plant and
+high-CoM-acceleration transitions, and closable only with dynamics. The
+oracle does not wreck the kinematic gains: joint jerk (RMS) in fact improves
+(G1 \texttt{dance1} 228 vs.\ our 312, both $\ll$ baseline 4311) and
+self-collision is unchanged. The honest cost is a rise in root jerk (RMS; G1
+\texttt{dance1} 69 vs.\ our 16~m/s$^3$, still 60\% below the baseline's 175)
+as the oracle moves the pelvis to correct the CoM.
+
+\begin{table}[t]
+\centering
+\caption{The kinematic ceiling: fraction of the raw-IK$\to$oracle
+feasibility gain captured for free
+(\%~capt.\ $=(\text{base}-\text{kin})/(\text{base}-\text{oracle})$; frame
+fractions, lower is better; dynamic sequences in bold; H1 ZMP and leg torques
+quarantined, see text).}
+\label{tab:ceiling}
+\begin{tabular}{@{}llrrrr@{}}
+\toprule
+ & seq & base & kin. & oracle & \% capt. \\
+\midrule
+\multicolumn{6}{@{}l}{\emph{Friction-cone slip fraction (primary)}} \\
+G1 & walk1  & 0.009 & 0.009 & 0.001 & 9\% \\
+G1 & dance1 & 0.119 & 0.043 & 0.005 & \textbf{67\%} \\
+G1 & fight1 & 0.079 & 0.039 & 0.012 & \textbf{59\%} \\
+H1 & walk1  & 0.125 & 0.063 & 0.057 & 91\% \\
+H1 & dance1 & 0.234 & 0.052 & 0.018 & \textbf{85\%} \\
+H1 & fight1 & 0.178 & 0.038 & 0.032 & \textbf{95\%} \\
+\midrule
+\multicolumn{6}{@{}l}{\emph{Balance: ZMP-out-of-support fraction (G1, secondary)}} \\
+G1 & walk1  & 0.155 & 0.093 & 0.045 & 56\% \\
+G1 & dance1 & 0.497 & 0.359 & 0.090 & 34\% \\
+G1 & fight1 & 0.341 & 0.228 & 0.071 & 42\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Finding 2 (the mechanism): the residual is tracking-coupled.} Why does
+the kinematic method capture the majority yet structurally leave a dynamics
+residual? The same null-space lens as Finding~1 answers both. Computing
+$P_{\text{null}}=I-J^{+}J$ per frame in consistent MuJoCo velocity coordinates,
+the CoM controllability that lives \emph{within} $\ker J$,
+$\lVert J_{\text{com}}P_{\text{null}}\rVert/\lVert J_{\text{com}}\rVert$, is only
+\textbf{0.021} aggregated over G1+H1 (G1 0.025--0.033, H1 0.012--0.013), and the
+friction-feasibility-reducing gradient's null-space fraction is \textbf{0.022}.
+
+\smallskip\noindent\emph{The dynamics-feasibility correction is thus
+$\approx$98\% tracking-coupled} -- the mirror image of the kinematic artifact
+corrections' 0.80--0.93 in $\ker J$ (Finding~1, Fig.~\ref{fig:ceiling}a). The
+geometric reason is that the pelvis link carries most of the body's mass, so the
+center of mass -- and hence friction and balance -- is controllable almost
+entirely through the tracked keypoints; even dropping the pelvis from the tracked
+set raises free CoM authority only to $\sim$0.10--0.12. Kinematic cleanup, which
+lives in $\ker J$, is therefore geometrically almost orthogonal to the dynamics
+fix. This is the paper's unifying statement: the very null space that makes
+consistency cleanup nearly free is the subspace dynamics feasibility is blind to,
+which is why the kinematic method obtains most feasibility for free and why the
+last, dynamics-coupled slice can be closed only by trading a small,
+pelvis-directed amount of fidelity. The mechanism is optimizer-independent (it is
+a property of $J$ and the mass distribution, not of any particular solve), so it
+does not inherit the oracle's limitations.
+
+\subsection{No baseline matches the joint optimization}
+\label{sec:baselines}
+
+\begin{table}[t]
+\centering
+\caption{Baseline comparison (Unitree G1, walk1/dance1/fight1 unless noted;
+B3 numbers are over the full 120-cell, 12-robot $\times$ 10-sequence grid).
+Wall-clock is per-sequence, single RTX~5090.}
+\label{tab:baselines}
+\resizebox{\columnwidth}{!}{%
+\small
+\begin{tabular}{@{}lp{2.5cm}p{2.0cm}p{2.2cm}c@{}}
+\toprule
+Method & Skate vs.\ B1 & Jerk vs.\ B1 & Self-coll.\ vs.\ B1 & Wall-clock \\
+\midrule
+B1 (raw IK)        & -- (ref) & -- (ref) & -- (ref) & n/a \\
+B3 (Butter.+lock)  & $-$3.0\% avg, 77/120 cells; +7.3\% fight1 & \textbf{$-$52 to $-$55\%}, 120/120 cells & +0.2\%, null result & n/a \\
+B5 (Unitree pub.)  & worse, 9/9 seq. & better, 9/9 seq. & mixed, worse 7/9 & n/a \\
+B6-IK (cuRobo)     & worse +44--358\% & mixed & \textbf{5--157$\times$ worse} & 84--166~s \\
+B6-MPC (cuRobo)    & worse +44--358\% & better (smoothing) & up to 86.2\% frames & 159--320~s \\
+\textbf{Ours (pareto\_v0)} & \textbf{at/below baseline, 3/3 seq.} & \textbf{$-$80 to $-$90\%} & \textbf{$-$55 to $-$93\%} & \textbf{2.1--2.6~s} \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+Each baseline fails on a predictable axis
+(Table~\ref{tab:baselines}). B3 (4th-order zero-phase Butterworth at 6~Hz +
+velocity-threshold
+foot-lock) tells a clean three-part story: it wins on jerk by construction, is
+a structural null result on self-collision (a filter has no geometric
+awareness, so it \emph{cannot} fix interpenetration regardless of tuning), and
+is inconsistent on skate (helps calm contact, hurts fast/short-contact
+motion -- worst on the same \texttt{fight1} where our own residual
+concentrates). B5, a published industry baseline, loses on skate despite its explicit
+anti-foot-slip constraints. B6 (cuRobo's native
+\texttt{MotionRetargeter}, IK and MPC modes) is dominated on every axis.
+It tracks worse despite optimizing for nothing else; its self-collision is
+5--157$\times$ worse, traced to a cost-registration gap in the default
+\texttt{MotionRetargeterCfg} build (a self-collision cost component is
+absent from \texttt{get\_cost\_component\_names()} despite the flag being
+set); and it is 30--155$\times$ slower than our whole-clip batched approach.
+
+\section{Limitations}
+\label{sec:limitations}
+
+\textbf{Purely kinematic.} Unlike kinodynamic
+pipelines~\cite{spark2026,kdmr2026}, we have no inverse-dynamics or
+torque-feasibility stage; a trajectory scoring well on our metrics could
+still be dynamically infeasible -- a deliberate scope choice. A
+physics-enabled PD-tracking rollout (MuJoCo \texttt{mj\_step}, gravity and
+contact on) confirms this: a naive, non-balance-aware controller loses balance within
+1.3--2.8~s whether tracking our trajectories or the raw B1 baseline, in
+all 12 rollout cells (6 robot--sequence pairs $\times$ both variants) -- an
+honest null on fall rate, as expected. The optimized trajectory does demand
+above-rated torque less often, in 5 of the 6 pairs ($22.6\%$ fewer
+torque-violation frames). Closing the balance gap requires an active whole-body controller,
+out of scope.
+\textbf{Metric scoping.} Our tracking-error metric compares each method
+against B1's own FK output, not the original mocap. Self-collision counting
+has no adjacent-link false-positive filtering, and one robot (booster\_t1) has
+a genuine MJCF collision-geometry defect and is excluded from headline claims.
+Foot/leg-chain detection is name-dependent with a documented non-silent
+fallback.
+\textbf{Null-space ratio.} The ratio is operating-point-dependent (measured
+at \texttt{pareto\_v0}; a higher tracking weight pushes it toward 100\%), so
+the excess-over-floor is the robust quantity. The tracked keypoint is also
+non-uniform (elbow for three low-DOF robots, wrist/hand otherwise),
+confounding any raw-ratio DOF reading with tracked-chain depth
+(Sec.~\ref{sec:nullspace}).
+\textbf{Kinodynamic oracle scope.} The kinematic-ceiling oracle
+(Sec.~\ref{sec:ceiling}) is a feasibility \emph{upper bound}, not a deployable
+controller. It is evaluated on a 6-cell scope, holds root orientation fixed,
+uses a single un-tuned preset, pays a root-jerk cost, and uses a
+point-mass ZMP proxy (so friction is the robust primary; H1 ZMP and per-leg
+torques are quarantined). The Finding~2 mechanism is optimizer-independent and
+does not inherit these caveats.
+\textbf{No SPARK head-to-head.} No public code was available as of our
+survey, so only a qualitative comparison is possible.
+
+\section{Conclusion}
+
+Per-frame IK retargeting leaves large, quantifiable physical-consistency
+artifacts unaddressed -- even a published baseline explicitly engineered
+against foot slip loses on it. A purely kinematic, GPU-batched
+whole-sequence optimizer, warm-started from per-frame IK and driven by a
+4-term loss, repairs them at a systematically-found operating point. A
+null-space projection of the tracking Jacobian explains \emph{why}: the
+correction lands in the tracking null space far beyond the random
+dimensional floor (mean excess $+0.16$, $p\approx10^{-10}$) -- a measured
+optimizer property, not a DOF scaling law. The same lens locates
+\emph{where kinematics stops}: against a kinodynamic oracle the method
+captures 59--95\% of achievable friction-cone feasibility (34--42\% of
+balance) on dynamic sequences for free, while the residual it cannot touch
+is $\approx$98\% tracking-coupled -- because the center of mass is
+controllable almost entirely through the tracked keypoints. One null-space
+characterization thus explains both why physical-consistency cleanup is
+nearly free and where dynamics becomes unavoidable.
+
+Across twelve heterogeneous morphologies (18--31~DOF), a second
+out-of-distribution dataset, and four baselines, the method is competitive
+with or better than every baseline on every measured artifact axis and
+30--155$\times$ faster than the closest GPU-accelerated alternative.
+Future work: the excess's dependence on the tracking:consistency weight
+balance and tracked-chain depth; downstream RL-tracking-policy validation;
+and a cuRobo upstream contribution (a keypoint-tracking cost term and a
+heterogeneous batched retargeting example).
+
+{\footnotesize
+\bibliographystyle{IEEEtran}
+\bibliography{references}}
+
+\end{document}

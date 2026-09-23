@@ -1,0 +1,23 @@
+{
+ "dance": "dance1",
+ "mode": "ik",
+ "T_in": 3944,
+ "T_out": 3944,
+ "n_compared": 3944,
+ "wall_time_s": 83.81556367874146,
+ "wall_time_ms_per_frame": 21.251410669052092,
+ "mean_track_err_mm_curobo_fk": 32.870322465896606,
+ "max_track_err_mm_curobo_fk": 4827.010631561279,
+ "jerk_q_before": 0.02549373358488083,
+ "jerk_q_after": 0.007999666966497898,
+ "jerk_root_before": 4.1979801608249545e-05,
+ "jerk_root_after": 0.0001777616562321782,
+ "tool_frames_tracked": [
+  "pelvis",
+  "left_wrist_yaw_link",
+  "right_wrist_yaw_link",
+  "left_ankle_roll_link",
+  "right_ankle_roll_link"
+ ],
+ "pkl_out": "/home/xinmiao/code/dancefleet/results/baseline_v0/g1_lafan_dance1_b6_ik_20260721_141109.pkl"
+}

@@ -1,0 +1,72 @@
+{
+ "dance": "dance1",
+ "preset": "no_contact",
+ "pkl_out": "/home/xinmiao/code/dancefleet/results/wp2_v1/g1_lafan_dance1_wp2_no_contact_20260721_132010.pkl",
+ "T": 3944,
+ "n_iters": 600,
+ "wall_time_s": 2.4715917110443115,
+ "mean_track_err_mm": 18.147063441574574,
+ "max_track_err_mm": 164.4793003797531,
+ "jerk_q_before": 0.02549373358488083,
+ "jerk_q_after": 9.458172280574217e-05,
+ "jerk_root_before": 4.1979801608249545e-05,
+ "jerk_root_after": 3.4404109783281456e-07,
+ "selfcoll_frames_before": 2357,
+ "selfcoll_frames_after": 1912,
+ "weights": {
+  "tracking": 30.0,
+  "smooth": 2000.0,
+  "selfcoll": 150.0,
+  "contact": 0.0,
+  "root_smooth": 100000.0,
+  "use_toe_contact": true,
+  "tracking_huber_delta": 0.0
+ },
+ "history_tail": [
+  {
+   "iter": 595,
+   "loss": 0.2635776698589325,
+   "track_rmse_m": 0.02418445609509945,
+   "smooth": 9.508740913588554e-05,
+   "root_smooth": 3.453600356806419e-07,
+   "selfcoll": 0.00014213475515134633,
+   "contact": 0.15483005344867706
+  },
+  {
+   "iter": 596,
+   "loss": 0.26334843039512634,
+   "track_rmse_m": 0.024187950417399406,
+   "smooth": 9.498560393694788e-05,
+   "root_smooth": 3.450942074323393e-07,
+   "selfcoll": 0.0001421073538949713,
+   "contact": 0.15482936799526215
+  },
+  {
+   "iter": 597,
+   "loss": 0.2631215751171112,
+   "track_rmse_m": 0.024191368371248245,
+   "smooth": 9.488403156865388e-05,
+   "root_smooth": 3.4483107924643264e-07,
+   "selfcoll": 0.00014209163782652467,
+   "contact": 0.15482787787914276
+  },
+  {
+   "iter": 598,
+   "loss": 0.26289528608322144,
+   "track_rmse_m": 0.02419467270374298,
+   "smooth": 9.478324500378221e-05,
+   "root_smooth": 3.4456786579539767e-07,
+   "selfcoll": 0.00014207033382263035,
+   "contact": 0.1548270732164383
+  },
+  {
+   "iter": 599,
+   "loss": 0.262668251991272,
+   "track_rmse_m": 0.02419794537127018,
+   "smooth": 9.46826912695542e-05,
+   "root_smooth": 3.443034302108572e-07,
+   "selfcoll": 0.00014204200124368072,
+   "contact": 0.1548255831003189
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "dance": "dance1",
+ "preset": "no_smooth",
+ "pkl_out": "/home/xinmiao/code/dancefleet/results/wp2_v1/g1_lafan_dance1_wp2_no_smooth_20260721_132004.pkl",
+ "T": 3944,
+ "n_iters": 600,
+ "wall_time_s": 2.5127525329589844,
+ "mean_track_err_mm": 4.784852516604587,
+ "max_track_err_mm": 109.87041145563126,
+ "jerk_q_before": 0.02549373358488083,
+ "jerk_q_after": 0.25005877017974854,
+ "jerk_root_before": 4.1979801608249545e-05,
+ "jerk_root_after": 3.440795808273833e-07,
+ "selfcoll_frames_before": 2357,
+ "selfcoll_frames_after": 595,
+ "weights": {
+  "tracking": 30.0,
+  "smooth": 0.0,
+  "selfcoll": 150.0,
+  "contact": 10.0,
+  "root_smooth": 100000.0,
+  "use_toe_contact": true,
+  "tracking_huber_delta": 0.0
+ },
+ "history_tail": [
+  {
+   "iter": 595,
+   "loss": 0.03939236328005791,
+   "track_rmse_m": 0.009665627963840961,
+   "smooth": 0.24981413781642914,
+   "root_smooth": 3.454049988249608e-07,
+   "selfcoll": 1.2864271411672235e-05,
+   "contact": 1.1949271538469475e-05
+  },
+  {
+   "iter": 596,
+   "loss": 0.03936571255326271,
+   "track_rmse_m": 0.00966659002006054,
+   "smooth": 0.24986349046230316,
+   "root_smooth": 3.451405348187109e-07,
+   "selfcoll": 1.286092992813792e-05,
+   "contact": 1.1923089914489537e-05
+  },
+  {
+   "iter": 597,
+   "loss": 0.039337702095508575,
+   "track_rmse_m": 0.009667414240539074,
+   "smooth": 0.2499149888753891,
+   "root_smooth": 3.4487342759348394e-07,
+   "selfcoll": 1.285080270463368e-05,
+   "contact": 1.1897137483174447e-05
+  },
+  {
+   "iter": 598,
+   "loss": 0.03931247070431709,
+   "track_rmse_m": 0.009667791426181793,
+   "smooth": 0.24996428191661835,
+   "root_smooth": 3.446089351655246e-07,
+   "selfcoll": 1.2859179150837008e-05,
+   "contact": 1.1871312381117605e-05
+  },
+  {
+   "iter": 599,
+   "loss": 0.03928418084979057,
+   "track_rmse_m": 0.009668328799307346,
+   "smooth": 0.2500116229057312,
+   "root_smooth": 3.4434714279996115e-07,
+   "selfcoll": 1.2844762750319205e-05,
+   "contact": 1.1845779226860031e-05
+  }
+ ]
+}

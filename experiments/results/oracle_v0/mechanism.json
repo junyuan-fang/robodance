@@ -1,0 +1,62 @@
+[
+  {
+    "robot": "unitree_g1",
+    "seq": "walk1",
+    "T": 7840,
+    "nv": 35,
+    "com_ctrl_nullspace_frac_track5": 0.025477068609400386,
+    "com_ctrl_nullspace_frac_track4_noPelvis": 0.10934610094748703,
+    "friction_grad_nullspace_frac": 0.030336951507299398,
+    "n_frames_analyzed": 523
+  },
+  {
+    "robot": "unitree_g1",
+    "seq": "dance1",
+    "T": 3944,
+    "nv": 35,
+    "com_ctrl_nullspace_frac_track5": 0.030519873057240323,
+    "com_ctrl_nullspace_frac_track4_noPelvis": 0.10326858571034632,
+    "friction_grad_nullspace_frac": 0.030641054109040645,
+    "n_frames_analyzed": 263
+  },
+  {
+    "robot": "unitree_g1",
+    "seq": "fight1",
+    "T": 7347,
+    "nv": 35,
+    "com_ctrl_nullspace_frac_track5": 0.032970072354915,
+    "com_ctrl_nullspace_frac_track4_noPelvis": 0.1023928034386625,
+    "friction_grad_nullspace_frac": 0.03183424680620542,
+    "n_frames_analyzed": 490
+  },
+  {
+    "robot": "unitree_h1",
+    "seq": "walk1",
+    "T": 7840,
+    "nv": 25,
+    "com_ctrl_nullspace_frac_track5": 0.011723560406362715,
+    "com_ctrl_nullspace_frac_track4_noPelvis": 0.11450719607794214,
+    "friction_grad_nullspace_frac": 0.014718211906086747,
+    "n_frames_analyzed": 523
+  },
+  {
+    "robot": "unitree_h1",
+    "seq": "dance1",
+    "T": 3944,
+    "nv": 25,
+    "com_ctrl_nullspace_frac_track5": 0.011918610221744001,
+    "com_ctrl_nullspace_frac_track4_noPelvis": 0.11083168836212076,
+    "friction_grad_nullspace_frac": 0.012658691128788762,
+    "n_frames_analyzed": 263
+  },
+  {
+    "robot": "unitree_h1",
+    "seq": "fight1",
+    "T": 7347,
+    "nv": 25,
+    "com_ctrl_nullspace_frac_track5": 0.012609210798643647,
+    "com_ctrl_nullspace_frac_track4_noPelvis": 0.11815330321206832,
+    "friction_grad_nullspace_frac": 0.014345414510529089,
+    "n_frames_analyzed": 490
+  }
+]

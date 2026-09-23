@@ -1,0 +1,74 @@
+{
+ "robot": "limx_oli",
+ "seq": "w_m1_turnchange",
+ "preset": "pareto_v0",
+ "pkl_out": "/home/xinmiao/code/dancefleet/curobo/../results/amass_v0/limx_oli/limx_oli_amass_w_m1_turnchange_pareto_v0_20260722_144801.pkl",
+ "reference_pkl": "/home/xinmiao/code/GMR/outputs/limx_oli_amass_w_m1_turnchange.pkl",
+ "T": 363,
+ "n_iters": 600,
+ "wall_time_s": 1.9779646396636963,
+ "mean_track_err_mm": 4.423060268163681,
+ "max_track_err_mm": 155.38467466831207,
+ "jerk_q_before": 0.0003117134911008179,
+ "jerk_q_after": 4.687287855631439e-06,
+ "jerk_root_before": 9.232013690052554e-05,
+ "jerk_root_after": 1.6152763748777943e-07,
+ "selfcoll_frames_before": 363,
+ "selfcoll_frames_after": 363,
+ "weights": {
+  "tracking": 30.0,
+  "smooth": 100.0,
+  "selfcoll": 7.5,
+  "contact": 0.5,
+  "root_smooth": 100000.0,
+  "use_toe_contact": true,
+  "tracking_huber_delta": 0.0
+ },
+ "history_tail": [
+  {
+   "iter": 595,
+   "loss": 0.04128901660442352,
+   "track_rmse_m": 0.0073464494198560715,
+   "smooth": 4.690411969932029e-06,
+   "root_smooth": 1.6187635765163577e-07,
+   "selfcoll": 0.0030602121260017157,
+   "contact": 0.0001232792710652575
+  },
+  {
+   "iter": 596,
+   "loss": 0.04127957671880722,
+   "track_rmse_m": 0.007347770966589451,
+   "smooth": 4.689854449679842e-06,
+   "root_smooth": 1.6180746342797647e-07,
+   "selfcoll": 0.003059801645576954,
+   "contact": 0.00012327560398261994
+  },
+  {
+   "iter": 597,
+   "loss": 0.04127015545964241,
+   "track_rmse_m": 0.007349117659032345,
+   "smooth": 4.689311026595533e-06,
+   "root_smooth": 1.6173856920431717e-07,
+   "selfcoll": 0.003059392562136054,
+   "contact": 0.00012327039439696819
+  },
+  {
+   "iter": 598,
+   "loss": 0.041260406374931335,
+   "track_rmse_m": 0.007350447122007608,
+   "smooth": 4.6883992581570055e-06,
+   "root_smooth": 1.6166710281595442e-07,
+   "selfcoll": 0.0030589799862354994,
+   "contact": 0.0001232681388501078
+  },
+  {
+   "iter": 599,
+   "loss": 0.041250936686992645,
+   "track_rmse_m": 0.00735175097361207,
+   "smooth": 4.687805358116748e-06,
+   "root_smooth": 1.6159778226665367e-07,
+   "selfcoll": 0.003058572532609105,
+   "contact": 0.00012326741125434637
+  }
+ ]
+}

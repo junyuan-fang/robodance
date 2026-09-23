@@ -1,0 +1,49 @@
+{
+ "robot": "agibot_x2",
+ "dof_actuated": 31,
+ "dof_total_incl_floating_base": 37,
+ "seq": "mart_turnaround",
+ "opt_pkl": "/home/xinmiao/code/dancefleet/curobo/../results/amass_v0/agibot_x2/agibot_x2_amass_mart_turnaround_pareto_v0_20260722_144749.pkl",
+ "T": 430,
+ "fd_verification": {
+  "max_abs_err_m": 1.2189149856567383e-05,
+  "n_frames_checked": 5,
+  "n_dofs_checked": 6,
+  "passed": true
+ },
+ "at_q_ik": {
+  "n_frames_total": 430,
+  "n_frames_valid": 430,
+  "ratio_mean": 0.9190773367881775,
+  "ratio_median": 0.9455424547195435,
+  "ratio_p10": 0.8202769756317139,
+  "ratio_p90": 0.9891819953918457,
+  "ratio_min": 0.5235808491706848,
+  "ratio_max": 0.9995042681694031,
+  "min_sval_mean": 0.036300886422395706,
+  "rank_deficient_frame_frac": 0.0,
+  "cond_mean": 65.47746276855469,
+  "high_cond_frame_frac": 0.0
+ },
+ "at_q_opt": {
+  "n_frames_total": 430,
+  "n_frames_valid": 430,
+  "ratio_mean": 0.9194240570068359,
+  "ratio_median": 0.9447263479232788,
+  "ratio_p10": 0.8252648115158081,
+  "ratio_p90": 0.9891694784164429,
+  "ratio_min": 0.5217733979225159,
+  "ratio_max": 0.999515950679779,
+  "min_sval_mean": 0.036350760608911514,
+  "rank_deficient_frame_frac": 0.0,
+  "cond_mean": 65.36314392089844,
+  "high_cond_frame_frac": 0.0
+ },
+ "tool_frames_used_for_J": [
+  "pelvis",
+  "left_wrist_roll_link",
+  "right_wrist_roll_link",
+  "left_ankle_roll_link",
+  "right_ankle_roll_link"
+ ]
+}

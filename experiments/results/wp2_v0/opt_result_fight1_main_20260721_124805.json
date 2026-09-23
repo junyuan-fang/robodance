@@ -1,0 +1,62 @@
+{
+ "dance": "fight1",
+ "preset": "full",
+ "pkl_out": "/home/xinmiao/code/dancefleet/results/wp2_v0/g1_lafan_fight1_wp2_main_20260721_124805.pkl",
+ "T": 7347,
+ "n_iters": 600,
+ "wall_time_s": 1.7553884983062744,
+ "mean_track_err_mm": 15.181813016533852,
+ "max_track_err_mm": 325.7702589035034,
+ "jerk_q_before": 0.0073417616076767445,
+ "jerk_q_after": 3.574050424504094e-05,
+ "selfcoll_frames_before": 2917,
+ "selfcoll_frames_after": 2284,
+ "weights": {
+  "tracking": 30.0,
+  "smooth": 2000.0,
+  "selfcoll": 150.0,
+  "contact": 10.0
+ },
+ "history_tail": [
+  {
+   "iter": 595,
+   "loss": 0.09749430418014526,
+   "track_rmse_m": 0.02214270457625389,
+   "smooth": 3.591128916013986e-05,
+   "selfcoll": 7.108331192284822e-05,
+   "contact": 3.002497942361515e-05
+  },
+  {
+   "iter": 596,
+   "loss": 0.09742679446935654,
+   "track_rmse_m": 0.02214452065527439,
+   "smooth": 3.587702303775586e-05,
+   "selfcoll": 7.107612327672541e-05,
+   "contact": 2.9994125725352205e-05
+  },
+  {
+   "iter": 597,
+   "loss": 0.09735891968011856,
+   "track_rmse_m": 0.022146323695778847,
+   "smooth": 3.58427751052659e-05,
+   "selfcoll": 7.106648263288662e-05,
+   "contact": 2.99607272609137e-05
+  },
+  {
+   "iter": 598,
+   "loss": 0.09729144722223282,
+   "track_rmse_m": 0.0221481304615736,
+   "smooth": 3.5808658140012994e-05,
+   "selfcoll": 7.105778786353767e-05,
+   "contact": 2.9927494324510917e-05
+  },
+  {
+   "iter": 599,
+   "loss": 0.0972241461277008,
+   "track_rmse_m": 0.0221499465405941,
+   "smooth": 3.5774584830505773e-05,
+   "selfcoll": 7.104939868440852e-05,
+   "contact": 2.9896420528530143e-05
+  }
+ ]
+}

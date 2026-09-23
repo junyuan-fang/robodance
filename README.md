@@ -29,3 +29,9 @@ The fleet includes Unitree G1 / H1 / H2, AgiBot X2, Tienkung, Booster T1, PND Ad
 - This is a showcase repository (not actively maintained).
 
 *More dances (APT, shuffle, Miku) coming soon.*
+
+## Paper branch
+
+Branch `paper` adds the Humanoids 2026 submission and its experiments:
+`paper/` (LaTeX, submitted PDF, arXiv full version), `experiments/` (optimiser code, benchmark,
+results, notes, env exports), `pipeline/` (the video-to-fleet pipeline docs and scripts).

@@ -1,0 +1,74 @@
+{
+ "robot": "kuavo",
+ "seq": "dance1",
+ "preset": "pareto_v0",
+ "pkl_out": "/home/xinmiao/code/dancefleet/curobo/../results/fleet_v0/kuavo/kuavo_lafan_dance1_pareto_v0_20260721_212905.pkl",
+ "reference_pkl": "/home/xinmiao/code/GMR/outputs/kuavo_lafan_dance1.pkl",
+ "T": 3944,
+ "n_iters": 600,
+ "wall_time_s": 2.0968685150146484,
+ "mean_track_err_mm": 11.004959978163242,
+ "max_track_err_mm": 367.97958612442017,
+ "jerk_q_before": 0.017226630821824074,
+ "jerk_q_after": 0.00010791528620757163,
+ "jerk_root_before": 0.00010123800166184083,
+ "jerk_root_after": 6.635006002397859e-07,
+ "selfcoll_frames_before": 3644,
+ "selfcoll_frames_after": 2921,
+ "weights": {
+  "tracking": 30.0,
+  "smooth": 100.0,
+  "selfcoll": 7.5,
+  "contact": 0.5,
+  "root_smooth": 100000.0,
+  "use_toe_contact": true,
+  "tracking_huber_delta": 0.0
+ },
+ "history_tail": [
+  {
+   "iter": 595,
+   "loss": 0.09009040147066116,
+   "track_rmse_m": 0.014170783571898937,
+   "smooth": 0.00010821734031196684,
+   "root_smooth": 6.660818598902551e-07,
+   "selfcoll": 0.0008794909226708114,
+   "contact": 7.993332110345364e-05
+  },
+  {
+   "iter": 596,
+   "loss": 0.09002965688705444,
+   "track_rmse_m": 0.014171414077281952,
+   "smooth": 0.00010815662244567648,
+   "root_smooth": 6.655653805864858e-07,
+   "selfcoll": 0.0008790171123109758,
+   "contact": 7.990976882865652e-05
+  },
+  {
+   "iter": 597,
+   "loss": 0.0899680033326149,
+   "track_rmse_m": 0.01417200081050396,
+   "smooth": 0.00010809530067490414,
+   "root_smooth": 6.650437285316002e-07,
+   "selfcoll": 0.0008785049431025982,
+   "contact": 7.988560537341982e-05
+  },
+  {
+   "iter": 598,
+   "loss": 0.0899074599146843,
+   "track_rmse_m": 0.014172698371112347,
+   "smooth": 0.00010803379700519145,
+   "root_smooth": 6.645328198828793e-07,
+   "selfcoll": 0.0008779870695434511,
+   "contact": 7.985848060343415e-05
+  },
+  {
+   "iter": 599,
+   "loss": 0.0898468866944313,
+   "track_rmse_m": 0.014173462986946106,
+   "smooth": 0.00010797579307109118,
+   "root_smooth": 6.640176479777438e-07,
+   "selfcoll": 0.0008774697198532522,
+   "contact": 7.983026443980634e-05
+  }
+ ]
+}

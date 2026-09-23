@@ -1,0 +1,14 @@
+{
+ "robot": "unitree_g1",
+ "dof_actuated": 29,
+ "seq": "mart_form1",
+ "T": 555,
+ "fd_verification": {
+  "max_abs_err_m": 2.0742416381835938e-05,
+  "passed": true
+ },
+ "at_q_ik": {
+  "ratio_mean": 0.9346370697021484,
+  "ratio_median": 0.9663440585136414
+ }
+}

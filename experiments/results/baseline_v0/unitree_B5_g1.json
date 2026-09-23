@@ -1,0 +1,169 @@
+{
+ "dataset": "unitree lvhaidong/LAFAN1_Retargeting_Dataset (G1) -- baseline B5",
+ "generated": "2026-07-21 12:44:50",
+ "note": "external published G1 retarget (Interaction-Mesh+IK, anti-foot-slip), scored with dancefleet metrics.py; no dancefleet prep applied.",
+ "rows": [
+  {
+   "robot": "unitree_g1",
+   "frames": 3945,
+   "foot_bodies": [
+    "left_toe_link",
+    "right_toe_link"
+   ],
+   "foot_detection_method": "structural",
+   "foot_sanity_warnings": [],
+   "floor_z_assumed": -0.0039,
+   "skate_cm_s": 14.13,
+   "skate_m_min": 11.416,
+   "jerk_mean_rad_s3": 1015.8,
+   "root_jerk_m_s3": 32.94,
+   "selfcoll_frame_frac": 0.166,
+   "has_selfcollision_pairs": true,
+   "sequence": "lafan_dance1"
+  },
+  {
+   "robot": "unitree_g1",
+   "frames": 6771,
+   "foot_bodies": [
+    "left_toe_link",
+    "right_toe_link"
+   ],
+   "foot_detection_method": "structural",
+   "foot_sanity_warnings": [],
+   "floor_z_assumed": -0.0021,
+   "skate_cm_s": 18.65,
+   "skate_m_min": 14.434,
+   "jerk_mean_rad_s3": 729.3,
+   "root_jerk_m_s3": 38.34,
+   "selfcoll_frame_frac": 0.1892,
+   "has_selfcollision_pairs": true,
+   "sequence": "lafan_dance2"
+  },
+  {
+   "robot": "unitree_g1",
+   "frames": 7840,
+   "foot_bodies": [
+    "left_toe_link",
+    "right_toe_link"
+   ],
+   "foot_detection_method": "structural",
+   "foot_sanity_warnings": [],
+   "floor_z_assumed": 0.0021,
+   "skate_cm_s": 22.65,
+   "skate_m_min": 16.897,
+   "jerk_mean_rad_s3": 305.2,
+   "root_jerk_m_s3": 27.46,
+   "selfcoll_frame_frac": 0.0583,
+   "has_selfcollision_pairs": true,
+   "sequence": "lafan_walk1"
+  },
+  {
+   "robot": "unitree_g1",
+   "frames": 7399,
+   "foot_bodies": [
+    "left_toe_link",
+    "right_toe_link"
+   ],
+   "foot_detection_method": "structural",
+   "foot_sanity_warnings": [],
+   "floor_z_assumed": -0.0043,
+   "skate_cm_s": 13.98,
+   "skate_m_min": 11.22,
+   "jerk_mean_rad_s3": 283.5,
+   "root_jerk_m_s3": 19.28,
+   "selfcoll_frame_frac": 0.08,
+   "has_selfcollision_pairs": true,
+   "sequence": "lafan_walk3"
+  },
+  {
+   "robot": "unitree_g1",
+   "frames": 7135,
+   "foot_bodies": [
+    "left_toe_link",
+    "right_toe_link"
+   ],
+   "foot_detection_method": "structural",
+   "foot_sanity_warnings": [],
+   "floor_z_assumed": -0.0022,
+   "skate_cm_s": 15.69,
+   "skate_m_min": 9.421,
+   "jerk_mean_rad_s3": 602.2,
+   "root_jerk_m_s3": 40.85,
+   "selfcoll_frame_frac": 0.0357,
+   "has_selfcollision_pairs": true,
+   "sequence": "lafan_run1"
+  },
+  {
+   "robot": "unitree_g1",
+   "frames": 8194,
+   "foot_bodies": [
+    "left_toe_link",
+    "right_toe_link"
+   ],
+   "foot_detection_method": "structural",
+   "foot_sanity_warnings": [],
+   "floor_z_assumed": -0.0027,
+   "skate_cm_s": 11.64,
+   "skate_m_min": 9.434,
+   "jerk_mean_rad_s3": 423.2,
+   "root_jerk_m_s3": 28.22,
+   "selfcoll_frame_frac": 0.1213,
+   "has_selfcollision_pairs": true,
+   "sequence": "lafan_sprint1"
+  },
+  {
+   "robot": "unitree_g1",
+   "frames": 7347,
+   "foot_bodies": [
+    "left_toe_link",
+    "right_toe_link"
+   ],
+   "foot_detection_method": "structural",
+   "foot_sanity_warnings": [],
+   "floor_z_assumed": -0.0042,
+   "skate_cm_s": 23.56,
+   "skate_m_min": 16.024,
+   "jerk_mean_rad_s3": 630.6,
+   "root_jerk_m_s3": 37.36,
+   "selfcoll_frame_frac": 0.1049,
+   "has_selfcollision_pairs": true,
+   "sequence": "lafan_fight1"
+  },
+  {
+   "robot": "unitree_g1",
+   "frames": 7355,
+   "foot_bodies": [
+    "left_toe_link",
+    "right_toe_link"
+   ],
+   "foot_detection_method": "structural",
+   "foot_sanity_warnings": [],
+   "floor_z_assumed": 0.0004,
+   "skate_cm_s": 20.6,
+   "skate_m_min": 13.893,
+   "jerk_mean_rad_s3": 529.6,
+   "root_jerk_m_s3": 38.37,
+   "selfcoll_frame_frac": 0.2644,
+   "has_selfcollision_pairs": true,
+   "sequence": "lafan_fightsports1"
+  },
+  {
+   "robot": "unitree_g1",
+   "frames": 7334,
+   "foot_bodies": [
+    "left_toe_link",
+    "right_toe_link"
+   ],
+   "foot_detection_method": "structural",
+   "foot_sanity_warnings": [],
+   "floor_z_assumed": 0.0012,
+   "skate_cm_s": 16.34,
+   "skate_m_min": 10.449,
+   "jerk_mean_rad_s3": 474.7,
+   "root_jerk_m_s3": 33.68,
+   "selfcoll_frame_frac": 0.1319,
+   "has_selfcollision_pairs": true,
+   "sequence": "lafan_jumps1"
+  }
+ ]
+}

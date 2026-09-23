@@ -1,0 +1,74 @@
+{
+ "robot": "noetix_n2",
+ "seq": "gest_conversation",
+ "preset": "pareto_v0",
+ "pkl_out": "/home/xinmiao/code/dancefleet/curobo/../results/amass_v0/noetix_n2/noetix_n2_amass_gest_conversation_pareto_v0_20260722_144405.pkl",
+ "reference_pkl": "/home/xinmiao/code/GMR/outputs/noetix_n2_amass_gest_conversation.pkl",
+ "T": 1521,
+ "n_iters": 600,
+ "wall_time_s": 1.9462835788726807,
+ "mean_track_err_mm": 1.387458376120776,
+ "max_track_err_mm": 89.49846029281616,
+ "jerk_q_before": 0.00013088485866319388,
+ "jerk_q_after": 1.4459923249887652e-06,
+ "jerk_root_before": 5.352589482754411e-07,
+ "jerk_root_after": 2.9040589932805005e-09,
+ "selfcoll_frames_before": 567,
+ "selfcoll_frames_after": 392,
+ "weights": {
+  "tracking": 30.0,
+  "smooth": 100.0,
+  "selfcoll": 7.5,
+  "contact": 0.5,
+  "root_smooth": 100000.0,
+  "use_toe_contact": true,
+  "tracking_huber_delta": 0.0
+ },
+ "history_tail": [
+  {
+   "iter": 595,
+   "loss": 0.001567826489917934,
+   "track_rmse_m": 0.002598244696855545,
+   "smooth": 1.449655997021182e-06,
+   "root_smooth": 2.919726238559406e-09,
+   "selfcoll": 0.00011593350791372359,
+   "contact": 0.00011772120342357084
+  },
+  {
+   "iter": 596,
+   "loss": 0.0015668002888560295,
+   "track_rmse_m": 0.002598021412268281,
+   "smooth": 1.4487065982393688e-06,
+   "root_smooth": 2.9165045933865485e-09,
+   "selfcoll": 0.00011585677566472441,
+   "contact": 0.00011772383732022718
+  },
+  {
+   "iter": 597,
+   "loss": 0.0015658074989914894,
+   "track_rmse_m": 0.002597782062366605,
+   "smooth": 1.447991394343262e-06,
+   "root_smooth": 2.9134481493997555e-09,
+   "selfcoll": 0.00011577951954677701,
+   "contact": 0.00011772596917580813
+  },
+  {
+   "iter": 598,
+   "loss": 0.0015648301923647523,
+   "track_rmse_m": 0.0025975722819566727,
+   "smooth": 1.4474619547399925e-06,
+   "root_smooth": 2.9102755760845866e-09,
+   "selfcoll": 0.00011570274364203215,
+   "contact": 0.00011772871221182868
+  },
+  {
+   "iter": 599,
+   "loss": 0.0015638248296454549,
+   "track_rmse_m": 0.002597395796328783,
+   "smooth": 1.4467495930148289e-06,
+   "root_smooth": 2.907282636854802e-09,
+   "selfcoll": 0.00011562160943867639,
+   "contact": 0.00011773110600188375
+  }
+ ]
+}

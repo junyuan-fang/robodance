@@ -1,0 +1,34 @@
+{
+  "robot": "unitree_g1",
+  "foot_skate": {
+    "seq": "walk1",
+    "window": [
+      3196,
+      3214
+    ],
+    "foot": "right_toe_link",
+    "skate_cm_s_B1": 11.21,
+    "skate_cm_s_ours": 7.31,
+    "jerk_B1": 432.6,
+    "jerk_ours": 86.0,
+    "drift_rms_cm_B1": 2.727885206459413,
+    "drift_rms_cm_ours": 1.119206318127104,
+    "drift_p90_cm_B1": 6.266401149400546,
+    "drift_p90_cm_ours": 1.8730904671129527
+  },
+  "self_collision": {
+    "seq": "dance1",
+    "frame": 2164,
+    "selfcoll_frac_B1": 0.0756,
+    "selfcoll_frac_ours": 0.0246,
+    "peak_penetration_mm_B1": 54.5,
+    "peak_penetration_mm_ours": 0.0,
+    "jerk_B1": 1856.0,
+    "jerk_ours": 191.0
+  },
+  "provenance": {
+    "baseline": "per-frame IK (GMR), results/baseline_v0/metrics_lafan_{walk1,dance1}_20260721_1241.json",
+    "ours": "pareto_v0 k=0.05, results/pareto_v0/pareto_metrics_merged_20260721.json",
+    "render": "MuJoCo mj_forward (kinematic), unitree_g1 model"
+  }
+}

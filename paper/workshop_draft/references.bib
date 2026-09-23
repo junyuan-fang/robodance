@@ -1,0 +1,147 @@
+% references.bib for dancefleet Humanoids 2026 workshop submission
+%
+% Every entry below is sourced from notes/related_work.md (the project's
+% verified novelty survey, ~78 sub-agent verification passes against primary
+% sources, 2026-07-21). arXiv IDs and one-line descriptions are copied
+% directly from that file. Author lists / exact titles were NOT independently
+% re-verified against the arXiv abstract pages by this pass -- entries below
+% use the author/title information available in related_work.md and this
+% project's own notes; anything not directly confirmed is marked with a
+% "% TODO: verify bibtex entry" comment per the task's discipline requirement.
+% Before submission: re-check every entry against the live arXiv page
+% (title capitalization, full author list, venue) via `arxiv-id-date-validation`
+% skill or a direct fetch of https://arxiv.org/abs/<id>.
+
+% ---------------------------------------------------------------------------
+% 1. SPARK -- the closest prior work (notes/related_work.md, section 1)
+% ---------------------------------------------------------------------------
+% TODO: verify bibtex entry (author order/initials, exact title capitalization
+% not independently re-fetched from arxiv.org/abs/2603.11480 in this pass)
+@misc{spark2026,
+  title         = {SPARK: Skeleton-Parameter Aligned Retargeting on Humanoid Robots with Kinodynamic Trajectory Optimization},
+  author        = {Wang, Yuanhang and Liao, Qingyu and Zhang, Yuanyuan and Ren, Zhewei and Sreenath, Koushil and Xiong, Xiaobin},
+  year          = {2026},
+  eprint        = {2603.11480},
+  archiveprefix = {arXiv},
+  primaryclass  = {cs.RO},
+  note          = {arXiv:2603.11480}
+}
+
+% ---------------------------------------------------------------------------
+% 2. KDMR (notes/related_work.md, section 2 table)
+% ---------------------------------------------------------------------------
+% TODO: verify bibtex entry (full author list not confirmed in project notes;
+% only the arXiv ID and formulation summary are sourced from related_work.md)
+@misc{kdmr2026,
+  title         = {Kinematics-Dynamics Motion Retargeting for Humanoid Robots},
+  author        = {{KDMR Authors}},
+  year          = {2026},
+  eprint        = {2603.09956},
+  archiveprefix = {arXiv},
+  primaryclass  = {cs.RO},
+  note          = {arXiv:2603.09956}
+}
+
+% ---------------------------------------------------------------------------
+% 3. GMR -- our own pipeline's base tool (notes/related_work.md section 2;
+%    ICRA'26, per this project's CLAUDE.md / related_work.md citation)
+% ---------------------------------------------------------------------------
+% TODO: verify bibtex entry (author list beyond YanjieZe not independently
+% re-confirmed in this pass)
+@inproceedings{gmr2026,
+  title         = {GMR: General Motion Retargeting for Humanoid Robots},
+  author        = {Ze, Yanjie and others},
+  year          = {2026},
+  booktitle     = {IEEE International Conference on Robotics and Automation (ICRA)},
+  eprint        = {2510.02252},
+  archiveprefix = {arXiv},
+  primaryclass  = {cs.RO},
+  note          = {arXiv:2510.02252}
+}
+
+% ---------------------------------------------------------------------------
+% 4. Human2Humanoid (notes/related_work.md section 2 table)
+% ---------------------------------------------------------------------------
+% TODO: verify bibtex entry (author list not confirmed in project notes)
+@misc{human2humanoid2026,
+  title         = {Human2Humanoid: Cross-Morphology Motion Retargeting via Learned Correspondence},
+  author        = {{Human2Humanoid Authors}},
+  year          = {2026},
+  eprint        = {2606.03476},
+  archiveprefix = {arXiv},
+  primaryclass  = {cs.RO},
+  note          = {arXiv:2606.03476. TODO: verify exact title/author list against arxiv.org/abs/2606.03476}
+}
+
+% ---------------------------------------------------------------------------
+% 5. ReActor (notes/related_work.md section 2 table)
+% ---------------------------------------------------------------------------
+% TODO: verify bibtex entry (author list not confirmed in project notes)
+@misc{reactor2026,
+  title         = {ReActor: Bilevel Reinforcement-Learning Optimization for Humanoid Motion Retargeting},
+  author        = {{ReActor Authors}},
+  year          = {2026},
+  eprint        = {2605.06593},
+  archiveprefix = {arXiv},
+  primaryclass  = {cs.RO},
+  note          = {arXiv:2605.06593. TODO: verify exact title/author list against arxiv.org/pdf/2605.06593}
+}
+
+% ---------------------------------------------------------------------------
+% 6. NMR (notes/related_work.md section 2 table)
+% ---------------------------------------------------------------------------
+% TODO: verify bibtex entry (author list not confirmed in project notes)
+@misc{nmr2026,
+  title         = {NMR: Neural Motion Retargeting for Humanoid Robots},
+  author        = {{NMR Authors}},
+  year          = {2026},
+  eprint        = {2603.22201},
+  archiveprefix = {arXiv},
+  primaryclass  = {cs.RO},
+  note          = {arXiv:2603.22201. TODO: verify exact title/author list against arxiv.org/abs/2603.22201}
+}
+
+% ---------------------------------------------------------------------------
+% 7. cuRoboV2 (notes/related_work.md section 2 table)
+% ---------------------------------------------------------------------------
+% TODO: verify bibtex entry (author list not confirmed in project notes)
+@misc{curobov2_2026,
+  title         = {cuRobo V2: GPU-Accelerated B-Spline Trajectory Optimization for Robot Motion Generation},
+  author        = {{cuRoboV2 Authors}},
+  year          = {2026},
+  eprint        = {2603.05493},
+  archiveprefix = {arXiv},
+  primaryclass  = {cs.RO},
+  note          = {arXiv:2603.05493. TODO: verify exact title/author list against arxiv.org/abs/2603.05493}
+}
+
+% ---------------------------------------------------------------------------
+% 8. cuRobo (v1) -- the original CoRL 2023 paper, used as this project's
+%    kernel library (batched FK + self-collision CUDA kernels)
+% ---------------------------------------------------------------------------
+% TODO: verify bibtex entry (this is the well-known NVIDIA cuRobo CoRL 2023
+% paper; exact author list/venue not independently re-fetched in this pass)
+@inproceedings{curobo2023,
+  title         = {cuRobo: Parallelized Collision-Free Robot Motion Generation},
+  author        = {Sundaralingam, Balakumar and Hari, Siva Kumar Sastry and Fishman, Adam and Garrett, Caelan and Van Wyk, Karl and Blukis, Valts and Millane, Alexander and Oleynikova, Helen and Handa, Ankur and Ramos, Fabio and Ratliff, Nathan and Fox, Dieter},
+  year          = {2023},
+  booktitle     = {IEEE International Conference on Robotics and Automation (ICRA)},
+  note          = {NVIDIA cuRobo, used in this work as a kernel library (batched differentiable FK + self-collision CUDA kernels), not through its native TrajOptSolver -- see notes/curobo\_api\_assessment.md}
+}
+
+% ---------------------------------------------------------------------------
+% 9. LAFAN1 dataset -- Ubisoft, this paper's main quantitative benchmark
+% ---------------------------------------------------------------------------
+% TODO: verify bibtex entry (Harvey et al. SIGGRAPH 2020 is the well-known
+% LAFAN1/motion-in-betweening paper; exact title/venue not independently
+% re-fetched from the publisher in this pass)
+@article{lafan1_2020,
+  title   = {Robust Motion In-Betweening},
+  author  = {Harvey, F{\'e}lix G. and Yurick, Mike and Nowrouzezahrai, Derek and Pal, Christopher},
+  journal = {ACM Transactions on Graphics (TOG)},
+  volume  = {39},
+  number  = {4},
+  year    = {2020},
+  publisher = {ACM},
+  note    = {Introduces the LAFAN1 motion-capture dataset used as this paper's main benchmark}
+}

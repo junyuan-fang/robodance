@@ -1,0 +1,122 @@
+{
+ "rows": [
+  {
+   "robot": "unitree_g1",
+   "dof": 29,
+   "seq": "w_m2_turnaround",
+   "ratio_mean": 0.9126524329185486,
+   "fd_passed": true,
+   "json": "/home/xinmiao/code/dancefleet/curobo/../results/amass_v0/unitree_g1/null_space_unitree_g1_w_m2_turnaround_20260722_150418.json"
+  },
+  {
+   "robot": "unitree_g1",
+   "dof": 29,
+   "seq": "w_f1_turnaround",
+   "ratio_mean": 0.9356288313865662,
+   "fd_passed": true,
+   "json": "/home/xinmiao/code/dancefleet/curobo/../results/amass_v0/unitree_g1/null_space_unitree_g1_w_f1_turnaround_20260722_150422.json"
+  },
+  {
+   "robot": "unitree_g1",
+   "dof": 29,
+   "seq": "w_m1_turnchange",
+   "ratio_mean": 0.8756614923477173,
+   "fd_passed": true,
+   "json": "/home/xinmiao/code/dancefleet/curobo/../results/amass_v0/unitree_g1/null_space_unitree_g1_w_m1_turnchange_20260722_150424.json"
+  },
+  {
+   "robot": "unitree_g1",
+   "dof": 29,
+   "seq": "r_m2_hop",
+   "ratio_mean": 0.8886135816574097,
+   "fd_passed": true,
+   "json": "/home/xinmiao/code/dancefleet/curobo/../results/amass_v0/unitree_g1/null_space_unitree_g1_r_m2_hop_20260722_150426.json"
+  },
+  {
+   "robot": "unitree_g1",
+   "dof": 29,
+   "seq": "r_f1_standback",
+   "ratio_mean": 0.902832567691803,
+   "fd_passed": true,
+   "json": "/home/xinmiao/code/dancefleet/curobo/../results/amass_v0/unitree_g1/null_space_unitree_g1_r_f1_standback_20260722_150428.json"
+  },
+  {
+   "robot": "unitree_g1",
+   "dof": 29,
+   "seq": "r_m2_standback",
+   "ratio_mean": 0.9047051072120667,
+   "fd_passed": true,
+   "json": "/home/xinmiao/code/dancefleet/curobo/../results/amass_v0/unitree_g1/null_space_unitree_g1_r_m2_standback_20260722_150431.json"
+  },
+  {
+   "robot": "unitree_g1",
+   "dof": 29,
+   "seq": "mart_extended1",
+   "ratio_mean": 0.9206913113594055,
+   "fd_passed": true,
+   "json": "/home/xinmiao/code/dancefleet/curobo/../results/amass_v0/unitree_g1/null_space_unitree_g1_mart_extended1_20260722_150433.json"
+  },
+  {
+   "robot": "unitree_g1",
+   "dof": 29,
+   "seq": "mart_form1",
+   "ratio_mean": 0.9346370697021484,
+   "fd_passed": true,
+   "json": "/home/xinmiao/code/dancefleet/curobo/../results/amass_v0/unitree_g1/null_space_unitree_g1_mart_form1_20260722_150436.json"
+  },
+  {
+   "robot": "unitree_g1",
+   "dof": 29,
+   "seq": "kick_double",
+   "ratio_mean": 0.8671072125434875,
+   "fd_passed": true,
+   "json": "/home/xinmiao/code/dancefleet/curobo/../results/amass_v0/unitree_g1/null_space_unitree_g1_kick_double_20260722_150438.json"
+  },
+  {
+   "robot": "unitree_g1",
+   "dof": 29,
+   "seq": "mart_turnaround",
+   "ratio_mean": 0.9348383545875549,
+   "fd_passed": true,
+   "json": "/home/xinmiao/code/dancefleet/curobo/../results/amass_v0/unitree_g1/null_space_unitree_g1_mart_turnaround_20260722_150441.json"
+  },
+  {
+   "robot": "unitree_g1",
+   "dof": 29,
+   "seq": "gen_lookaround",
+   "ratio_mean": 0.9689496755599976,
+   "fd_passed": true,
+   "json": "/home/xinmiao/code/dancefleet/curobo/../results/amass_v0/unitree_g1/null_space_unitree_g1_gen_lookaround_20260722_150443.json"
+  },
+  {
+   "robot": "unitree_g1",
+   "dof": 29,
+   "seq": "gest_conversation",
+   "ratio_mean": 0.971069872379303,
+   "fd_passed": true,
+   "json": "/home/xinmiao/code/dancefleet/curobo/../results/amass_v0/unitree_g1/null_space_unitree_g1_gest_conversation_20260722_150446.json"
+  }
+ ],
+ "per_robot": [
+  {
+   "robot": "unitree_g1",
+   "dof": 29,
+   "mean_ratio": 0.918115625778834,
+   "n_seq": 12,
+   "per_seq": [
+    0.9126524329185486,
+    0.9356288313865662,
+    0.8756614923477173,
+    0.8886135816574097,
+    0.902832567691803,
+    0.9047051072120667,
+    0.9206913113594055,
+    0.9346370697021484,
+    0.8671072125434875,
+    0.9348383545875549,
+    0.9689496755599976,
+    0.971069872379303
+   ]
+  }
+ ]
+}

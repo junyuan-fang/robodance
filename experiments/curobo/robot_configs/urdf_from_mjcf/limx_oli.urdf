@@ -1,0 +1,1307 @@
+<robot name="limx_oli">
+  <link name="base_link">
+    <inertial>
+      <origin xyz="0.002916 -8e-06 0.041359" rpy="1.57142571 -1.04400832 -0.00035387808" />
+      <mass value="5.90496" />
+      <inertia ixx="0.0416288" iyy="0.0370522" izz="0.013916" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="-0.00231960207 -0.00019343577 0.0420973576" rpy="1.57764813 -1.45988141 -0.0129538584" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/base_link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="-0.00231960207 -0.00019343577 0.0420973576" rpy="1.57764813 -1.45988141 -0.0129538584" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/base_link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="left_hip_pitch_link">
+    <inertial>
+      <origin xyz="0.0019 0.001536 -0.086008" rpy="0.0377543235 -0.037607878 1.56821173" />
+      <mass value="2.25501" />
+      <inertia ixx="0.00381732" iyy="0.00323349" izz="0.00288619" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="-0.0113678762 0.00142446393 -0.0855151231" rpy="0.198993753 -0.0130372064 1.5038084" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/left_hip_pitch_link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="-0.0113678762 0.00142446393 -0.0855151231" rpy="0.198993753 -0.0130372064 1.5038084" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/left_hip_pitch_link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="left_hip_roll_link">
+    <inertial>
+      <origin xyz="0.00075 1e-05 -0.118609" rpy="0.0802283388 0.000418286434 1.55762052" />
+      <mass value="2.12181" />
+      <inertia ixx="0.00426704" iyy="0.00404598" izz="0.00233098" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="-1.27847729e-05 -2.63746776e-05 -0.0771633834" rpy="-0.00347300989 3.19324834e-05 1.57067362" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/left_hip_roll_link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="-1.27847729e-05 -2.63746776e-05 -0.0771633834" rpy="-0.00347300989 3.19324834e-05 1.57067362" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/left_hip_roll_link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="left_hip_sphere" />
+  <link name="left_hip_yaw_link">
+    <inertial>
+      <origin xyz="0.006364 0.000963 -0.143266" rpy="0.0608249445 -0.00529225551 1.56530549" />
+      <mass value="2.9941" />
+      <inertia ixx="0.0246096" iyy="0.0241756" izz="0.00478379" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="0.011547235 -0.00492710327 -0.0961135738" rpy="0.0542632827 0.0576023114 1.64417397" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/left_hip_yaw_link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.011547235 -0.00492710327 -0.0961135738" rpy="0.0542632827 0.0576023114 1.64417397" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/left_hip_yaw_link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="left_knee_link">
+    <inertial>
+      <origin xyz="0.008034 0.005502 -0.139341" rpy="-0.0870293463 0.0264003263 0.335508368" />
+      <mass value="3.00427" />
+      <inertia ixx="0.0269744" iyy="0.0267078" izz="0.0029388" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="0.0148409108 0.00750385711 -0.134705733" rpy="-0.111533962 0.0317898256 0.654296306" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/left_knee_link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.0148409108 0.00750385711 -0.134705733" rpy="-0.111533962 0.0317898256 0.654296306" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/left_knee_link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="left_ankle_pitch_link">
+    <inertial>
+      <origin xyz="0 0 0.001077" rpy="1.57079633 0 0" />
+      <mass value="0.042944" />
+      <inertia ixx="4e-06" iyy="4e-06" izz="2e-06" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="-5.46724466e-06 6.40765023e-06 0.00137870081" rpy="1.57079633 0 0" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/left_ankle_pitch_link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="-5.46724466e-06 6.40765023e-06 0.00137870081" rpy="1.57079633 0 0" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/left_ankle_pitch_link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="left_ankle_roll_link">
+    <inertial>
+      <origin xyz="0.00973558 0 -0.0353006" rpy="3.14159265 -1.45592021 0" />
+      <mass value="1.20942" />
+      <inertia ixx="0.00501301" iyy="0.00479683" izz="0.00087212" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="0.0192368653 2.49071106e-06 -0.0412826772" rpy="-3.14124143 -1.51777042 -0.000281259396" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/left_ankle_roll_link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.0192368653 2.49071106e-06 -0.0412826772" rpy="-3.14124143 -1.51777042 -0.000281259396" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/left_ankle_roll_link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="left_foot_end_link" />
+  <link name="left_toe_link" />
+  <link name="contact_foot_heel_L">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="1e-05" />
+      <inertia ixx="1e-11" iyy="1e-11" izz="1e-11" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+  </link>
+  <link name="contact_foot_center_L">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="1e-05" />
+      <inertia ixx="1e-11" iyy="1e-11" izz="1e-11" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+  </link>
+  <link name="contact_foot_tip_L">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="1e-05" />
+      <inertia ixx="1e-11" iyy="1e-11" izz="1e-11" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+  </link>
+  <link name="left_A_achilles_link">
+    <inertial>
+      <origin xyz="5.8e-05 0.014158 0.001949" rpy="1.68410578 -0.0699327073 0.29903352" />
+      <mass value="0.07344" />
+      <inertia ixx="3.42312e-05" iyy="2.9226e-05" izz="9.54279e-06" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="3.34823128e-05 0.0122255405 0.00167694681" rpy="1.70282965 -0.0361785539 0.266097672" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/left_A_achilles_link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="3.34823128e-05 0.0122255405 0.00167694681" rpy="1.70282965 -0.0361785539 0.266097672" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/left_A_achilles_link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="left_A_achilles_rod_link">
+    <inertial>
+      <origin xyz="0 0 -0.135046" rpy="0 0 0" />
+      <mass value="0.100994" />
+      <inertia ixx="0.000696" iyy="0.000696" izz="2e-06" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="1.83513711e-05 1.70997638e-07 -0.1349595" rpy="0.000129444565 -6.40798555e-06 1.60101308" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/left_A_achilles_rod_link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="1.83513711e-05 1.70997638e-07 -0.1349595" rpy="0.000129444565 -6.40798555e-06 1.60101308" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/left_A_achilles_rod_link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="left_B_achilles_link">
+    <inertial>
+      <origin xyz="5.8e-05 -0.014158 0.001949" rpy="1.45748687 -0.0699327073 -0.29903352" />
+      <mass value="0.07344" />
+      <inertia ixx="3.42312e-05" iyy="2.9226e-05" izz="9.54279e-06" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="3.35092539e-05 -0.0122170613 0.00167818776" rpy="1.43874079 -0.0360957668 -0.266000513" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/left_B_achilles_link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="3.35092539e-05 -0.0122170613 0.00167818776" rpy="1.43874079 -0.0360957668 -0.266000513" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/left_B_achilles_link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="left_B_achilles_rod_link">
+    <inertial>
+      <origin xyz="0 0 -0.09003" rpy="0 0 0" />
+      <mass value="0.068223" />
+      <inertia ixx="0.000221" iyy="0.000221" izz="2e-06" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="3.19445342e-06 -4.18436888e-07 -0.0890325372" rpy="2.08723411e-05 -1.6149903e-05 1.57079633" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/left_B_achilles_rod_link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="3.19445342e-06 -4.18436888e-07 -0.0890325372" rpy="2.08723411e-05 -1.6149903e-05 1.57079633" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/left_B_achilles_rod_link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="right_hip_pitch_link">
+    <inertial>
+      <origin xyz="0.0019 -0.001536 -0.086008" rpy="0.0351474349 0.00175876608 1.60159661" />
+      <mass value="2.25399" />
+      <inertia ixx="0.00381456" iyy="0.00323087" izz="0.00288757" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="-0.011364592 -0.00144561645 -0.085503531" rpy="0.194292527 0.0472968466 1.4989032" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/right_hip_pitch_link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="-0.011364592 -0.00144561645 -0.085503531" rpy="0.194292527 0.0472968466 1.4989032" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/right_hip_pitch_link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="right_hip_roll_link">
+    <inertial>
+      <origin xyz="0.000764 1e-05 -0.118627" rpy="0.081473572 0.000437764271 1.55754907" />
+      <mass value="2.12132" />
+      <inertia ixx="0.00426204" iyy="0.00404231" izz="0.00232865" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="-1.15238832e-05 -2.57299504e-05 -0.0771683611" rpy="-0.00350013847 7.67596453e-06 1.5706879" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/right_hip_roll_link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="-1.15238832e-05 -2.57299504e-05 -0.0771683611" rpy="-0.00350013847 7.67596453e-06 1.5706879" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/right_hip_roll_link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="right_hip_sphere" />
+  <link name="right_hip_yaw_link">
+    <inertial>
+      <origin xyz="0.006367 -0.000835 -0.143269" rpy="0.0607010368 0.00859968363 1.56663167" />
+      <mass value="2.9941" />
+      <inertia ixx="0.0246114" iyy="0.0241774" izz="0.00478317" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="0.0115553126 0.00474733293 -0.0961072123" rpy="0.0538822469 -0.0600905125 1.50652656" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/right_hip_yaw_link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.0115553126 0.00474733293 -0.0961072123" rpy="0.0538822469 -0.0600905125 1.50652656" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/right_hip_yaw_link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="right_knee_link">
+    <inertial>
+      <origin xyz="0.007541 -0.00542 -0.140219" rpy="0.0890149403 0.0204853012 -0.282206442" />
+      <mass value="2.94493" />
+      <inertia ixx="0.0266579" iyy="0.0263589" izz="0.00283417" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="0.0148688196 -0.00751758048 -0.134847904" rpy="0.111467183 0.0307659479 -0.645421113" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/right_knee_link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.0148688196 -0.00751758048 -0.134847904" rpy="0.111467183 0.0307659479 -0.645421113" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/right_knee_link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="right_ankle_pitch_link">
+    <inertial>
+      <origin xyz="0 0 0.001077" rpy="1.57079633 0 0" />
+      <mass value="0.042944" />
+      <inertia ixx="4e-06" iyy="4e-06" izz="2e-06" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="-5.52665549e-06 6.41854715e-06 0.00137887901" rpy="1.57079633 0 0" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/right_ankle_pitch_link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="-5.52665549e-06 6.41854715e-06 0.00137887901" rpy="1.57079633 0 0" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/right_ankle_pitch_link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="right_ankle_roll_link">
+    <inertial>
+      <origin xyz="0.00973558 0 -0.0353006" rpy="3.14159265 -1.45592021 0" />
+      <mass value="1.20942" />
+      <inertia ixx="0.00501301" iyy="0.00479683" izz="0.00087212" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="0.0192368653 2.49071106e-06 -0.0412826772" rpy="-3.14124143 -1.51777042 -0.000281259396" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/right_ankle_roll_link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.0192368653 2.49071106e-06 -0.0412826772" rpy="-3.14124143 -1.51777042 -0.000281259396" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/right_ankle_roll_link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="right_foot_end_link" />
+  <link name="right_toe_link" />
+  <link name="contact_foot_heel_R">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="1e-05" />
+      <inertia ixx="1e-11" iyy="1e-11" izz="1e-11" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+  </link>
+  <link name="contact_foot_center_R">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="1e-05" />
+      <inertia ixx="1e-11" iyy="1e-11" izz="1e-11" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+  </link>
+  <link name="contact_foot_tip_R">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="1e-05" />
+      <inertia ixx="1e-11" iyy="1e-11" izz="1e-11" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+  </link>
+  <link name="right_A_achilles_link">
+    <inertial>
+      <origin xyz="5.8e-05 -0.014158 0.001949" rpy="1.45748687 -0.0699327073 -0.29903352" />
+      <mass value="0.07344" />
+      <inertia ixx="3.42312e-05" iyy="2.9226e-05" izz="9.54279e-06" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="3.35092539e-05 -0.0122170613 0.00167818776" rpy="1.43874079 -0.0360957668 -0.266000513" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/right_A_achilles_link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="3.35092539e-05 -0.0122170613 0.00167818776" rpy="1.43874079 -0.0360957668 -0.266000513" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/right_A_achilles_link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="right_A_achilles_rod_link">
+    <inertial>
+      <origin xyz="0 0 -0.134954" rpy="0 0 0" />
+      <mass value="0.100994" />
+      <inertia ixx="0.000696" iyy="0.000696" izz="2e-06" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="4.07833768e-07 -3.85464596e-06 -0.136741914" rpy="5.40331844e-05 -7.55104548e-05 0" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/right_A_achilles_rod_link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="4.07833768e-07 -3.85464596e-06 -0.136741914" rpy="5.40331844e-05 -7.55104548e-05 0" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/right_A_achilles_rod_link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="right_B_achilles_link">
+    <inertial>
+      <origin xyz="5.8e-05 0.014158 0.001949" rpy="1.68410578 -0.0699327073 0.29903352" />
+      <mass value="0.07344" />
+      <inertia ixx="3.42312e-05" iyy="2.9226e-05" izz="9.54279e-06" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="3.34897024e-05 0.012225576 0.00167699325" rpy="1.70282441 -0.0361785152 0.266097815" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/right_B_achilles_link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="3.34897024e-05 0.012225576 0.00167699325" rpy="1.70282441 -0.0361785152 0.266097815" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/right_B_achilles_link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="right_B_achilles_rod_link">
+    <inertial>
+      <origin xyz="0 0 -0.09003" rpy="0 0 0" />
+      <mass value="0.068223" />
+      <inertia ixx="0.000221" iyy="0.000221" izz="2e-06" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="3.19445342e-06 -4.18436888e-07 -0.0890325372" rpy="2.08723411e-05 -1.6149903e-05 1.57079633" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/right_B_achilles_rod_link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="3.19445342e-06 -4.18436888e-07 -0.0890325372" rpy="2.08723411e-05 -1.6149903e-05 1.57079633" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/right_B_achilles_rod_link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="waist_yaw_link">
+    <inertial>
+      <origin xyz="0.019885 -0.000163 0.029632" rpy="0.569330168 -1.52474185 2.58184578" />
+      <mass value="0.654749" />
+      <inertia ixx="0.00115684" iyy="0.00110802" izz="0.000615135" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="0.0181069124 0.000117359639 0.0264182302" rpy="-0.0336124453 -1.46179074 -3.10008633" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/waist_yaw_link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.0181069124 0.000117359639 0.0264182302" rpy="-0.0336124453 -1.46179074 -3.10008633" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/waist_yaw_link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="waist_roll_link">
+    <inertial>
+      <origin xyz="0 0 -0.000149" rpy="1.57079633 -1.57079633 0" />
+      <mass value="0.291501" />
+      <inertia ixx="0.000164" iyy="0.00016" izz="3.6e-05" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="-2.94810661e-06 -1.9880643e-06 -9.94419161e-05" rpy="1.57079633 -1.57079633 0" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/waist_roll_link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="-2.94810661e-06 -1.9880643e-06 -9.94419161e-05" rpy="1.57079633 -1.57079633 0" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/waist_roll_link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="waist_pitch_link">
+    <inertial>
+      <origin xyz="-0.006815 3.8e-05 0.196229" rpy="-0.00185108258 -0.0147069076 0.00194403955" />
+      <mass value="11.8822" />
+      <inertia ixx="0.169245" iyy="0.136241" izz="0.104444" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="-0.00890090733 9.89956082e-05 0.208317544" rpy="0.00617532219 -0.0505603886 -0.000222636787" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/waist_pitch_link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="-0.00890090733 9.89956082e-05 0.208317544" rpy="0.00617532219 -0.0505603886 -0.000222636787" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/waist_pitch_link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="waist_A_link">
+    <inertial>
+      <origin xyz="0.027139 -0.012201 -0.009878" rpy="1.90432356 0.103949222 1.27981385" />
+      <mass value="0.191171" />
+      <inertia ixx="0.00018992" iyy="0.00018" izz="2.80803e-05" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="0.0295397755 -0.0158290643 -0.0107510333" rpy="1.90026822 0.117856965 1.24212923" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/waist_A_link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.0295397755 -0.0158290643 -0.0107510333" rpy="1.90026822 0.117856965 1.24212923" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/waist_A_link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="waist_A_rod_link">
+    <inertial>
+      <origin xyz="0 0 -0.032" rpy="0 0 1.57079633" />
+      <mass value="0.050183" />
+      <inertia ixx="3.3e-05" iyy="3.1e-05" izz="3e-06" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="-3.24008564e-06 -1.03268863e-06 -0.0320146188" rpy="0 0 1.57079633" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/waist_A_rod_link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="-3.24008564e-06 -1.03268863e-06 -0.0320146188" rpy="0 0 1.57079633" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/waist_A_rod_link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="waist_B_link">
+    <inertial>
+      <origin xyz="0.027139 0.012202 -0.009878" rpy="1.90432356 -0.103949222 1.86177881" />
+      <mass value="0.191171" />
+      <inertia ixx="0.00018992" iyy="0.00018" izz="2.80803e-05" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="0.0295360378 0.0158316511 -0.0107458296" rpy="1.90036656 -0.116174205 1.90022153" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/waist_B_link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.0295360378 0.0158316511 -0.0107458296" rpy="1.90036656 -0.116174205 1.90022153" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/waist_B_link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="waist_B_rod_link">
+    <inertial>
+      <origin xyz="0 0 -0.032" rpy="0 0 1.57079633" />
+      <mass value="0.050183" />
+      <inertia ixx="3.3e-05" iyy="3.1e-05" izz="3e-06" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="-3.24008564e-06 -1.03268863e-06 -0.0320146188" rpy="0 0 1.57079633" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/waist_B_rod_link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="-3.24008564e-06 -1.03268863e-06 -0.0320146188" rpy="0 0 1.57079633" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/waist_B_rod_link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="neck_sphere" />
+  <link name="head_yaw_link">
+    <inertial>
+      <origin xyz="-7e-05 0.002132 0.037884" rpy="0.0928110277 -0.137041047 0.216763282" />
+      <mass value="0.35819" />
+      <inertia ixx="0.000163282" iyy="0.000162189" izz="0.000145528" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="7.78707135e-05 0.00458864212 0.0362453486" rpy="-0.34461154 -0.0350923917 0.0072948308" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/neck_yaw_link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="7.78707135e-05 0.00458864212 0.0362453486" rpy="-0.34461154 -0.0350923917 0.0072948308" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/neck_yaw_link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="head_pitch_link">
+    <inertial>
+      <origin xyz="0.010255 -0.000319 0.069397" rpy="1.56518791 -1.35459104 -0.00166002864" />
+      <mass value="0.776041" />
+      <inertia ixx="0.00353783" iyy="0.00260718" izz="0.00233699" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="0.00249215576 -0.000114104332 0.072522155" rpy="1.56093303 -1.35304323 0.00230974995" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/neck_pitch_link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.00249215576 -0.000114104332 0.072522155" rpy="1.56093303 -1.35304323 0.00230974995" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/neck_pitch_link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="head_sphere" />
+  <link name="left_shoulder_pitch_link">
+    <inertial>
+      <origin xyz="0.003151 0.031104 -2.2e-05" rpy="-2.94982889 -1.57079633 0" />
+      <mass value="0.244765" />
+      <inertia ixx="0.000429" iyy="0.000371465" izz="0.000248535" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="-0.00200963326 0.0378304967 -5.08386659e-06" rpy="2.94470478 -1.57052092 0.22561575" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/left_shoulder_pitch_link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="-0.00200963326 0.0378304967 -5.08386659e-06" rpy="2.94470478 -1.57052092 0.22561575" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/left_shoulder_pitch_link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="left_shoulder_roll_link">
+    <inertial>
+      <origin xyz="0.003525 8.8e-05 -0.046695" rpy="0.000268692215 0.0718927681 -0.0040481212" />
+      <mass value="1.74074" />
+      <inertia ixx="0.00496658" iyy="0.004931" izz="0.00136542" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="-0.000285852486 0.000361114885 -0.045489726" rpy="-0.0319662165 -0.0125733982 1.18653843" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/left_shoulder_roll_link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="-0.000285852486 0.000361114885 -0.045489726" rpy="-0.0319662165 -0.0125733982 1.18653843" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/left_shoulder_roll_link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="left_shoulder_yaw_link">
+    <inertial>
+      <origin xyz="-0.010067 0.003571 -0.065207" rpy="0.0966321828 0.0452692665 -0.0693398605" />
+      <mass value="0.307657" />
+      <inertia ixx="0.000875418" iyy="0.00074071" izz="0.000400871" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="-0.00668544726 0.00325497605 -0.0650761577" rpy="0.120061241 0.00700659683 -0.00360114864" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/left_shoulder_yaw_link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="-0.00668544726 0.00325497605 -0.0650761577" rpy="0.120061241 0.00700659683 -0.00360114864" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/left_shoulder_yaw_link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="left_elbow_link">
+    <inertial>
+      <origin xyz="5.7e-05 0.004497 -0.027441" rpy="-0.000420495455 0.0650670487 1.69546492" />
+      <mass value="1.27546" />
+      <inertia ixx="0.00288485" iyy="0.00285163" izz="0.000879522" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="-6.35181017e-05 -0.00060866656 -0.0312499482" rpy="0.0260227432 -0.00486807108 -0.301115212" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/left_elbow_link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="-6.35181017e-05 -0.00060866656 -0.0312499482" rpy="0.0260227432 -0.00486807108 -0.301115212" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/left_elbow_link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="left_wrist_yaw_link">
+    <inertial>
+      <origin xyz="-0.00242 0.000421 -0.01484" rpy="1.5529473 0 0" />
+      <mass value="0.132906" />
+      <inertia ixx="0.000145" iyy="0.000142018" izz="8.59821e-05" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="-0.00269575982 -0.000945625232 -0.0202340363" rpy="1.55410113 -0.00296016188 -0.000216138789" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/left_wrist_yaw_link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="-0.00269575982 -0.000945625232 -0.0202340363" rpy="1.55410113 -0.00296016188 -0.000216138789" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/left_wrist_yaw_link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="left_wrist_pitch_link">
+    <inertial>
+      <origin xyz="0.001436 0.001303 -0.032233" rpy="-0.0425314359 0.0359443496 1.57137577" />
+      <mass value="0.658602" />
+      <inertia ixx="0.000963862" iyy="0.000953193" izz="0.000293945" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="-0.0014865197 -0.00122573657 -0.0331432366" rpy="0.046100657 -0.0407971377 1.60864256" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/left_wrist_pitch_link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="-0.0014865197 -0.00122573657 -0.0331432366" rpy="0.046100657 -0.0407971377 1.60864256" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/left_wrist_pitch_link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="left_wrist_roll_link">
+    <inertial>
+      <origin xyz="0.00468694 -0.00204249 -0.0887232" rpy="-0.0436299034 0.0396381031 1.40333802" />
+      <mass value="0.582445" />
+      <inertia ixx="0.00228235" iyy="0.00212286" izz="0.000439033" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="0.00199558658 -0.00255140823 -0.0785530047" rpy="-0.0589772012 0.0636171211 1.48377179" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/left_wrist_roll_link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.00199558658 -0.00255140823 -0.0785530047" rpy="-0.0589772012 0.0636171211 1.48377179" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/left_wrist_roll_link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00199558658 -0.00255140823 -0.0785530047" rpy="-0.0589772012 0.0636171211 1.48377179" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/left_wrist_roll_link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.00199558658 -0.00255140823 -0.0785530047" rpy="-0.0589772012 0.0636171211 1.48377179" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/left_wrist_roll_link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="left_hand_contact">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="1e-05" />
+      <inertia ixx="1e-11" iyy="1e-11" izz="1e-11" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+  </link>
+  <link name="left_hand_manip">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="1e-05" />
+      <inertia ixx="1e-11" iyy="1e-11" izz="1e-11" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+  </link>
+  <link name="right_shoulder_pitch_link">
+    <inertial>
+      <origin xyz="0.003151 -0.031104 -2.2e-05" rpy="2.94982889 -1.57079633 0" />
+      <mass value="0.244765" />
+      <inertia ixx="0.000429" iyy="0.000371465" izz="0.000248535" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="-0.00201011713 -0.0378298337 5.1222783e-06" rpy="0.220333094 -1.57051754 2.89258286" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/right_shoulder_pitch_link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="-0.00201011713 -0.0378298337 5.1222783e-06" rpy="0.220333094 -1.57051754 2.89258286" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/right_shoulder_pitch_link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="right_shoulder_roll_link">
+    <inertial>
+      <origin xyz="0.003553 8e-05 -0.046159" rpy="0.00434646091 0.0721777017 0.0556887645" />
+      <mass value="1.72741" />
+      <inertia ixx="0.00489858" iyy="0.00486389" izz="0.00135953" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="-0.000283759769 0.000348246504 -0.0454989926" rpy="-0.0321854735 -0.0120562091 1.19351383" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/right_shoulder_roll_link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="-0.000283759769 0.000348246504 -0.0454989926" rpy="-0.0321854735 -0.0120562091 1.19351383" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/right_shoulder_roll_link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="right_shoulder_yaw_link">
+    <inertial>
+      <origin xyz="-0.009999 -0.003523 -0.06579" rpy="-0.108178581 0.0468698469 0.0788078603" />
+      <mass value="0.306436" />
+      <inertia ixx="0.000872605" iyy="0.00073938" izz="0.000400015" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="-0.00656240281 -0.00348054429 -0.0651226324" rpy="-0.116295959 0.00670793966 -0.00552298961" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/right_shoulder_yaw_link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="-0.00656240281 -0.00348054429 -0.0651226324" rpy="-0.116295959 0.00670793966 -0.00552298961" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/right_shoulder_yaw_link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="right_elbow_link">
+    <inertial>
+      <origin xyz="5.7e-05 -0.004497 -0.027441" rpy="-0.000420495455 -0.0650670487 1.44612773" />
+      <mass value="1.27546" />
+      <inertia ixx="0.00288485" iyy="0.00285163" izz="0.000879522" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="0.000336873472 -0.000340924379 -0.0313018453" rpy="-0.0234661767 -0.008468662 -0.297911216" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/right_elbow_link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.000336873472 -0.000340924379 -0.0313018453" rpy="-0.0234661767 -0.008468662 -0.297911216" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/right_elbow_link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="right_wrist_yaw_link">
+    <inertial>
+      <origin xyz="-0.00242 -0.000421 -0.01484" rpy="1.58864536 0 0" />
+      <mass value="0.132906" />
+      <inertia ixx="0.000145" iyy="0.000142018" izz="8.59821e-05" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="3.36025539e-05 0.000229000554 -0.0202171762" rpy="1.58705784 -0.00751264855 -0.000856804224" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/right_wrist_yaw_link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="3.36025539e-05 0.000229000554 -0.0202171762" rpy="1.58705784 -0.00751264855 -0.000856804224" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/right_wrist_yaw_link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="right_wrist_pitch_link">
+    <inertial>
+      <origin xyz="0.001436 -0.001303 -0.032233" rpy="-0.0425314359 -0.0359443496 1.57021688" />
+      <mass value="0.658602" />
+      <inertia ixx="0.000963862" iyy="0.000953193" izz="0.000293945" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="-0.00146479359 -0.00123107438 -0.0331021241" rpy="0.0464108462 -0.0399990373 1.59709221" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/right_wrist_pitch_link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="-0.00146479359 -0.00123107438 -0.0331021241" rpy="0.0464108462 -0.0399990373 1.59709221" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/right_wrist_pitch_link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="right_wrist_roll_link">
+    <inertial>
+      <origin xyz="0.00468694 0.00204249 -0.0887232" rpy="-0.0436299034 -0.0396381031 1.73825464" />
+      <mass value="0.582445" />
+      <inertia ixx="0.00228235" iyy="0.00212286" izz="0.000439033" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="0.00200476295 0.00253821272 -0.0784526166" rpy="-0.0591073569 -0.0639516472 1.65548713" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/right_wrist_roll_link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.00200476295 0.00253821272 -0.0784526166" rpy="-0.0591073569 -0.0639516472 1.65548713" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/right_wrist_roll_link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00200476295 0.00253821272 -0.0784526166" rpy="-0.0591073569 -0.0639516472 1.65548713" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/right_wrist_roll_link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.00200476295 0.00253821272 -0.0784526166" rpy="-0.0591073569 -0.0639516472 1.65548713" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/limx_oli_ccrp/meshes/HU_D04_01/right_wrist_roll_link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="right_hand_contact">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="1e-05" />
+      <inertia ixx="1e-11" iyy="1e-11" izz="1e-11" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+  </link>
+  <link name="right_hand_manip">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="1e-05" />
+      <inertia ixx="1e-11" iyy="1e-11" izz="1e-11" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+  </link>
+  <joint name="left_hip_pitch_joint" type="revolute">
+    <origin xyz="0.017007 0.1283 0.0081917" rpy="0 0 0" />
+    <parent link="base_link" />
+    <child link="left_hip_pitch_link" />
+    <axis xyz="0 0.906307542 -0.422618787" />
+    <limit lower="-2.618" upper="2.618" effort="100" velocity="10" />
+  </joint>
+  <joint name="left_hip_roll_joint" type="revolute">
+    <origin xyz="-0.01 0.0016596 -0.0920417" rpy="0 0 0" />
+    <parent link="left_hip_pitch_link" />
+    <child link="left_hip_roll_link" />
+    <axis xyz="1 0 0" />
+    <limit lower="-0.8727" upper="2.094" effort="100" velocity="10" />
+  </joint>
+  <joint name="left_hip_sphere_fixed" type="fixed">
+    <origin xyz="0 0 0.0920417" rpy="0 0 0" />
+    <parent link="left_hip_roll_link" />
+    <child link="left_hip_sphere" />
+  </joint>
+  <joint name="left_hip_yaw_joint" type="revolute">
+    <origin xyz="0 0 -0.1774" rpy="0 0 0" />
+    <parent link="left_hip_roll_link" />
+    <child link="left_hip_yaw_link" />
+    <axis xyz="0 0 1" />
+    <limit lower="-2.618" upper="2.618" effort="100" velocity="10" />
+  </joint>
+  <joint name="left_knee_joint" type="revolute">
+    <origin xyz="0 0 -0.1976" rpy="0 0 0" />
+    <parent link="left_hip_yaw_link" />
+    <child link="left_knee_link" />
+    <axis xyz="0 1 0" />
+    <limit lower="-0.087" upper="2.583" effort="100" velocity="10" />
+  </joint>
+  <joint name="left_ankle_pitch_joint" type="revolute">
+    <origin xyz="0 0 -0.385" rpy="0 0 0" />
+    <parent link="left_knee_link" />
+    <child link="left_ankle_pitch_link" />
+    <axis xyz="0 1 0" />
+    <limit lower="-1.012" upper="0.611" effort="100" velocity="10" />
+  </joint>
+  <joint name="left_ankle_roll_joint" type="revolute">
+    <origin xyz="0 0 0" rpy="0 0 0" />
+    <parent link="left_ankle_pitch_link" />
+    <child link="left_ankle_roll_link" />
+    <axis xyz="1 0 0" />
+    <limit lower="-0.436" upper="0.436" effort="100" velocity="10" />
+  </joint>
+  <joint name="left_foot_end_link_fixed" type="fixed">
+    <origin xyz="-0.106 0 -0.0625" rpy="0 0 0" />
+    <parent link="left_ankle_roll_link" />
+    <child link="left_foot_end_link" />
+  </joint>
+  <joint name="left_toe_link_fixed" type="fixed">
+    <origin xyz="0.154 0 -0.0625" rpy="0 0 0" />
+    <parent link="left_ankle_roll_link" />
+    <child link="left_toe_link" />
+  </joint>
+  <joint name="contact_foot_heel_L_fixed" type="fixed">
+    <origin xyz="-0.106 0 -0.0625" rpy="0 0 0" />
+    <parent link="left_ankle_roll_link" />
+    <child link="contact_foot_heel_L" />
+  </joint>
+  <joint name="contact_foot_center_L_fixed" type="fixed">
+    <origin xyz="0 0 -0.0625" rpy="0 0 0" />
+    <parent link="left_ankle_roll_link" />
+    <child link="contact_foot_center_L" />
+  </joint>
+  <joint name="contact_foot_tip_L_fixed" type="fixed">
+    <origin xyz="0.154 0 -0.0625" rpy="0 0 0" />
+    <parent link="left_ankle_roll_link" />
+    <child link="contact_foot_tip_L" />
+  </joint>
+  <joint name="left_A_achilles_link_fixed" type="fixed">
+    <origin xyz="-0.0238 0 -0.115" rpy="0 0 0" />
+    <parent link="left_knee_link" />
+    <child link="left_A_achilles_link" />
+  </joint>
+  <joint name="left_A_achilles_rod_link_fixed" type="fixed">
+    <origin xyz="-0.0112 0.032692 0.0045" rpy="0 0 0" />
+    <parent link="left_A_achilles_link" />
+    <child link="left_A_achilles_rod_link" />
+  </joint>
+  <joint name="left_B_achilles_link_fixed" type="fixed">
+    <origin xyz="-0.0238 0 -0.205" rpy="0 0 0" />
+    <parent link="left_knee_link" />
+    <child link="left_B_achilles_link" />
+  </joint>
+  <joint name="left_B_achilles_rod_link_fixed" type="fixed">
+    <origin xyz="-0.0112 -0.032692 0.0045" rpy="0 0 0" />
+    <parent link="left_B_achilles_link" />
+    <child link="left_B_achilles_rod_link" />
+  </joint>
+  <joint name="right_hip_pitch_joint" type="revolute">
+    <origin xyz="0.017007 -0.1283 0.0081917" rpy="0 0 0" />
+    <parent link="base_link" />
+    <child link="right_hip_pitch_link" />
+    <axis xyz="0 0.906307542 0.422618787" />
+    <limit lower="-2.618" upper="2.618" effort="100" velocity="10" />
+  </joint>
+  <joint name="right_hip_roll_joint" type="revolute">
+    <origin xyz="-0.01 -0.0016596 -0.0920417" rpy="0 0 0" />
+    <parent link="right_hip_pitch_link" />
+    <child link="right_hip_roll_link" />
+    <axis xyz="1 0 0" />
+    <limit lower="-2.094" upper="0.8727" effort="100" velocity="10" />
+  </joint>
+  <joint name="right_hip_sphere_fixed" type="fixed">
+    <origin xyz="0 0 0.0920417" rpy="0 0 0" />
+    <parent link="right_hip_roll_link" />
+    <child link="right_hip_sphere" />
+  </joint>
+  <joint name="right_hip_yaw_joint" type="revolute">
+    <origin xyz="0 0 -0.1774" rpy="0 0 0" />
+    <parent link="right_hip_roll_link" />
+    <child link="right_hip_yaw_link" />
+    <axis xyz="0 0 1" />
+    <limit lower="-2.618" upper="2.618" effort="100" velocity="10" />
+  </joint>
+  <joint name="right_knee_joint" type="revolute">
+    <origin xyz="0 0 -0.1976" rpy="0 0 0" />
+    <parent link="right_hip_yaw_link" />
+    <child link="right_knee_link" />
+    <axis xyz="0 1 0" />
+    <limit lower="-0.087" upper="2.583" effort="100" velocity="10" />
+  </joint>
+  <joint name="right_ankle_pitch_joint" type="revolute">
+    <origin xyz="0 0 -0.385" rpy="0 0 0" />
+    <parent link="right_knee_link" />
+    <child link="right_ankle_pitch_link" />
+    <axis xyz="0 1 0" />
+    <limit lower="-1.012" upper="0.611" effort="100" velocity="10" />
+  </joint>
+  <joint name="right_ankle_roll_joint" type="revolute">
+    <origin xyz="0 0 0" rpy="0 0 0" />
+    <parent link="right_ankle_pitch_link" />
+    <child link="right_ankle_roll_link" />
+    <axis xyz="1 0 0" />
+    <limit lower="-0.436" upper="0.436" effort="100" velocity="10" />
+  </joint>
+  <joint name="right_foot_end_link_fixed" type="fixed">
+    <origin xyz="-0.106 0 -0.0625" rpy="0 0 0" />
+    <parent link="right_ankle_roll_link" />
+    <child link="right_foot_end_link" />
+  </joint>
+  <joint name="right_toe_link_fixed" type="fixed">
+    <origin xyz="0.154 0 -0.0625" rpy="0 0 0" />
+    <parent link="right_ankle_roll_link" />
+    <child link="right_toe_link" />
+  </joint>
+  <joint name="contact_foot_heel_R_fixed" type="fixed">
+    <origin xyz="-0.106 0 -0.0625" rpy="0 0 0" />
+    <parent link="right_ankle_roll_link" />
+    <child link="contact_foot_heel_R" />
+  </joint>
+  <joint name="contact_foot_center_R_fixed" type="fixed">
+    <origin xyz="0 0 -0.0625" rpy="0 0 0" />
+    <parent link="right_ankle_roll_link" />
+    <child link="contact_foot_center_R" />
+  </joint>
+  <joint name="contact_foot_tip_R_fixed" type="fixed">
+    <origin xyz="0.154 0 -0.0625" rpy="0 0 0" />
+    <parent link="right_ankle_roll_link" />
+    <child link="contact_foot_tip_R" />
+  </joint>
+  <joint name="right_A_achilles_link_fixed" type="fixed">
+    <origin xyz="-0.0238 0 -0.115" rpy="0 0 0" />
+    <parent link="right_knee_link" />
+    <child link="right_A_achilles_link" />
+  </joint>
+  <joint name="right_A_achilles_rod_link_fixed" type="fixed">
+    <origin xyz="-0.0112 -0.032692 0.0045" rpy="0 0 0" />
+    <parent link="right_A_achilles_link" />
+    <child link="right_A_achilles_rod_link" />
+  </joint>
+  <joint name="right_B_achilles_link_fixed" type="fixed">
+    <origin xyz="-0.0238 0 -0.205" rpy="0 0 0" />
+    <parent link="right_knee_link" />
+    <child link="right_B_achilles_link" />
+  </joint>
+  <joint name="right_B_achilles_rod_link_fixed" type="fixed">
+    <origin xyz="-0.0112 0.032692 0.0045" rpy="0 0 0" />
+    <parent link="right_B_achilles_link" />
+    <child link="right_B_achilles_rod_link" />
+  </joint>
+  <joint name="waist_yaw_joint" type="revolute">
+    <origin xyz="0 0 0.10239" rpy="0 0 0" />
+    <parent link="base_link" />
+    <child link="waist_yaw_link" />
+    <axis xyz="0 0 1" />
+    <limit lower="-2.618" upper="2.618" effort="100" velocity="10" />
+  </joint>
+  <joint name="waist_roll_joint" type="revolute">
+    <origin xyz="0 0 0.057" rpy="0 0 0" />
+    <parent link="waist_yaw_link" />
+    <child link="waist_roll_link" />
+    <axis xyz="1 0 0" />
+    <limit lower="-0.524" upper="0.524" effort="100" velocity="10" />
+  </joint>
+  <joint name="waist_pitch_joint" type="revolute">
+    <origin xyz="0 0 0" rpy="0 0 0" />
+    <parent link="waist_roll_link" />
+    <child link="waist_pitch_link" />
+    <axis xyz="0 1 0" />
+    <limit lower="-0.524" upper="0.785" effort="100" velocity="10" />
+  </joint>
+  <joint name="waist_A_link_fixed" type="fixed">
+    <origin xyz="0 0.0934 0.064" rpy="0 0 0" />
+    <parent link="waist_pitch_link" />
+    <child link="waist_A_link" />
+  </joint>
+  <joint name="waist_A_rod_link_fixed" type="fixed">
+    <origin xyz="0.063899 -0.0334 -0.023257" rpy="0 0 0" />
+    <parent link="waist_A_link" />
+    <child link="waist_A_rod_link" />
+  </joint>
+  <joint name="waist_B_link_fixed" type="fixed">
+    <origin xyz="0 -0.0934 0.064" rpy="0 0 0" />
+    <parent link="waist_pitch_link" />
+    <child link="waist_B_link" />
+  </joint>
+  <joint name="waist_B_rod_link_fixed" type="fixed">
+    <origin xyz="0.063899 0.0334 -0.023257" rpy="0 0 0" />
+    <parent link="waist_B_link" />
+    <child link="waist_B_rod_link" />
+  </joint>
+  <joint name="neck_sphere_fixed" type="fixed">
+    <origin xyz="0 0 0.2822" rpy="0 0 0" />
+    <parent link="waist_pitch_link" />
+    <child link="neck_sphere" />
+  </joint>
+  <joint name="head_yaw_joint" type="revolute">
+    <origin xyz="-0.013 0 0.3882" rpy="0 0 0" />
+    <parent link="waist_pitch_link" />
+    <child link="head_yaw_link" />
+    <axis xyz="0 0 1" />
+    <limit lower="-0.785" upper="0.785" effort="100" velocity="10" />
+  </joint>
+  <joint name="head_pitch_joint" type="revolute">
+    <origin xyz="0 0 0.0395" rpy="0 0 0" />
+    <parent link="head_yaw_link" />
+    <child link="head_pitch_link" />
+    <axis xyz="0 1 0" />
+    <limit lower="-0.524" upper="0.785" effort="100" velocity="10" />
+  </joint>
+  <joint name="head_sphere_fixed" type="fixed">
+    <origin xyz="0 0 0.1" rpy="0 0 0" />
+    <parent link="head_pitch_link" />
+    <child link="head_sphere" />
+  </joint>
+  <joint name="left_shoulder_pitch_joint" type="revolute">
+    <origin xyz="0 0.1589 0.2822" rpy="0 0 0" />
+    <parent link="waist_pitch_link" />
+    <child link="left_shoulder_pitch_link" />
+    <axis xyz="0 1 0" />
+    <limit lower="-2.792" upper="2.792" effort="100" velocity="10" />
+  </joint>
+  <joint name="left_shoulder_roll_joint" type="revolute">
+    <origin xyz="0 0.055 0" rpy="0 0 0" />
+    <parent link="left_shoulder_pitch_link" />
+    <child link="left_shoulder_roll_link" />
+    <axis xyz="1 0 0" />
+    <limit lower="-0.087" upper="3.229" effort="100" velocity="10" />
+  </joint>
+  <joint name="left_shoulder_yaw_joint" type="revolute">
+    <origin xyz="0 0 -0.1306" rpy="0 0 0" />
+    <parent link="left_shoulder_roll_link" />
+    <child link="left_shoulder_yaw_link" />
+    <axis xyz="0 0 1" />
+    <limit lower="-3.403" upper="1.571" effort="100" velocity="10" />
+  </joint>
+  <joint name="left_elbow_joint" type="revolute">
+    <origin xyz="0 0 -0.1157" rpy="0 0 0" />
+    <parent link="left_shoulder_yaw_link" />
+    <child link="left_elbow_link" />
+    <axis xyz="0 1 0" />
+    <limit lower="-2.443" upper="1.571" effort="100" velocity="10" />
+  </joint>
+  <joint name="left_wrist_yaw_joint" type="revolute">
+    <origin xyz="0 0.001 -0.1188" rpy="0 0 0" />
+    <parent link="left_elbow_link" />
+    <child link="left_wrist_yaw_link" />
+    <axis xyz="0 0 1" />
+    <limit lower="-2.356" upper="0.785" effort="100" velocity="10" />
+  </joint>
+  <joint name="left_wrist_pitch_joint" type="revolute">
+    <origin xyz="0 0 -0.0342" rpy="0 0 0" />
+    <parent link="left_wrist_yaw_link" />
+    <child link="left_wrist_pitch_link" />
+    <axis xyz="0 1 0" />
+    <limit lower="-1.571" upper="1.571" effort="100" velocity="10" />
+  </joint>
+  <joint name="left_wrist_roll_joint" type="revolute">
+    <origin xyz="0 0 -0.065" rpy="0 0 0" />
+    <parent link="left_wrist_pitch_link" />
+    <child link="left_wrist_roll_link" />
+    <axis xyz="1 0 0" />
+    <limit lower="-1.571" upper="1.571" effort="100" velocity="10" />
+  </joint>
+  <joint name="left_hand_contact_fixed" type="fixed">
+    <origin xyz="0 0 -0.058" rpy="0 0 0" />
+    <parent link="left_wrist_roll_link" />
+    <child link="left_hand_contact" />
+  </joint>
+  <joint name="left_hand_manip_fixed" type="fixed">
+    <origin xyz="0 0 -0.058" rpy="-0 1.57079633 0" />
+    <parent link="left_wrist_roll_link" />
+    <child link="left_hand_manip" />
+  </joint>
+  <joint name="right_shoulder_pitch_joint" type="revolute">
+    <origin xyz="0 -0.1589 0.2822" rpy="0 0 0" />
+    <parent link="waist_pitch_link" />
+    <child link="right_shoulder_pitch_link" />
+    <axis xyz="0 1 0" />
+    <limit lower="-2.792" upper="2.792" effort="100" velocity="10" />
+  </joint>
+  <joint name="right_shoulder_roll_joint" type="revolute">
+    <origin xyz="0 -0.055 0" rpy="0 0 0" />
+    <parent link="right_shoulder_pitch_link" />
+    <child link="right_shoulder_roll_link" />
+    <axis xyz="1 0 0" />
+    <limit lower="-3.229" upper="0.087" effort="100" velocity="10" />
+  </joint>
+  <joint name="right_shoulder_yaw_joint" type="revolute">
+    <origin xyz="0 0 -0.1306" rpy="0 0 0" />
+    <parent link="right_shoulder_roll_link" />
+    <child link="right_shoulder_yaw_link" />
+    <axis xyz="0 0 1" />
+    <limit lower="-1.571" upper="3.403" effort="100" velocity="10" />
+  </joint>
+  <joint name="right_elbow_joint" type="revolute">
+    <origin xyz="0 0 -0.1157" rpy="0 0 0" />
+    <parent link="right_shoulder_yaw_link" />
+    <child link="right_elbow_link" />
+    <axis xyz="0 1 0" />
+    <limit lower="-2.443" upper="1.571" effort="100" velocity="10" />
+  </joint>
+  <joint name="right_wrist_yaw_joint" type="revolute">
+    <origin xyz="0 -0.001 -0.1188" rpy="0 0 0" />
+    <parent link="right_elbow_link" />
+    <child link="right_wrist_yaw_link" />
+    <axis xyz="0 0 1" />
+    <limit lower="-0.785" upper="2.356" effort="100" velocity="10" />
+  </joint>
+  <joint name="right_wrist_pitch_joint" type="revolute">
+    <origin xyz="0 0 -0.0342" rpy="0 0 0" />
+    <parent link="right_wrist_yaw_link" />
+    <child link="right_wrist_pitch_link" />
+    <axis xyz="0 1 0" />
+    <limit lower="-1.571" upper="1.571" effort="100" velocity="10" />
+  </joint>
+  <joint name="right_wrist_roll_joint" type="revolute">
+    <origin xyz="0 0 -0.065" rpy="0 0 0" />
+    <parent link="right_wrist_pitch_link" />
+    <child link="right_wrist_roll_link" />
+    <axis xyz="1 0 0" />
+    <limit lower="-1.571" upper="1.571" effort="100" velocity="10" />
+  </joint>
+  <joint name="right_hand_contact_fixed" type="fixed">
+    <origin xyz="0 0 -0.058" rpy="0 0 0" />
+    <parent link="right_wrist_roll_link" />
+    <child link="right_hand_contact" />
+  </joint>
+  <joint name="right_hand_manip_fixed" type="fixed">
+    <origin xyz="0 0 -0.058" rpy="-0 1.57079633 0" />
+    <parent link="right_wrist_roll_link" />
+    <child link="right_hand_manip" />
+  </joint>
+</robot>

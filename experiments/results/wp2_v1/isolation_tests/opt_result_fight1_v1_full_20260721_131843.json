@@ -1,0 +1,72 @@
+{
+ "dance": "fight1",
+ "preset": "v1_full",
+ "pkl_out": "/tmp/claude-1001/-home-xinmiao-code/bfaa2f9b-373b-49e8-b721-9e5c23f002a6/scratchpad/isolation_fight1/g1_lafan_fight1_wp2_v1_full_20260721_131843.pkl",
+ "T": 7347,
+ "n_iters": 600,
+ "wall_time_s": 2.847984790802002,
+ "mean_track_err_mm": 19.81381457298994,
+ "max_track_err_mm": 448.2177793979645,
+ "jerk_q_before": 0.0073417616076767445,
+ "jerk_q_after": 4.3305408325977623e-05,
+ "jerk_root_before": 4.296310362406075e-05,
+ "jerk_root_after": 5.446815976029029e-07,
+ "selfcoll_frames_before": 2917,
+ "selfcoll_frames_after": 2292,
+ "weights": {
+  "tracking": 30.0,
+  "smooth": 2000.0,
+  "selfcoll": 150.0,
+  "contact": 10.0,
+  "root_smooth": 100000.0,
+  "use_toe_contact": true,
+  "tracking_huber_delta": 0.03
+ },
+ "history_tail": [
+  {
+   "iter": 595,
+   "loss": 0.17125728726387024,
+   "track_rmse_m": 0.024279959499835968,
+   "smooth": 4.351634197519161e-05,
+   "root_smooth": 5.471256372402422e-07,
+   "selfcoll": 7.15100031811744e-05,
+   "contact": 0.00011000547237927094
+  },
+  {
+   "iter": 596,
+   "loss": 0.17112697660923004,
+   "track_rmse_m": 0.024283820763230324,
+   "smooth": 4.3474188714753836e-05,
+   "root_smooth": 5.466359880301752e-07,
+   "selfcoll": 7.150079909479246e-05,
+   "contact": 0.00010987569839926437
+  },
+  {
+   "iter": 597,
+   "loss": 0.17099620401859283,
+   "track_rmse_m": 0.024287667125463486,
+   "smooth": 4.343180626165122e-05,
+   "root_smooth": 5.4614724831481e-07,
+   "selfcoll": 7.149121665861458e-05,
+   "contact": 0.0001097454660339281
+  },
+  {
+   "iter": 598,
+   "loss": 0.17086617648601532,
+   "track_rmse_m": 0.02429148368537426,
+   "smooth": 4.338968938100152e-05,
+   "root_smooth": 5.456562917061092e-07,
+   "selfcoll": 7.148485019570217e-05,
+   "contact": 0.00010961497173411772
+  },
+  {
+   "iter": 599,
+   "loss": 0.1707356572151184,
+   "track_rmse_m": 0.024295298382639885,
+   "smooth": 4.3347386963432655e-05,
+   "root_smooth": 5.451711331261322e-07,
+   "selfcoll": 7.147383439587429e-05,
+   "contact": 0.00010948511771857738
+  }
+ ]
+}

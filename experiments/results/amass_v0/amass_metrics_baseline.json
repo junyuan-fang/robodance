@@ -1,0 +1,3842 @@
+{
+ "generated": "2026-07-22 14:52:05",
+ "manifest": "results/amass_v0/amass_manifest_baseline.json",
+ "rows": [
+  {
+   "robot": "noetix_n2",
+   "seq": "w_m2_turnaround",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/noetix_n2_amass_w_m2_turnaround.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/noetix_n2_amass_w_m2_turnaround.pkl",
+   "skate_cm_s": 39.79,
+   "jerk_mean_rad_s3": 388.6,
+   "root_jerk_m_s3": 32.11,
+   "selfcoll_frame_frac": 0.0044,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "base_link",
+    "L_arm_elbow_Link",
+    "R_arm_elbow_Link",
+    "L_leg_ankle_link",
+    "R_leg_ankle_link"
+   ]
+  },
+  {
+   "robot": "noetix_n2",
+   "seq": "w_f1_turnaround",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/noetix_n2_amass_w_f1_turnaround.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/noetix_n2_amass_w_f1_turnaround.pkl",
+   "skate_cm_s": 21.49,
+   "jerk_mean_rad_s3": 338.7,
+   "root_jerk_m_s3": 26.75,
+   "selfcoll_frame_frac": 0.0629,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "base_link",
+    "L_arm_elbow_Link",
+    "R_arm_elbow_Link",
+    "L_leg_ankle_link",
+    "R_leg_ankle_link"
+   ]
+  },
+  {
+   "robot": "noetix_n2",
+   "seq": "w_m1_turnchange",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/noetix_n2_amass_w_m1_turnchange.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/noetix_n2_amass_w_m1_turnchange.pkl",
+   "skate_cm_s": 15.17,
+   "jerk_mean_rad_s3": 262.7,
+   "root_jerk_m_s3": 36.26,
+   "selfcoll_frame_frac": 0.0275,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "base_link",
+    "L_arm_elbow_Link",
+    "R_arm_elbow_Link",
+    "L_leg_ankle_link",
+    "R_leg_ankle_link"
+   ]
+  },
+  {
+   "robot": "noetix_n2",
+   "seq": "r_m2_hop",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/noetix_n2_amass_r_m2_hop.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/noetix_n2_amass_r_m2_hop.pkl",
+   "skate_cm_s": 43.7,
+   "jerk_mean_rad_s3": 955.9,
+   "root_jerk_m_s3": 72.0,
+   "selfcoll_frame_frac": 0.0074,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "base_link",
+    "L_arm_elbow_Link",
+    "R_arm_elbow_Link",
+    "L_leg_ankle_link",
+    "R_leg_ankle_link"
+   ]
+  },
+  {
+   "robot": "noetix_n2",
+   "seq": "r_f1_standback",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/noetix_n2_amass_r_f1_standback.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/noetix_n2_amass_r_f1_standback.pkl",
+   "skate_cm_s": 9.52,
+   "jerk_mean_rad_s3": 501.1,
+   "root_jerk_m_s3": 29.76,
+   "selfcoll_frame_frac": 0.0,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "base_link",
+    "L_arm_elbow_Link",
+    "R_arm_elbow_Link",
+    "L_leg_ankle_link",
+    "R_leg_ankle_link"
+   ]
+  },
+  {
+   "robot": "noetix_n2",
+   "seq": "r_m2_standback",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/noetix_n2_amass_r_m2_standback.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/noetix_n2_amass_r_m2_standback.pkl",
+   "skate_cm_s": 27.0,
+   "jerk_mean_rad_s3": 569.2,
+   "root_jerk_m_s3": 46.09,
+   "selfcoll_frame_frac": 0.0057,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "base_link",
+    "L_arm_elbow_Link",
+    "R_arm_elbow_Link",
+    "L_leg_ankle_link",
+    "R_leg_ankle_link"
+   ]
+  },
+  {
+   "robot": "noetix_n2",
+   "seq": "mart_extended1",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/noetix_n2_amass_mart_extended1.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/noetix_n2_amass_mart_extended1.pkl",
+   "skate_cm_s": 11.59,
+   "jerk_mean_rad_s3": 960.6,
+   "root_jerk_m_s3": 63.65,
+   "selfcoll_frame_frac": 0.0282,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "base_link",
+    "L_arm_elbow_Link",
+    "R_arm_elbow_Link",
+    "L_leg_ankle_link",
+    "R_leg_ankle_link"
+   ]
+  },
+  {
+   "robot": "noetix_n2",
+   "seq": "mart_form1",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/noetix_n2_amass_mart_form1.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/noetix_n2_amass_mart_form1.pkl",
+   "skate_cm_s": 10.3,
+   "jerk_mean_rad_s3": 1000.1,
+   "root_jerk_m_s3": 63.28,
+   "selfcoll_frame_frac": 0.009,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "base_link",
+    "L_arm_elbow_Link",
+    "R_arm_elbow_Link",
+    "L_leg_ankle_link",
+    "R_leg_ankle_link"
+   ]
+  },
+  {
+   "robot": "noetix_n2",
+   "seq": "kick_double",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/noetix_n2_amass_kick_double.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/noetix_n2_amass_kick_double.pkl",
+   "skate_cm_s": 31.15,
+   "jerk_mean_rad_s3": 837.9,
+   "root_jerk_m_s3": 197.25,
+   "selfcoll_frame_frac": 1.0,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [
+    "foot 'left_foot_end_link' only reaches within 8cm of the estimated leg-chain floor (z=0.024) on 1.7% of frames (< 3% threshold) -- suspicious pick or an ungrounded/airborne clip"
+   ],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "base_link",
+    "L_arm_elbow_Link",
+    "R_arm_elbow_Link",
+    "L_leg_ankle_link",
+    "R_leg_ankle_link"
+   ]
+  },
+  {
+   "robot": "noetix_n2",
+   "seq": "mart_turnaround",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/noetix_n2_amass_mart_turnaround.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/noetix_n2_amass_mart_turnaround.pkl",
+   "skate_cm_s": 4.18,
+   "jerk_mean_rad_s3": 116.4,
+   "root_jerk_m_s3": 16.59,
+   "selfcoll_frame_frac": 0.0,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "base_link",
+    "L_arm_elbow_Link",
+    "R_arm_elbow_Link",
+    "L_leg_ankle_link",
+    "R_leg_ankle_link"
+   ]
+  },
+  {
+   "robot": "noetix_n2",
+   "seq": "gen_lookaround",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/noetix_n2_amass_gen_lookaround.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/noetix_n2_amass_gen_lookaround.pkl",
+   "skate_cm_s": 0.44,
+   "jerk_mean_rad_s3": 34.4,
+   "root_jerk_m_s3": 8.52,
+   "selfcoll_frame_frac": 0.0,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "base_link",
+    "L_arm_elbow_Link",
+    "R_arm_elbow_Link",
+    "L_leg_ankle_link",
+    "R_leg_ankle_link"
+   ]
+  },
+  {
+   "robot": "noetix_n2",
+   "seq": "gest_conversation",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/noetix_n2_amass_gest_conversation.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/noetix_n2_amass_gest_conversation.pkl",
+   "skate_cm_s": 1.02,
+   "jerk_mean_rad_s3": 148.9,
+   "root_jerk_m_s3": 13.2,
+   "selfcoll_frame_frac": 0.0,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "base_link",
+    "L_arm_elbow_Link",
+    "R_arm_elbow_Link",
+    "L_leg_ankle_link",
+    "R_leg_ankle_link"
+   ]
+  },
+  {
+   "robot": "unitree_h1",
+   "seq": "w_m2_turnaround",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/h1_amass_w_m2_turnaround.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/h1_amass_w_m2_turnaround.pkl",
+   "skate_cm_s": 30.64,
+   "jerk_mean_rad_s3": 460.0,
+   "root_jerk_m_s3": 54.87,
+   "selfcoll_frame_frac": 0.36,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "pelvis",
+    "left_elbow_link",
+    "right_elbow_link",
+    "left_ankle_link",
+    "right_ankle_link"
+   ]
+  },
+  {
+   "robot": "unitree_h1",
+   "seq": "w_f1_turnaround",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/h1_amass_w_f1_turnaround.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/h1_amass_w_f1_turnaround.pkl",
+   "skate_cm_s": 23.3,
+   "jerk_mean_rad_s3": 335.7,
+   "root_jerk_m_s3": 47.12,
+   "selfcoll_frame_frac": 0.3585,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "pelvis",
+    "left_elbow_link",
+    "right_elbow_link",
+    "left_ankle_link",
+    "right_ankle_link"
+   ]
+  },
+  {
+   "robot": "unitree_h1",
+   "seq": "w_m1_turnchange",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/h1_amass_w_m1_turnchange.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/h1_amass_w_m1_turnchange.pkl",
+   "skate_cm_s": 24.6,
+   "jerk_mean_rad_s3": 293.5,
+   "root_jerk_m_s3": 66.01,
+   "selfcoll_frame_frac": 0.1047,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "pelvis",
+    "left_elbow_link",
+    "right_elbow_link",
+    "left_ankle_link",
+    "right_ankle_link"
+   ]
+  },
+  {
+   "robot": "unitree_h1",
+   "seq": "r_m2_hop",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/h1_amass_r_m2_hop.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/h1_amass_r_m2_hop.pkl",
+   "skate_cm_s": 39.19,
+   "jerk_mean_rad_s3": 1023.7,
+   "root_jerk_m_s3": 134.86,
+   "selfcoll_frame_frac": 0.2667,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "pelvis",
+    "left_elbow_link",
+    "right_elbow_link",
+    "left_ankle_link",
+    "right_ankle_link"
+   ]
+  },
+  {
+   "robot": "unitree_h1",
+   "seq": "r_f1_standback",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/h1_amass_r_f1_standback.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/h1_amass_r_f1_standback.pkl",
+   "skate_cm_s": 14.31,
+   "jerk_mean_rad_s3": 539.0,
+   "root_jerk_m_s3": 59.44,
+   "selfcoll_frame_frac": 0.0,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "pelvis",
+    "left_elbow_link",
+    "right_elbow_link",
+    "left_ankle_link",
+    "right_ankle_link"
+   ]
+  },
+  {
+   "robot": "unitree_h1",
+   "seq": "r_m2_standback",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/h1_amass_r_m2_standback.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/h1_amass_r_m2_standback.pkl",
+   "skate_cm_s": 6.61,
+   "jerk_mean_rad_s3": 750.3,
+   "root_jerk_m_s3": 92.38,
+   "selfcoll_frame_frac": 0.0,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "pelvis",
+    "left_elbow_link",
+    "right_elbow_link",
+    "left_ankle_link",
+    "right_ankle_link"
+   ]
+  },
+  {
+   "robot": "unitree_h1",
+   "seq": "mart_extended1",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/h1_amass_mart_extended1.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/h1_amass_mart_extended1.pkl",
+   "skate_cm_s": 10.3,
+   "jerk_mean_rad_s3": 946.3,
+   "root_jerk_m_s3": 101.67,
+   "selfcoll_frame_frac": 0.1495,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "pelvis",
+    "left_elbow_link",
+    "right_elbow_link",
+    "left_ankle_link",
+    "right_ankle_link"
+   ]
+  },
+  {
+   "robot": "unitree_h1",
+   "seq": "mart_form1",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/h1_amass_mart_form1.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/h1_amass_mart_form1.pkl",
+   "skate_cm_s": 15.24,
+   "jerk_mean_rad_s3": 941.6,
+   "root_jerk_m_s3": 105.0,
+   "selfcoll_frame_frac": 0.3135,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "pelvis",
+    "left_elbow_link",
+    "right_elbow_link",
+    "left_ankle_link",
+    "right_ankle_link"
+   ]
+  },
+  {
+   "robot": "unitree_h1",
+   "seq": "kick_double",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/h1_amass_kick_double.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/h1_amass_kick_double.pkl",
+   "skate_cm_s": 34.33,
+   "jerk_mean_rad_s3": 730.4,
+   "root_jerk_m_s3": 234.85,
+   "selfcoll_frame_frac": 0.4286,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [
+    "foot 'right_foot_end_link' only reaches within 8cm of the estimated leg-chain floor (z=-0.186) on 0.0% of frames (< 3% threshold) -- suspicious pick or an ungrounded/airborne clip"
+   ],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "pelvis",
+    "left_elbow_link",
+    "right_elbow_link",
+    "left_ankle_link",
+    "right_ankle_link"
+   ]
+  },
+  {
+   "robot": "unitree_h1",
+   "seq": "mart_turnaround",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/h1_amass_mart_turnaround.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/h1_amass_mart_turnaround.pkl",
+   "skate_cm_s": 4.23,
+   "jerk_mean_rad_s3": 157.0,
+   "root_jerk_m_s3": 28.09,
+   "selfcoll_frame_frac": 0.3907,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "pelvis",
+    "left_elbow_link",
+    "right_elbow_link",
+    "left_ankle_link",
+    "right_ankle_link"
+   ]
+  },
+  {
+   "robot": "unitree_h1",
+   "seq": "gen_lookaround",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/h1_amass_gen_lookaround.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/h1_amass_gen_lookaround.pkl",
+   "skate_cm_s": 0.61,
+   "jerk_mean_rad_s3": 31.4,
+   "root_jerk_m_s3": 14.59,
+   "selfcoll_frame_frac": 0.0,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "pelvis",
+    "left_elbow_link",
+    "right_elbow_link",
+    "left_ankle_link",
+    "right_ankle_link"
+   ]
+  },
+  {
+   "robot": "unitree_h1",
+   "seq": "gest_conversation",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/h1_amass_gest_conversation.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/h1_amass_gest_conversation.pkl",
+   "skate_cm_s": 1.49,
+   "jerk_mean_rad_s3": 134.3,
+   "root_jerk_m_s3": 24.19,
+   "selfcoll_frame_frac": 0.1479,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "pelvis",
+    "left_elbow_link",
+    "right_elbow_link",
+    "left_ankle_link",
+    "right_ankle_link"
+   ]
+  },
+  {
+   "robot": "booster_t1",
+   "seq": "w_m2_turnaround",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/booster_t1_amass_w_m2_turnaround.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/booster_t1_amass_w_m2_turnaround.pkl",
+   "skate_cm_s": 59.66,
+   "jerk_mean_rad_s3": 376.2,
+   "root_jerk_m_s3": 41.54,
+   "selfcoll_frame_frac": 0.3867,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "Trunk",
+    "left_hand_link",
+    "right_hand_link",
+    "left_foot_link",
+    "right_foot_link"
+   ]
+  },
+  {
+   "robot": "booster_t1",
+   "seq": "w_f1_turnaround",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/booster_t1_amass_w_f1_turnaround.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/booster_t1_amass_w_f1_turnaround.pkl",
+   "skate_cm_s": 20.77,
+   "jerk_mean_rad_s3": 321.5,
+   "root_jerk_m_s3": 33.97,
+   "selfcoll_frame_frac": 0.5094,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "Trunk",
+    "left_hand_link",
+    "right_hand_link",
+    "left_foot_link",
+    "right_foot_link"
+   ]
+  },
+  {
+   "robot": "booster_t1",
+   "seq": "w_m1_turnchange",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/booster_t1_amass_w_m1_turnchange.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/booster_t1_amass_w_m1_turnchange.pkl",
+   "skate_cm_s": 19.53,
+   "jerk_mean_rad_s3": 275.8,
+   "root_jerk_m_s3": 42.95,
+   "selfcoll_frame_frac": 0.0,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "Trunk",
+    "left_hand_link",
+    "right_hand_link",
+    "left_foot_link",
+    "right_foot_link"
+   ]
+  },
+  {
+   "robot": "booster_t1",
+   "seq": "r_m2_hop",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/booster_t1_amass_r_m2_hop.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/booster_t1_amass_r_m2_hop.pkl",
+   "skate_cm_s": 52.41,
+   "jerk_mean_rad_s3": 1235.0,
+   "root_jerk_m_s3": 111.52,
+   "selfcoll_frame_frac": 0.6222,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "Trunk",
+    "left_hand_link",
+    "right_hand_link",
+    "left_foot_link",
+    "right_foot_link"
+   ]
+  },
+  {
+   "robot": "booster_t1",
+   "seq": "r_f1_standback",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/booster_t1_amass_r_f1_standback.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/booster_t1_amass_r_f1_standback.pkl",
+   "skate_cm_s": 15.26,
+   "jerk_mean_rad_s3": 392.4,
+   "root_jerk_m_s3": 37.77,
+   "selfcoll_frame_frac": 0.4375,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "Trunk",
+    "left_hand_link",
+    "right_hand_link",
+    "left_foot_link",
+    "right_foot_link"
+   ]
+  },
+  {
+   "robot": "booster_t1",
+   "seq": "r_m2_standback",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/booster_t1_amass_r_m2_standback.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/booster_t1_amass_r_m2_standback.pkl",
+   "skate_cm_s": 30.72,
+   "jerk_mean_rad_s3": 451.6,
+   "root_jerk_m_s3": 60.54,
+   "selfcoll_frame_frac": 0.3046,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "Trunk",
+    "left_hand_link",
+    "right_hand_link",
+    "left_foot_link",
+    "right_foot_link"
+   ]
+  },
+  {
+   "robot": "booster_t1",
+   "seq": "mart_extended1",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/booster_t1_amass_mart_extended1.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/booster_t1_amass_mart_extended1.pkl",
+   "skate_cm_s": 12.41,
+   "jerk_mean_rad_s3": 740.4,
+   "root_jerk_m_s3": 78.07,
+   "selfcoll_frame_frac": 0.2292,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "Trunk",
+    "left_hand_link",
+    "right_hand_link",
+    "left_foot_link",
+    "right_foot_link"
+   ]
+  },
+  {
+   "robot": "booster_t1",
+   "seq": "mart_form1",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/booster_t1_amass_mart_form1.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/booster_t1_amass_mart_form1.pkl",
+   "skate_cm_s": 9.45,
+   "jerk_mean_rad_s3": 856.3,
+   "root_jerk_m_s3": 75.15,
+   "selfcoll_frame_frac": 0.8577,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "Trunk",
+    "left_hand_link",
+    "right_hand_link",
+    "left_foot_link",
+    "right_foot_link"
+   ]
+  },
+  {
+   "robot": "booster_t1",
+   "seq": "kick_double",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/booster_t1_amass_kick_double.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/booster_t1_amass_kick_double.pkl",
+   "skate_cm_s": 18.71,
+   "jerk_mean_rad_s3": 1040.7,
+   "root_jerk_m_s3": 182.09,
+   "selfcoll_frame_frac": 0.7647,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "Trunk",
+    "left_hand_link",
+    "right_hand_link",
+    "left_foot_link",
+    "right_foot_link"
+   ]
+  },
+  {
+   "robot": "booster_t1",
+   "seq": "mart_turnaround",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/booster_t1_amass_mart_turnaround.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/booster_t1_amass_mart_turnaround.pkl",
+   "skate_cm_s": 3.04,
+   "jerk_mean_rad_s3": 106.2,
+   "root_jerk_m_s3": 20.86,
+   "selfcoll_frame_frac": 0.0,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "Trunk",
+    "left_hand_link",
+    "right_hand_link",
+    "left_foot_link",
+    "right_foot_link"
+   ]
+  },
+  {
+   "robot": "booster_t1",
+   "seq": "gen_lookaround",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/booster_t1_amass_gen_lookaround.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/booster_t1_amass_gen_lookaround.pkl",
+   "skate_cm_s": 0.42,
+   "jerk_mean_rad_s3": 38.5,
+   "root_jerk_m_s3": 9.18,
+   "selfcoll_frame_frac": 0.0,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "Trunk",
+    "left_hand_link",
+    "right_hand_link",
+    "left_foot_link",
+    "right_foot_link"
+   ]
+  },
+  {
+   "robot": "booster_t1",
+   "seq": "gest_conversation",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/booster_t1_amass_gest_conversation.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/booster_t1_amass_gest_conversation.pkl",
+   "skate_cm_s": 1.07,
+   "jerk_mean_rad_s3": 130.9,
+   "root_jerk_m_s3": 16.2,
+   "selfcoll_frame_frac": 0.0953,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "Trunk",
+    "left_hand_link",
+    "right_hand_link",
+    "left_foot_link",
+    "right_foot_link"
+   ]
+  },
+  {
+   "robot": "pm01",
+   "seq": "w_m2_turnaround",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/pm01_amass_w_m2_turnaround.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/pm01_amass_w_m2_turnaround.pkl",
+   "skate_cm_s": 34.98,
+   "jerk_mean_rad_s3": 385.5,
+   "root_jerk_m_s3": 58.22,
+   "selfcoll_frame_frac": 0.04,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "LINK_BASE",
+    "LINK_ELBOW_YAW_L",
+    "LINK_ELBOW_YAW_R",
+    "LINK_ANKLE_ROLL_L",
+    "LINK_ANKLE_ROLL_R"
+   ]
+  },
+  {
+   "robot": "pm01",
+   "seq": "w_f1_turnaround",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/pm01_amass_w_f1_turnaround.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/pm01_amass_w_f1_turnaround.pkl",
+   "skate_cm_s": 20.48,
+   "jerk_mean_rad_s3": 313.0,
+   "root_jerk_m_s3": 47.62,
+   "selfcoll_frame_frac": 0.0031,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "LINK_BASE",
+    "LINK_ELBOW_YAW_L",
+    "LINK_ELBOW_YAW_R",
+    "LINK_ANKLE_ROLL_L",
+    "LINK_ANKLE_ROLL_R"
+   ]
+  },
+  {
+   "robot": "pm01",
+   "seq": "w_m1_turnchange",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/pm01_amass_w_m1_turnchange.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/pm01_amass_w_m1_turnchange.pkl",
+   "skate_cm_s": 14.19,
+   "jerk_mean_rad_s3": 261.1,
+   "root_jerk_m_s3": 64.4,
+   "selfcoll_frame_frac": 0.0,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "LINK_BASE",
+    "LINK_ELBOW_YAW_L",
+    "LINK_ELBOW_YAW_R",
+    "LINK_ANKLE_ROLL_L",
+    "LINK_ANKLE_ROLL_R"
+   ]
+  },
+  {
+   "robot": "pm01",
+   "seq": "r_m2_hop",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/pm01_amass_r_m2_hop.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/pm01_amass_r_m2_hop.pkl",
+   "skate_cm_s": 41.34,
+   "jerk_mean_rad_s3": 906.9,
+   "root_jerk_m_s3": 169.64,
+   "selfcoll_frame_frac": 0.0741,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "LINK_BASE",
+    "LINK_ELBOW_YAW_L",
+    "LINK_ELBOW_YAW_R",
+    "LINK_ANKLE_ROLL_L",
+    "LINK_ANKLE_ROLL_R"
+   ]
+  },
+  {
+   "robot": "pm01",
+   "seq": "r_f1_standback",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/pm01_amass_r_f1_standback.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/pm01_amass_r_f1_standback.pkl",
+   "skate_cm_s": 10.27,
+   "jerk_mean_rad_s3": 509.6,
+   "root_jerk_m_s3": 59.76,
+   "selfcoll_frame_frac": 0.0,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "LINK_BASE",
+    "LINK_ELBOW_YAW_L",
+    "LINK_ELBOW_YAW_R",
+    "LINK_ANKLE_ROLL_L",
+    "LINK_ANKLE_ROLL_R"
+   ]
+  },
+  {
+   "robot": "pm01",
+   "seq": "r_m2_standback",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/pm01_amass_r_m2_standback.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/pm01_amass_r_m2_standback.pkl",
+   "skate_cm_s": 3.13,
+   "jerk_mean_rad_s3": 451.3,
+   "root_jerk_m_s3": 84.55,
+   "selfcoll_frame_frac": 0.0172,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "LINK_BASE",
+    "LINK_ELBOW_YAW_L",
+    "LINK_ELBOW_YAW_R",
+    "LINK_ANKLE_ROLL_L",
+    "LINK_ANKLE_ROLL_R"
+   ]
+  },
+  {
+   "robot": "pm01",
+   "seq": "mart_extended1",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/pm01_amass_mart_extended1.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/pm01_amass_mart_extended1.pkl",
+   "skate_cm_s": 13.33,
+   "jerk_mean_rad_s3": 915.2,
+   "root_jerk_m_s3": 91.26,
+   "selfcoll_frame_frac": 0.0233,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "LINK_BASE",
+    "LINK_ELBOW_YAW_L",
+    "LINK_ELBOW_YAW_R",
+    "LINK_ANKLE_ROLL_L",
+    "LINK_ANKLE_ROLL_R"
+   ]
+  },
+  {
+   "robot": "pm01",
+   "seq": "mart_form1",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/pm01_amass_mart_form1.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/pm01_amass_mart_form1.pkl",
+   "skate_cm_s": 9.4,
+   "jerk_mean_rad_s3": 944.9,
+   "root_jerk_m_s3": 94.96,
+   "selfcoll_frame_frac": 0.1153,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "LINK_BASE",
+    "LINK_ELBOW_YAW_L",
+    "LINK_ELBOW_YAW_R",
+    "LINK_ANKLE_ROLL_L",
+    "LINK_ANKLE_ROLL_R"
+   ]
+  },
+  {
+   "robot": "pm01",
+   "seq": "kick_double",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/pm01_amass_kick_double.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/pm01_amass_kick_double.pkl",
+   "skate_cm_s": 42.49,
+   "jerk_mean_rad_s3": 934.2,
+   "root_jerk_m_s3": 208.69,
+   "selfcoll_frame_frac": 0.605,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "LINK_BASE",
+    "LINK_ELBOW_YAW_L",
+    "LINK_ELBOW_YAW_R",
+    "LINK_ANKLE_ROLL_L",
+    "LINK_ANKLE_ROLL_R"
+   ]
+  },
+  {
+   "robot": "pm01",
+   "seq": "mart_turnaround",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/pm01_amass_mart_turnaround.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/pm01_amass_mart_turnaround.pkl",
+   "skate_cm_s": 2.9,
+   "jerk_mean_rad_s3": 108.2,
+   "root_jerk_m_s3": 24.76,
+   "selfcoll_frame_frac": 1.0,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "LINK_BASE",
+    "LINK_ELBOW_YAW_L",
+    "LINK_ELBOW_YAW_R",
+    "LINK_ANKLE_ROLL_L",
+    "LINK_ANKLE_ROLL_R"
+   ]
+  },
+  {
+   "robot": "pm01",
+   "seq": "gen_lookaround",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/pm01_amass_gen_lookaround.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/pm01_amass_gen_lookaround.pkl",
+   "skate_cm_s": 0.47,
+   "jerk_mean_rad_s3": 41.6,
+   "root_jerk_m_s3": 12.14,
+   "selfcoll_frame_frac": 0.0084,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "LINK_BASE",
+    "LINK_ELBOW_YAW_L",
+    "LINK_ELBOW_YAW_R",
+    "LINK_ANKLE_ROLL_L",
+    "LINK_ANKLE_ROLL_R"
+   ]
+  },
+  {
+   "robot": "pm01",
+   "seq": "gest_conversation",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/pm01_amass_gest_conversation.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/pm01_amass_gest_conversation.pkl",
+   "skate_cm_s": 1.01,
+   "jerk_mean_rad_s3": 141.3,
+   "root_jerk_m_s3": 21.79,
+   "selfcoll_frame_frac": 0.0026,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "LINK_BASE",
+    "LINK_ELBOW_YAW_L",
+    "LINK_ELBOW_YAW_R",
+    "LINK_ANKLE_ROLL_L",
+    "LINK_ANKLE_ROLL_R"
+   ]
+  },
+  {
+   "robot": "pnd_adam",
+   "seq": "w_m2_turnaround",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/pnd_adam_amass_w_m2_turnaround.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/pnd_adam_amass_w_m2_turnaround.pkl",
+   "skate_cm_s": 42.42,
+   "jerk_mean_rad_s3": 424.6,
+   "root_jerk_m_s3": 70.1,
+   "selfcoll_frame_frac": 0.0,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "pelvis",
+    "wristYawLeft",
+    "wristYawRight",
+    "toeLeft",
+    "toeRight"
+   ]
+  },
+  {
+   "robot": "pnd_adam",
+   "seq": "w_f1_turnaround",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/pnd_adam_amass_w_f1_turnaround.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/pnd_adam_amass_w_f1_turnaround.pkl",
+   "skate_cm_s": 27.08,
+   "jerk_mean_rad_s3": 366.3,
+   "root_jerk_m_s3": 52.86,
+   "selfcoll_frame_frac": 0.0,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "pelvis",
+    "wristYawLeft",
+    "wristYawRight",
+    "toeLeft",
+    "toeRight"
+   ]
+  },
+  {
+   "robot": "pnd_adam",
+   "seq": "w_m1_turnchange",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/pnd_adam_amass_w_m1_turnchange.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/pnd_adam_amass_w_m1_turnchange.pkl",
+   "skate_cm_s": 14.18,
+   "jerk_mean_rad_s3": 327.5,
+   "root_jerk_m_s3": 79.76,
+   "selfcoll_frame_frac": 0.0,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "pelvis",
+    "wristYawLeft",
+    "wristYawRight",
+    "toeLeft",
+    "toeRight"
+   ]
+  },
+  {
+   "robot": "pnd_adam",
+   "seq": "r_m2_hop",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/pnd_adam_amass_r_m2_hop.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/pnd_adam_amass_r_m2_hop.pkl",
+   "skate_cm_s": 27.14,
+   "jerk_mean_rad_s3": 988.7,
+   "root_jerk_m_s3": 207.53,
+   "selfcoll_frame_frac": 0.0,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "pelvis",
+    "wristYawLeft",
+    "wristYawRight",
+    "toeLeft",
+    "toeRight"
+   ]
+  },
+  {
+   "robot": "pnd_adam",
+   "seq": "r_f1_standback",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/pnd_adam_amass_r_f1_standback.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/pnd_adam_amass_r_f1_standback.pkl",
+   "skate_cm_s": 3.8,
+   "jerk_mean_rad_s3": 515.7,
+   "root_jerk_m_s3": 70.83,
+   "selfcoll_frame_frac": 0.0,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "pelvis",
+    "wristYawLeft",
+    "wristYawRight",
+    "toeLeft",
+    "toeRight"
+   ]
+  },
+  {
+   "robot": "pnd_adam",
+   "seq": "r_m2_standback",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/pnd_adam_amass_r_m2_standback.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/pnd_adam_amass_r_m2_standback.pkl",
+   "skate_cm_s": 5.18,
+   "jerk_mean_rad_s3": 531.6,
+   "root_jerk_m_s3": 116.72,
+   "selfcoll_frame_frac": 0.0,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "pelvis",
+    "wristYawLeft",
+    "wristYawRight",
+    "toeLeft",
+    "toeRight"
+   ]
+  },
+  {
+   "robot": "pnd_adam",
+   "seq": "mart_extended1",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/pnd_adam_amass_mart_extended1.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/pnd_adam_amass_mart_extended1.pkl",
+   "skate_cm_s": 13.43,
+   "jerk_mean_rad_s3": 1008.4,
+   "root_jerk_m_s3": 119.56,
+   "selfcoll_frame_frac": 0.0,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "pelvis",
+    "wristYawLeft",
+    "wristYawRight",
+    "toeLeft",
+    "toeRight"
+   ]
+  },
+  {
+   "robot": "pnd_adam",
+   "seq": "mart_form1",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/pnd_adam_amass_mart_form1.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/pnd_adam_amass_mart_form1.pkl",
+   "skate_cm_s": 9.75,
+   "jerk_mean_rad_s3": 1098.4,
+   "root_jerk_m_s3": 125.0,
+   "selfcoll_frame_frac": 0.0,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "pelvis",
+    "wristYawLeft",
+    "wristYawRight",
+    "toeLeft",
+    "toeRight"
+   ]
+  },
+  {
+   "robot": "pnd_adam",
+   "seq": "kick_double",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/pnd_adam_amass_kick_double.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/pnd_adam_amass_kick_double.pkl",
+   "skate_cm_s": 30.51,
+   "jerk_mean_rad_s3": 907.5,
+   "root_jerk_m_s3": 290.12,
+   "selfcoll_frame_frac": 0.0252,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [
+    "foot 'left_foot_end_link' only reaches within 8cm of the estimated leg-chain floor (z=-0.163) on 0.8% of frames (< 3% threshold) -- suspicious pick or an ungrounded/airborne clip"
+   ],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "pelvis",
+    "wristYawLeft",
+    "wristYawRight",
+    "toeLeft",
+    "toeRight"
+   ]
+  },
+  {
+   "robot": "pnd_adam",
+   "seq": "mart_turnaround",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/pnd_adam_amass_mart_turnaround.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/pnd_adam_amass_mart_turnaround.pkl",
+   "skate_cm_s": 4.16,
+   "jerk_mean_rad_s3": 190.6,
+   "root_jerk_m_s3": 31.98,
+   "selfcoll_frame_frac": 0.0,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "pelvis",
+    "wristYawLeft",
+    "wristYawRight",
+    "toeLeft",
+    "toeRight"
+   ]
+  },
+  {
+   "robot": "pnd_adam",
+   "seq": "gen_lookaround",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/pnd_adam_amass_gen_lookaround.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/pnd_adam_amass_gen_lookaround.pkl",
+   "skate_cm_s": 0.76,
+   "jerk_mean_rad_s3": 42.0,
+   "root_jerk_m_s3": 15.29,
+   "selfcoll_frame_frac": 0.0,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "pelvis",
+    "wristYawLeft",
+    "wristYawRight",
+    "toeLeft",
+    "toeRight"
+   ]
+  },
+  {
+   "robot": "pnd_adam",
+   "seq": "gest_conversation",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/pnd_adam_amass_gest_conversation.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/pnd_adam_amass_gest_conversation.pkl",
+   "skate_cm_s": 1.88,
+   "jerk_mean_rad_s3": 167.1,
+   "root_jerk_m_s3": 29.16,
+   "selfcoll_frame_frac": 0.0,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "pelvis",
+    "wristYawLeft",
+    "wristYawRight",
+    "toeLeft",
+    "toeRight"
+   ]
+  },
+  {
+   "robot": "unitree_h1_2",
+   "seq": "w_m2_turnaround",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/h1_2_amass_w_m2_turnaround.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/h1_2_amass_w_m2_turnaround.pkl",
+   "skate_cm_s": 26.94,
+   "jerk_mean_rad_s3": 427.1,
+   "root_jerk_m_s3": 54.83,
+   "selfcoll_frame_frac": 0.0,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "pelvis",
+    "left_wrist_yaw_link",
+    "right_wrist_yaw_link",
+    "left_ankle_roll_link",
+    "right_ankle_roll_link"
+   ]
+  },
+  {
+   "robot": "unitree_h1_2",
+   "seq": "w_f1_turnaround",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/h1_2_amass_w_f1_turnaround.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/h1_2_amass_w_f1_turnaround.pkl",
+   "skate_cm_s": 19.56,
+   "jerk_mean_rad_s3": 350.5,
+   "root_jerk_m_s3": 46.44,
+   "selfcoll_frame_frac": 0.0,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "pelvis",
+    "left_wrist_yaw_link",
+    "right_wrist_yaw_link",
+    "left_ankle_roll_link",
+    "right_ankle_roll_link"
+   ]
+  },
+  {
+   "robot": "unitree_h1_2",
+   "seq": "w_m1_turnchange",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/h1_2_amass_w_m1_turnchange.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/h1_2_amass_w_m1_turnchange.pkl",
+   "skate_cm_s": 12.43,
+   "jerk_mean_rad_s3": 276.5,
+   "root_jerk_m_s3": 65.69,
+   "selfcoll_frame_frac": 0.0,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "pelvis",
+    "left_wrist_yaw_link",
+    "right_wrist_yaw_link",
+    "left_ankle_roll_link",
+    "right_ankle_roll_link"
+   ]
+  },
+  {
+   "robot": "unitree_h1_2",
+   "seq": "r_m2_hop",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/h1_2_amass_r_m2_hop.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/h1_2_amass_r_m2_hop.pkl",
+   "skate_cm_s": 27.21,
+   "jerk_mean_rad_s3": 891.9,
+   "root_jerk_m_s3": 132.78,
+   "selfcoll_frame_frac": 0.0,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "pelvis",
+    "left_wrist_yaw_link",
+    "right_wrist_yaw_link",
+    "left_ankle_roll_link",
+    "right_ankle_roll_link"
+   ]
+  },
+  {
+   "robot": "unitree_h1_2",
+   "seq": "r_f1_standback",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/h1_2_amass_r_f1_standback.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/h1_2_amass_r_f1_standback.pkl",
+   "skate_cm_s": 5.11,
+   "jerk_mean_rad_s3": 524.8,
+   "root_jerk_m_s3": 57.79,
+   "selfcoll_frame_frac": 0.0,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "pelvis",
+    "left_wrist_yaw_link",
+    "right_wrist_yaw_link",
+    "left_ankle_roll_link",
+    "right_ankle_roll_link"
+   ]
+  },
+  {
+   "robot": "unitree_h1_2",
+   "seq": "r_m2_standback",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/h1_2_amass_r_m2_standback.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/h1_2_amass_r_m2_standback.pkl",
+   "skate_cm_s": 1.86,
+   "jerk_mean_rad_s3": 527.2,
+   "root_jerk_m_s3": 89.73,
+   "selfcoll_frame_frac": 0.0,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "pelvis",
+    "left_wrist_yaw_link",
+    "right_wrist_yaw_link",
+    "left_ankle_roll_link",
+    "right_ankle_roll_link"
+   ]
+  },
+  {
+   "robot": "unitree_h1_2",
+   "seq": "mart_extended1",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/h1_2_amass_mart_extended1.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/h1_2_amass_mart_extended1.pkl",
+   "skate_cm_s": 8.17,
+   "jerk_mean_rad_s3": 911.9,
+   "root_jerk_m_s3": 100.66,
+   "selfcoll_frame_frac": 0.0017,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "pelvis",
+    "left_wrist_yaw_link",
+    "right_wrist_yaw_link",
+    "left_ankle_roll_link",
+    "right_ankle_roll_link"
+   ]
+  },
+  {
+   "robot": "unitree_h1_2",
+   "seq": "mart_form1",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/h1_2_amass_mart_form1.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/h1_2_amass_mart_form1.pkl",
+   "skate_cm_s": 11.02,
+   "jerk_mean_rad_s3": 1115.4,
+   "root_jerk_m_s3": 103.52,
+   "selfcoll_frame_frac": 0.1027,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "pelvis",
+    "left_wrist_yaw_link",
+    "right_wrist_yaw_link",
+    "left_ankle_roll_link",
+    "right_ankle_roll_link"
+   ]
+  },
+  {
+   "robot": "unitree_h1_2",
+   "seq": "kick_double",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/h1_2_amass_kick_double.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/h1_2_amass_kick_double.pkl",
+   "skate_cm_s": 51.62,
+   "jerk_mean_rad_s3": 1112.9,
+   "root_jerk_m_s3": 243.4,
+   "selfcoll_frame_frac": 0.0504,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [
+    "foot 'right_foot_end_link' only reaches within 8cm of the estimated leg-chain floor (z=-0.175) on 0.8% of frames (< 3% threshold) -- suspicious pick or an ungrounded/airborne clip"
+   ],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "pelvis",
+    "left_wrist_yaw_link",
+    "right_wrist_yaw_link",
+    "left_ankle_roll_link",
+    "right_ankle_roll_link"
+   ]
+  },
+  {
+   "robot": "unitree_h1_2",
+   "seq": "mart_turnaround",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/h1_2_amass_mart_turnaround.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/h1_2_amass_mart_turnaround.pkl",
+   "skate_cm_s": 3.14,
+   "jerk_mean_rad_s3": 175.4,
+   "root_jerk_m_s3": 28.2,
+   "selfcoll_frame_frac": 0.0,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "pelvis",
+    "left_wrist_yaw_link",
+    "right_wrist_yaw_link",
+    "left_ankle_roll_link",
+    "right_ankle_roll_link"
+   ]
+  },
+  {
+   "robot": "unitree_h1_2",
+   "seq": "gen_lookaround",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/h1_2_amass_gen_lookaround.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/h1_2_amass_gen_lookaround.pkl",
+   "skate_cm_s": 0.59,
+   "jerk_mean_rad_s3": 39.3,
+   "root_jerk_m_s3": 14.58,
+   "selfcoll_frame_frac": 0.0,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "pelvis",
+    "left_wrist_yaw_link",
+    "right_wrist_yaw_link",
+    "left_ankle_roll_link",
+    "right_ankle_roll_link"
+   ]
+  },
+  {
+   "robot": "unitree_h1_2",
+   "seq": "gest_conversation",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/h1_2_amass_gest_conversation.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/h1_2_amass_gest_conversation.pkl",
+   "skate_cm_s": 1.26,
+   "jerk_mean_rad_s3": 215.1,
+   "root_jerk_m_s3": 24.13,
+   "selfcoll_frame_frac": 0.0,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "pelvis",
+    "left_wrist_yaw_link",
+    "right_wrist_yaw_link",
+    "left_ankle_roll_link",
+    "right_ankle_roll_link"
+   ]
+  },
+  {
+   "robot": "kuavo",
+   "seq": "w_m2_turnaround",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/kuavo_amass_w_m2_turnaround.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/kuavo_amass_w_m2_turnaround.pkl",
+   "skate_cm_s": 20.55,
+   "jerk_mean_rad_s3": 339.6,
+   "root_jerk_m_s3": 65.43,
+   "selfcoll_frame_frac": 0.0089,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "base_link",
+    "zarm_l7_link",
+    "zarm_r7_link",
+    "leg_l6_link",
+    "leg_r6_link"
+   ]
+  },
+  {
+   "robot": "kuavo",
+   "seq": "w_f1_turnaround",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/kuavo_amass_w_f1_turnaround.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/kuavo_amass_w_f1_turnaround.pkl",
+   "skate_cm_s": 15.73,
+   "jerk_mean_rad_s3": 313.1,
+   "root_jerk_m_s3": 52.41,
+   "selfcoll_frame_frac": 0.0283,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "base_link",
+    "zarm_l7_link",
+    "zarm_r7_link",
+    "leg_l6_link",
+    "leg_r6_link"
+   ]
+  },
+  {
+   "robot": "kuavo",
+   "seq": "w_m1_turnchange",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/kuavo_amass_w_m1_turnchange.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/kuavo_amass_w_m1_turnchange.pkl",
+   "skate_cm_s": 9.37,
+   "jerk_mean_rad_s3": 246.6,
+   "root_jerk_m_s3": 74.81,
+   "selfcoll_frame_frac": 0.0,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "base_link",
+    "zarm_l7_link",
+    "zarm_r7_link",
+    "leg_l6_link",
+    "leg_r6_link"
+   ]
+  },
+  {
+   "robot": "kuavo",
+   "seq": "r_m2_hop",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/kuavo_amass_r_m2_hop.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/kuavo_amass_r_m2_hop.pkl",
+   "skate_cm_s": 37.22,
+   "jerk_mean_rad_s3": 774.3,
+   "root_jerk_m_s3": 194.67,
+   "selfcoll_frame_frac": 0.0074,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "base_link",
+    "zarm_l7_link",
+    "zarm_r7_link",
+    "leg_l6_link",
+    "leg_r6_link"
+   ]
+  },
+  {
+   "robot": "kuavo",
+   "seq": "r_f1_standback",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/kuavo_amass_r_f1_standback.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/kuavo_amass_r_f1_standback.pkl",
+   "skate_cm_s": 6.93,
+   "jerk_mean_rad_s3": 543.9,
+   "root_jerk_m_s3": 70.09,
+   "selfcoll_frame_frac": 0.0,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "base_link",
+    "zarm_l7_link",
+    "zarm_r7_link",
+    "leg_l6_link",
+    "leg_r6_link"
+   ]
+  },
+  {
+   "robot": "kuavo",
+   "seq": "r_m2_standback",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/kuavo_amass_r_m2_standback.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/kuavo_amass_r_m2_standback.pkl",
+   "skate_cm_s": 3.87,
+   "jerk_mean_rad_s3": 553.4,
+   "root_jerk_m_s3": 107.82,
+   "selfcoll_frame_frac": 0.0057,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "base_link",
+    "zarm_l7_link",
+    "zarm_r7_link",
+    "leg_l6_link",
+    "leg_r6_link"
+   ]
+  },
+  {
+   "robot": "kuavo",
+   "seq": "mart_extended1",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/kuavo_amass_mart_extended1.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/kuavo_amass_mart_extended1.pkl",
+   "skate_cm_s": 10.56,
+   "jerk_mean_rad_s3": 882.7,
+   "root_jerk_m_s3": 111.51,
+   "selfcoll_frame_frac": 0.0,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "base_link",
+    "zarm_l7_link",
+    "zarm_r7_link",
+    "leg_l6_link",
+    "leg_r6_link"
+   ]
+  },
+  {
+   "robot": "kuavo",
+   "seq": "mart_form1",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/kuavo_amass_mart_form1.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/kuavo_amass_mart_form1.pkl",
+   "skate_cm_s": 11.22,
+   "jerk_mean_rad_s3": 947.7,
+   "root_jerk_m_s3": 114.69,
+   "selfcoll_frame_frac": 0.027,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "base_link",
+    "zarm_l7_link",
+    "zarm_r7_link",
+    "leg_l6_link",
+    "leg_r6_link"
+   ]
+  },
+  {
+   "robot": "kuavo",
+   "seq": "kick_double",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/kuavo_amass_kick_double.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/kuavo_amass_kick_double.pkl",
+   "skate_cm_s": 35.06,
+   "jerk_mean_rad_s3": 826.3,
+   "root_jerk_m_s3": 257.53,
+   "selfcoll_frame_frac": 0.9412,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "base_link",
+    "zarm_l7_link",
+    "zarm_r7_link",
+    "leg_l6_link",
+    "leg_r6_link"
+   ]
+  },
+  {
+   "robot": "kuavo",
+   "seq": "mart_turnaround",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/kuavo_amass_mart_turnaround.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/kuavo_amass_mart_turnaround.pkl",
+   "skate_cm_s": 4.21,
+   "jerk_mean_rad_s3": 172.9,
+   "root_jerk_m_s3": 29.81,
+   "selfcoll_frame_frac": 0.0023,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "base_link",
+    "zarm_l7_link",
+    "zarm_r7_link",
+    "leg_l6_link",
+    "leg_r6_link"
+   ]
+  },
+  {
+   "robot": "kuavo",
+   "seq": "gen_lookaround",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/kuavo_amass_gen_lookaround.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/kuavo_amass_gen_lookaround.pkl",
+   "skate_cm_s": 0.66,
+   "jerk_mean_rad_s3": 42.7,
+   "root_jerk_m_s3": 14.83,
+   "selfcoll_frame_frac": 0.0,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "base_link",
+    "zarm_l7_link",
+    "zarm_r7_link",
+    "leg_l6_link",
+    "leg_r6_link"
+   ]
+  },
+  {
+   "robot": "kuavo",
+   "seq": "gest_conversation",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/kuavo_amass_gest_conversation.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/kuavo_amass_gest_conversation.pkl",
+   "skate_cm_s": 1.48,
+   "jerk_mean_rad_s3": 174.6,
+   "root_jerk_m_s3": 27.11,
+   "selfcoll_frame_frac": 0.0,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "base_link",
+    "zarm_l7_link",
+    "zarm_r7_link",
+    "leg_l6_link",
+    "leg_r6_link"
+   ]
+  },
+  {
+   "robot": "tienkung",
+   "seq": "w_m2_turnaround",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/tienkung_amass_w_m2_turnaround.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/tienkung_amass_w_m2_turnaround.pkl",
+   "skate_cm_s": 22.28,
+   "jerk_mean_rad_s3": 360.9,
+   "root_jerk_m_s3": 53.13,
+   "selfcoll_frame_frac": 0.0,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "pelvis",
+    "wrist_roll_l_link",
+    "wrist_roll_r_link",
+    "ankle_roll_l_link",
+    "ankle_roll_r_link"
+   ]
+  },
+  {
+   "robot": "tienkung",
+   "seq": "w_f1_turnaround",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/tienkung_amass_w_f1_turnaround.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/tienkung_amass_w_f1_turnaround.pkl",
+   "skate_cm_s": 17.42,
+   "jerk_mean_rad_s3": 327.1,
+   "root_jerk_m_s3": 44.42,
+   "selfcoll_frame_frac": 0.0,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "pelvis",
+    "wrist_roll_l_link",
+    "wrist_roll_r_link",
+    "ankle_roll_l_link",
+    "ankle_roll_r_link"
+   ]
+  },
+  {
+   "robot": "tienkung",
+   "seq": "w_m1_turnchange",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/tienkung_amass_w_m1_turnchange.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/tienkung_amass_w_m1_turnchange.pkl",
+   "skate_cm_s": 7.45,
+   "jerk_mean_rad_s3": 253.5,
+   "root_jerk_m_s3": 64.49,
+   "selfcoll_frame_frac": 0.0,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "pelvis",
+    "wrist_roll_l_link",
+    "wrist_roll_r_link",
+    "ankle_roll_l_link",
+    "ankle_roll_r_link"
+   ]
+  },
+  {
+   "robot": "tienkung",
+   "seq": "r_m2_hop",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/tienkung_amass_r_m2_hop.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/tienkung_amass_r_m2_hop.pkl",
+   "skate_cm_s": 22.7,
+   "jerk_mean_rad_s3": 803.0,
+   "root_jerk_m_s3": 129.49,
+   "selfcoll_frame_frac": 0.0,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "pelvis",
+    "wrist_roll_l_link",
+    "wrist_roll_r_link",
+    "ankle_roll_l_link",
+    "ankle_roll_r_link"
+   ]
+  },
+  {
+   "robot": "tienkung",
+   "seq": "r_f1_standback",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/tienkung_amass_r_f1_standback.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/tienkung_amass_r_f1_standback.pkl",
+   "skate_cm_s": 3.7,
+   "jerk_mean_rad_s3": 513.0,
+   "root_jerk_m_s3": 56.3,
+   "selfcoll_frame_frac": 0.0,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "pelvis",
+    "wrist_roll_l_link",
+    "wrist_roll_r_link",
+    "ankle_roll_l_link",
+    "ankle_roll_r_link"
+   ]
+  },
+  {
+   "robot": "tienkung",
+   "seq": "r_m2_standback",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/tienkung_amass_r_m2_standback.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/tienkung_amass_r_m2_standback.pkl",
+   "skate_cm_s": 1.68,
+   "jerk_mean_rad_s3": 469.3,
+   "root_jerk_m_s3": 88.3,
+   "selfcoll_frame_frac": 0.0,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "pelvis",
+    "wrist_roll_l_link",
+    "wrist_roll_r_link",
+    "ankle_roll_l_link",
+    "ankle_roll_r_link"
+   ]
+  },
+  {
+   "robot": "tienkung",
+   "seq": "mart_extended1",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/tienkung_amass_mart_extended1.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/tienkung_amass_mart_extended1.pkl",
+   "skate_cm_s": 9.91,
+   "jerk_mean_rad_s3": 948.5,
+   "root_jerk_m_s3": 93.23,
+   "selfcoll_frame_frac": 0.0,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "pelvis",
+    "wrist_roll_l_link",
+    "wrist_roll_r_link",
+    "ankle_roll_l_link",
+    "ankle_roll_r_link"
+   ]
+  },
+  {
+   "robot": "tienkung",
+   "seq": "mart_form1",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/tienkung_amass_mart_form1.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/tienkung_amass_mart_form1.pkl",
+   "skate_cm_s": 11.78,
+   "jerk_mean_rad_s3": 1126.8,
+   "root_jerk_m_s3": 97.01,
+   "selfcoll_frame_frac": 0.0162,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "pelvis",
+    "wrist_roll_l_link",
+    "wrist_roll_r_link",
+    "ankle_roll_l_link",
+    "ankle_roll_r_link"
+   ]
+  },
+  {
+   "robot": "tienkung",
+   "seq": "kick_double",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/tienkung_amass_kick_double.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/tienkung_amass_kick_double.pkl",
+   "skate_cm_s": 32.36,
+   "jerk_mean_rad_s3": 1003.3,
+   "root_jerk_m_s3": 231.27,
+   "selfcoll_frame_frac": 0.2017,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "pelvis",
+    "wrist_roll_l_link",
+    "wrist_roll_r_link",
+    "ankle_roll_l_link",
+    "ankle_roll_r_link"
+   ]
+  },
+  {
+   "robot": "tienkung",
+   "seq": "mart_turnaround",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/tienkung_amass_mart_turnaround.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/tienkung_amass_mart_turnaround.pkl",
+   "skate_cm_s": 2.96,
+   "jerk_mean_rad_s3": 187.2,
+   "root_jerk_m_s3": 28.05,
+   "selfcoll_frame_frac": 0.0,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "pelvis",
+    "wrist_roll_l_link",
+    "wrist_roll_r_link",
+    "ankle_roll_l_link",
+    "ankle_roll_r_link"
+   ]
+  },
+  {
+   "robot": "tienkung",
+   "seq": "gen_lookaround",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/tienkung_amass_gen_lookaround.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/tienkung_amass_gen_lookaround.pkl",
+   "skate_cm_s": 0.58,
+   "jerk_mean_rad_s3": 39.7,
+   "root_jerk_m_s3": 14.03,
+   "selfcoll_frame_frac": 0.0,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "pelvis",
+    "wrist_roll_l_link",
+    "wrist_roll_r_link",
+    "ankle_roll_l_link",
+    "ankle_roll_r_link"
+   ]
+  },
+  {
+   "robot": "tienkung",
+   "seq": "gest_conversation",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/tienkung_amass_gest_conversation.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/tienkung_amass_gest_conversation.pkl",
+   "skate_cm_s": 1.25,
+   "jerk_mean_rad_s3": 225.9,
+   "root_jerk_m_s3": 22.87,
+   "selfcoll_frame_frac": 0.0,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "pelvis",
+    "wrist_roll_l_link",
+    "wrist_roll_r_link",
+    "ankle_roll_l_link",
+    "ankle_roll_r_link"
+   ]
+  },
+  {
+   "robot": "unitree_h2",
+   "seq": "w_m2_turnaround",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/h2_amass_w_m2_turnaround.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/h2_amass_w_m2_turnaround.pkl",
+   "skate_cm_s": 33.59,
+   "jerk_mean_rad_s3": 336.1,
+   "root_jerk_m_s3": 75.73,
+   "selfcoll_frame_frac": 0.0578,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "pelvis",
+    "left_wrist_yaw_link",
+    "right_wrist_yaw_link",
+    "left_ankle_pitch_link",
+    "right_ankle_pitch_link"
+   ]
+  },
+  {
+   "robot": "unitree_h2",
+   "seq": "w_f1_turnaround",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/h2_amass_w_f1_turnaround.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/h2_amass_w_f1_turnaround.pkl",
+   "skate_cm_s": 26.46,
+   "jerk_mean_rad_s3": 328.7,
+   "root_jerk_m_s3": 60.55,
+   "selfcoll_frame_frac": 0.0031,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "pelvis",
+    "left_wrist_yaw_link",
+    "right_wrist_yaw_link",
+    "left_ankle_pitch_link",
+    "right_ankle_pitch_link"
+   ]
+  },
+  {
+   "robot": "unitree_h2",
+   "seq": "w_m1_turnchange",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/h2_amass_w_m1_turnchange.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/h2_amass_w_m1_turnchange.pkl",
+   "skate_cm_s": 13.51,
+   "jerk_mean_rad_s3": 247.9,
+   "root_jerk_m_s3": 86.57,
+   "selfcoll_frame_frac": 0.0,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "pelvis",
+    "left_wrist_yaw_link",
+    "right_wrist_yaw_link",
+    "left_ankle_pitch_link",
+    "right_ankle_pitch_link"
+   ]
+  },
+  {
+   "robot": "unitree_h2",
+   "seq": "r_m2_hop",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/h2_amass_r_m2_hop.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/h2_amass_r_m2_hop.pkl",
+   "skate_cm_s": 46.06,
+   "jerk_mean_rad_s3": 736.9,
+   "root_jerk_m_s3": 212.87,
+   "selfcoll_frame_frac": 0.037,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "pelvis",
+    "left_wrist_yaw_link",
+    "right_wrist_yaw_link",
+    "left_ankle_pitch_link",
+    "right_ankle_pitch_link"
+   ]
+  },
+  {
+   "robot": "unitree_h2",
+   "seq": "r_f1_standback",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/h2_amass_r_f1_standback.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/h2_amass_r_f1_standback.pkl",
+   "skate_cm_s": 13.25,
+   "jerk_mean_rad_s3": 443.6,
+   "root_jerk_m_s3": 77.89,
+   "selfcoll_frame_frac": 0.0089,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "pelvis",
+    "left_wrist_yaw_link",
+    "right_wrist_yaw_link",
+    "left_ankle_pitch_link",
+    "right_ankle_pitch_link"
+   ]
+  },
+  {
+   "robot": "unitree_h2",
+   "seq": "r_m2_standback",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/h2_amass_r_m2_standback.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/h2_amass_r_m2_standback.pkl",
+   "skate_cm_s": 2.15,
+   "jerk_mean_rad_s3": 428.6,
+   "root_jerk_m_s3": 118.13,
+   "selfcoll_frame_frac": 0.0057,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "pelvis",
+    "left_wrist_yaw_link",
+    "right_wrist_yaw_link",
+    "left_ankle_pitch_link",
+    "right_ankle_pitch_link"
+   ]
+  },
+  {
+   "robot": "unitree_h2",
+   "seq": "mart_extended1",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/h2_amass_mart_extended1.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/h2_amass_mart_extended1.pkl",
+   "skate_cm_s": 11.9,
+   "jerk_mean_rad_s3": 856.8,
+   "root_jerk_m_s3": 124.24,
+   "selfcoll_frame_frac": 0.0316,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "pelvis",
+    "left_wrist_yaw_link",
+    "right_wrist_yaw_link",
+    "left_ankle_pitch_link",
+    "right_ankle_pitch_link"
+   ]
+  },
+  {
+   "robot": "unitree_h2",
+   "seq": "mart_form1",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/h2_amass_mart_form1.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/h2_amass_mart_form1.pkl",
+   "skate_cm_s": 14.37,
+   "jerk_mean_rad_s3": 890.2,
+   "root_jerk_m_s3": 127.16,
+   "selfcoll_frame_frac": 0.1099,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "pelvis",
+    "left_wrist_yaw_link",
+    "right_wrist_yaw_link",
+    "left_ankle_pitch_link",
+    "right_ankle_pitch_link"
+   ]
+  },
+  {
+   "robot": "unitree_h2",
+   "seq": "kick_double",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/h2_amass_kick_double.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/h2_amass_kick_double.pkl",
+   "skate_cm_s": 39.07,
+   "jerk_mean_rad_s3": 939.7,
+   "root_jerk_m_s3": 271.36,
+   "selfcoll_frame_frac": 0.7395,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "pelvis",
+    "left_wrist_yaw_link",
+    "right_wrist_yaw_link",
+    "left_ankle_pitch_link",
+    "right_ankle_pitch_link"
+   ]
+  },
+  {
+   "robot": "unitree_h2",
+   "seq": "mart_turnaround",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/h2_amass_mart_turnaround.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/h2_amass_mart_turnaround.pkl",
+   "skate_cm_s": 3.9,
+   "jerk_mean_rad_s3": 164.7,
+   "root_jerk_m_s3": 33.93,
+   "selfcoll_frame_frac": 0.0,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "pelvis",
+    "left_wrist_yaw_link",
+    "right_wrist_yaw_link",
+    "left_ankle_pitch_link",
+    "right_ankle_pitch_link"
+   ]
+  },
+  {
+   "robot": "unitree_h2",
+   "seq": "gen_lookaround",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/h2_amass_gen_lookaround.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/h2_amass_gen_lookaround.pkl",
+   "skate_cm_s": 0.67,
+   "jerk_mean_rad_s3": 35.5,
+   "root_jerk_m_s3": 16.17,
+   "selfcoll_frame_frac": 0.0021,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "pelvis",
+    "left_wrist_yaw_link",
+    "right_wrist_yaw_link",
+    "left_ankle_pitch_link",
+    "right_ankle_pitch_link"
+   ]
+  },
+  {
+   "robot": "unitree_h2",
+   "seq": "gest_conversation",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/h2_amass_gest_conversation.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/h2_amass_gest_conversation.pkl",
+   "skate_cm_s": 1.53,
+   "jerk_mean_rad_s3": 151.0,
+   "root_jerk_m_s3": 30.51,
+   "selfcoll_frame_frac": 0.0072,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "pelvis",
+    "left_wrist_yaw_link",
+    "right_wrist_yaw_link",
+    "left_ankle_pitch_link",
+    "right_ankle_pitch_link"
+   ]
+  },
+  {
+   "robot": "agibot_x2",
+   "seq": "w_m2_turnaround",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/x2_amass_w_m2_turnaround.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/x2_amass_w_m2_turnaround.pkl",
+   "skate_cm_s": 25.77,
+   "jerk_mean_rad_s3": 322.1,
+   "root_jerk_m_s3": 53.73,
+   "selfcoll_frame_frac": 0.1244,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "pelvis",
+    "left_wrist_roll_link",
+    "right_wrist_roll_link",
+    "left_ankle_roll_link",
+    "right_ankle_roll_link"
+   ]
+  },
+  {
+   "robot": "agibot_x2",
+   "seq": "w_f1_turnaround",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/x2_amass_w_f1_turnaround.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/x2_amass_w_f1_turnaround.pkl",
+   "skate_cm_s": 21.04,
+   "jerk_mean_rad_s3": 300.0,
+   "root_jerk_m_s3": 44.5,
+   "selfcoll_frame_frac": 0.7925,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "pelvis",
+    "left_wrist_roll_link",
+    "right_wrist_roll_link",
+    "left_ankle_roll_link",
+    "right_ankle_roll_link"
+   ]
+  },
+  {
+   "robot": "agibot_x2",
+   "seq": "w_m1_turnchange",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/x2_amass_w_m1_turnchange.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/x2_amass_w_m1_turnchange.pkl",
+   "skate_cm_s": 6.06,
+   "jerk_mean_rad_s3": 240.3,
+   "root_jerk_m_s3": 61.33,
+   "selfcoll_frame_frac": 0.2727,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "pelvis",
+    "left_wrist_roll_link",
+    "right_wrist_roll_link",
+    "left_ankle_roll_link",
+    "right_ankle_roll_link"
+   ]
+  },
+  {
+   "robot": "agibot_x2",
+   "seq": "r_m2_hop",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/x2_amass_r_m2_hop.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/x2_amass_r_m2_hop.pkl",
+   "skate_cm_s": 31.0,
+   "jerk_mean_rad_s3": 706.5,
+   "root_jerk_m_s3": 157.68,
+   "selfcoll_frame_frac": 0.1037,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "pelvis",
+    "left_wrist_roll_link",
+    "right_wrist_roll_link",
+    "left_ankle_roll_link",
+    "right_ankle_roll_link"
+   ]
+  },
+  {
+   "robot": "agibot_x2",
+   "seq": "r_f1_standback",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/x2_amass_r_f1_standback.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/x2_amass_r_f1_standback.pkl",
+   "skate_cm_s": 7.25,
+   "jerk_mean_rad_s3": 449.0,
+   "root_jerk_m_s3": 52.06,
+   "selfcoll_frame_frac": 0.3705,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "pelvis",
+    "left_wrist_roll_link",
+    "right_wrist_roll_link",
+    "left_ankle_roll_link",
+    "right_ankle_roll_link"
+   ]
+  },
+  {
+   "robot": "agibot_x2",
+   "seq": "r_m2_standback",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/x2_amass_r_m2_standback.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/x2_amass_r_m2_standback.pkl",
+   "skate_cm_s": 12.59,
+   "jerk_mean_rad_s3": 427.4,
+   "root_jerk_m_s3": 80.97,
+   "selfcoll_frame_frac": 0.1034,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "pelvis",
+    "left_wrist_roll_link",
+    "right_wrist_roll_link",
+    "left_ankle_roll_link",
+    "right_ankle_roll_link"
+   ]
+  },
+  {
+   "robot": "agibot_x2",
+   "seq": "mart_extended1",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/x2_amass_mart_extended1.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/x2_amass_mart_extended1.pkl",
+   "skate_cm_s": 11.48,
+   "jerk_mean_rad_s3": 879.4,
+   "root_jerk_m_s3": 85.5,
+   "selfcoll_frame_frac": 0.1047,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "pelvis",
+    "left_wrist_roll_link",
+    "right_wrist_roll_link",
+    "left_ankle_roll_link",
+    "right_ankle_roll_link"
+   ]
+  },
+  {
+   "robot": "agibot_x2",
+   "seq": "mart_form1",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/x2_amass_mart_form1.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/x2_amass_mart_form1.pkl",
+   "skate_cm_s": 10.44,
+   "jerk_mean_rad_s3": 880.4,
+   "root_jerk_m_s3": 88.8,
+   "selfcoll_frame_frac": 0.209,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "pelvis",
+    "left_wrist_roll_link",
+    "right_wrist_roll_link",
+    "left_ankle_roll_link",
+    "right_ankle_roll_link"
+   ]
+  },
+  {
+   "robot": "agibot_x2",
+   "seq": "kick_double",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/x2_amass_kick_double.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/x2_amass_kick_double.pkl",
+   "skate_cm_s": 47.25,
+   "jerk_mean_rad_s3": 601.7,
+   "root_jerk_m_s3": 191.91,
+   "selfcoll_frame_frac": 0.8403,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "pelvis",
+    "left_wrist_roll_link",
+    "right_wrist_roll_link",
+    "left_ankle_roll_link",
+    "right_ankle_roll_link"
+   ]
+  },
+  {
+   "robot": "agibot_x2",
+   "seq": "mart_turnaround",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/x2_amass_mart_turnaround.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/x2_amass_mart_turnaround.pkl",
+   "skate_cm_s": 3.55,
+   "jerk_mean_rad_s3": 195.9,
+   "root_jerk_m_s3": 22.55,
+   "selfcoll_frame_frac": 0.0023,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "pelvis",
+    "left_wrist_roll_link",
+    "right_wrist_roll_link",
+    "left_ankle_roll_link",
+    "right_ankle_roll_link"
+   ]
+  },
+  {
+   "robot": "agibot_x2",
+   "seq": "gen_lookaround",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/x2_amass_gen_lookaround.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/x2_amass_gen_lookaround.pkl",
+   "skate_cm_s": 0.49,
+   "jerk_mean_rad_s3": 42.0,
+   "root_jerk_m_s3": 10.64,
+   "selfcoll_frame_frac": 0.0042,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "pelvis",
+    "left_wrist_roll_link",
+    "right_wrist_roll_link",
+    "left_ankle_roll_link",
+    "right_ankle_roll_link"
+   ]
+  },
+  {
+   "robot": "agibot_x2",
+   "seq": "gest_conversation",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/x2_amass_gest_conversation.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/x2_amass_gest_conversation.pkl",
+   "skate_cm_s": 1.28,
+   "jerk_mean_rad_s3": 179.4,
+   "root_jerk_m_s3": 20.63,
+   "selfcoll_frame_frac": 0.2406,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "pelvis",
+    "left_wrist_roll_link",
+    "right_wrist_roll_link",
+    "left_ankle_roll_link",
+    "right_ankle_roll_link"
+   ]
+  },
+  {
+   "robot": "limx_oli",
+   "seq": "w_m2_turnaround",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/limx_oli_amass_w_m2_turnaround.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/limx_oli_amass_w_m2_turnaround.pkl",
+   "skate_cm_s": 20.73,
+   "jerk_mean_rad_s3": 327.9,
+   "root_jerk_m_s3": 73.9,
+   "selfcoll_frame_frac": 0.0044,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "base_link",
+    "left_wrist_roll_link",
+    "right_wrist_roll_link",
+    "left_ankle_roll_link",
+    "right_ankle_roll_link"
+   ]
+  },
+  {
+   "robot": "limx_oli",
+   "seq": "w_f1_turnaround",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/limx_oli_amass_w_f1_turnaround.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/limx_oli_amass_w_f1_turnaround.pkl",
+   "skate_cm_s": 18.53,
+   "jerk_mean_rad_s3": 290.8,
+   "root_jerk_m_s3": 56.7,
+   "selfcoll_frame_frac": 0.0,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "base_link",
+    "left_wrist_roll_link",
+    "right_wrist_roll_link",
+    "left_ankle_roll_link",
+    "right_ankle_roll_link"
+   ]
+  },
+  {
+   "robot": "limx_oli",
+   "seq": "w_m1_turnchange",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/limx_oli_amass_w_m1_turnchange.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/limx_oli_amass_w_m1_turnchange.pkl",
+   "skate_cm_s": 11.46,
+   "jerk_mean_rad_s3": 241.1,
+   "root_jerk_m_s3": 82.82,
+   "selfcoll_frame_frac": 0.0028,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "base_link",
+    "left_wrist_roll_link",
+    "right_wrist_roll_link",
+    "left_ankle_roll_link",
+    "right_ankle_roll_link"
+   ]
+  },
+  {
+   "robot": "limx_oli",
+   "seq": "r_m2_hop",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/limx_oli_amass_r_m2_hop.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/limx_oli_amass_r_m2_hop.pkl",
+   "skate_cm_s": 33.4,
+   "jerk_mean_rad_s3": 699.5,
+   "root_jerk_m_s3": 205.76,
+   "selfcoll_frame_frac": 0.0074,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "base_link",
+    "left_wrist_roll_link",
+    "right_wrist_roll_link",
+    "left_ankle_roll_link",
+    "right_ankle_roll_link"
+   ]
+  },
+  {
+   "robot": "limx_oli",
+   "seq": "r_f1_standback",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/limx_oli_amass_r_f1_standback.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/limx_oli_amass_r_f1_standback.pkl",
+   "skate_cm_s": 10.6,
+   "jerk_mean_rad_s3": 432.8,
+   "root_jerk_m_s3": 71.91,
+   "selfcoll_frame_frac": 0.0,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "base_link",
+    "left_wrist_roll_link",
+    "right_wrist_roll_link",
+    "left_ankle_roll_link",
+    "right_ankle_roll_link"
+   ]
+  },
+  {
+   "robot": "limx_oli",
+   "seq": "r_m2_standback",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/limx_oli_amass_r_m2_standback.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/limx_oli_amass_r_m2_standback.pkl",
+   "skate_cm_s": 1.91,
+   "jerk_mean_rad_s3": 442.6,
+   "root_jerk_m_s3": 115.92,
+   "selfcoll_frame_frac": 0.0,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "base_link",
+    "left_wrist_roll_link",
+    "right_wrist_roll_link",
+    "left_ankle_roll_link",
+    "right_ankle_roll_link"
+   ]
+  },
+  {
+   "robot": "limx_oli",
+   "seq": "mart_extended1",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/limx_oli_amass_mart_extended1.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/limx_oli_amass_mart_extended1.pkl",
+   "skate_cm_s": 11.63,
+   "jerk_mean_rad_s3": 820.7,
+   "root_jerk_m_s3": 117.39,
+   "selfcoll_frame_frac": 0.0,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "base_link",
+    "left_wrist_roll_link",
+    "right_wrist_roll_link",
+    "left_ankle_roll_link",
+    "right_ankle_roll_link"
+   ]
+  },
+  {
+   "robot": "limx_oli",
+   "seq": "mart_form1",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/limx_oli_amass_mart_form1.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/limx_oli_amass_mart_form1.pkl",
+   "skate_cm_s": 12.19,
+   "jerk_mean_rad_s3": 874.2,
+   "root_jerk_m_s3": 122.23,
+   "selfcoll_frame_frac": 0.0378,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "base_link",
+    "left_wrist_roll_link",
+    "right_wrist_roll_link",
+    "left_ankle_roll_link",
+    "right_ankle_roll_link"
+   ]
+  },
+  {
+   "robot": "limx_oli",
+   "seq": "kick_double",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/limx_oli_amass_kick_double.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/limx_oli_amass_kick_double.pkl",
+   "skate_cm_s": 39.51,
+   "jerk_mean_rad_s3": 961.0,
+   "root_jerk_m_s3": 268.62,
+   "selfcoll_frame_frac": 0.1008,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "base_link",
+    "left_wrist_roll_link",
+    "right_wrist_roll_link",
+    "left_ankle_roll_link",
+    "right_ankle_roll_link"
+   ]
+  },
+  {
+   "robot": "limx_oli",
+   "seq": "mart_turnaround",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/limx_oli_amass_mart_turnaround.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/limx_oli_amass_mart_turnaround.pkl",
+   "skate_cm_s": 3.63,
+   "jerk_mean_rad_s3": 167.9,
+   "root_jerk_m_s3": 31.61,
+   "selfcoll_frame_frac": 0.0,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "base_link",
+    "left_wrist_roll_link",
+    "right_wrist_roll_link",
+    "left_ankle_roll_link",
+    "right_ankle_roll_link"
+   ]
+  },
+  {
+   "robot": "limx_oli",
+   "seq": "gen_lookaround",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/limx_oli_amass_gen_lookaround.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/limx_oli_amass_gen_lookaround.pkl",
+   "skate_cm_s": 0.62,
+   "jerk_mean_rad_s3": 42.8,
+   "root_jerk_m_s3": 15.04,
+   "selfcoll_frame_frac": 0.0021,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "base_link",
+    "left_wrist_roll_link",
+    "right_wrist_roll_link",
+    "left_ankle_roll_link",
+    "right_ankle_roll_link"
+   ]
+  },
+  {
+   "robot": "limx_oli",
+   "seq": "gest_conversation",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/GMR/outputs/limx_oli_amass_gest_conversation.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/limx_oli_amass_gest_conversation.pkl",
+   "skate_cm_s": 1.64,
+   "jerk_mean_rad_s3": 167.0,
+   "root_jerk_m_s3": 29.01,
+   "selfcoll_frame_frac": 0.0007,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.0,
+   "track_p50_cm": 0.0,
+   "track_p95_cm": 0.0,
+   "track_max_cm": 0.0,
+   "tracking_keypoints": [
+    "base_link",
+    "left_wrist_roll_link",
+    "right_wrist_roll_link",
+    "left_ankle_roll_link",
+    "right_ankle_roll_link"
+   ]
+  }
+ ]
+}

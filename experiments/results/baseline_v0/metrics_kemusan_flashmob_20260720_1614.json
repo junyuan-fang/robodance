@@ -1,0 +1,179 @@
+{
+ "dance": "kemusan_flashmob",
+ "generated": "2026-07-20 16:14:32",
+ "config": {
+  "fps": 30.0,
+  "contact_margin_m": 0.02,
+  "baseline": "mink per-frame IK pipeline (GMR/ccrp)"
+ },
+ "rows": [
+  {
+   "robot": "unitree_g1",
+   "frames": 903,
+   "foot_bodies": [
+    "right_toe_link",
+    "left_toe_link"
+   ],
+   "skate_cm_s": 48.71,
+   "skate_m_min": 4.693,
+   "jerk_mean_rad_s3": 806.1,
+   "root_jerk_m_s3": 143.04,
+   "selfcoll_frame_frac": 0.0532,
+   "has_selfcollision_pairs": true
+  },
+  {
+   "robot": "agibot_x2",
+   "frames": 903,
+   "foot_bodies": [
+    "right_toe_link",
+    "left_toe_link"
+   ],
+   "skate_cm_s": 43.26,
+   "skate_m_min": 4.024,
+   "jerk_mean_rad_s3": 694.4,
+   "root_jerk_m_s3": 139.96,
+   "selfcoll_frame_frac": 0.0598,
+   "has_selfcollision_pairs": true
+  },
+  {
+   "robot": "unitree_h1",
+   "frames": 903,
+   "foot_bodies": [
+    "right_toe_link",
+    "left_toe_link"
+   ],
+   "skate_cm_s": 65.9,
+   "skate_m_min": 4.422,
+   "jerk_mean_rad_s3": 862.4,
+   "root_jerk_m_s3": 194.81,
+   "selfcoll_frame_frac": 0.6202,
+   "has_selfcollision_pairs": true
+  },
+  {
+   "robot": "tienkung",
+   "frames": 903,
+   "foot_bodies": [
+    "right_toe_link",
+    "left_toe_link"
+   ],
+   "skate_cm_s": 43.49,
+   "skate_m_min": 4.45,
+   "jerk_mean_rad_s3": 792.3,
+   "root_jerk_m_s3": 180.93,
+   "selfcoll_frame_frac": 0.0498,
+   "has_selfcollision_pairs": true
+  },
+  {
+   "robot": "kuavo",
+   "frames": 903,
+   "foot_bodies": [
+    "right_toe_link",
+    "left_toe_link"
+   ],
+   "skate_cm_s": 56.54,
+   "skate_m_min": 4.696,
+   "jerk_mean_rad_s3": 758.7,
+   "root_jerk_m_s3": 194.65,
+   "selfcoll_frame_frac": 0.0044,
+   "has_selfcollision_pairs": true
+  },
+  {
+   "robot": "pm01",
+   "frames": 903,
+   "foot_bodies": [
+    "right_toe_link",
+    "left_toe_link"
+   ],
+   "skate_cm_s": 41.31,
+   "skate_m_min": 3.568,
+   "jerk_mean_rad_s3": 799.4,
+   "root_jerk_m_s3": 159.5,
+   "selfcoll_frame_frac": 0.1274,
+   "has_selfcollision_pairs": true
+  },
+  {
+   "robot": "noetix_n2",
+   "frames": 903,
+   "foot_bodies": [
+    "right_toe_link",
+    "left_toe_link"
+   ],
+   "skate_cm_s": 45.22,
+   "skate_m_min": 4.928,
+   "jerk_mean_rad_s3": 896.1,
+   "root_jerk_m_s3": 122.52,
+   "selfcoll_frame_frac": 0.0044,
+   "has_selfcollision_pairs": true
+  },
+  {
+   "robot": "unitree_h2",
+   "frames": 903,
+   "foot_bodies": [
+    "right_toe_link",
+    "right_foot_end_link"
+   ],
+   "skate_cm_s": 78.22,
+   "skate_m_min": 5.146,
+   "jerk_mean_rad_s3": 716.1,
+   "root_jerk_m_s3": 207.91,
+   "selfcoll_frame_frac": 0.0775,
+   "has_selfcollision_pairs": true
+  },
+  {
+   "robot": "booster_t1",
+   "frames": 903,
+   "foot_bodies": [
+    "right_toe_link",
+    "left_toe_link"
+   ],
+   "skate_cm_s": 49.06,
+   "skate_m_min": 4.955,
+   "jerk_mean_rad_s3": 1036.7,
+   "root_jerk_m_s3": 134.34,
+   "selfcoll_frame_frac": 0.8295,
+   "has_selfcollision_pairs": true
+  },
+  {
+   "robot": "limx_oli",
+   "frames": 903,
+   "foot_bodies": [
+    "contact_foot_tip_R",
+    "contact_foot_center_R"
+   ],
+   "skate_cm_s": 73.08,
+   "skate_m_min": 4.71,
+   "jerk_mean_rad_s3": 699.6,
+   "root_jerk_m_s3": 197.22,
+   "selfcoll_frame_frac": 0.0255,
+   "has_selfcollision_pairs": true
+  },
+  {
+   "robot": "pnd_adam",
+   "frames": 903,
+   "foot_bodies": [
+    "right_toe_link",
+    "left_toe_link"
+   ],
+   "skate_cm_s": 55.14,
+   "skate_m_min": 5.093,
+   "jerk_mean_rad_s3": 806.9,
+   "root_jerk_m_s3": 199.15,
+   "selfcoll_frame_frac": 0.0,
+   "has_selfcollision_pairs": true
+  },
+  {
+   "robot": "unitree_h1_2",
+   "frames": 903,
+   "foot_bodies": [
+    "right_toe_link",
+    "left_toe_link"
+   ],
+   "skate_cm_s": 50.41,
+   "skate_m_min": 4.824,
+   "jerk_mean_rad_s3": 889.1,
+   "root_jerk_m_s3": 195.32,
+   "selfcoll_frame_frac": 0.0,
+   "has_selfcollision_pairs": true
+  }
+ ]
+}

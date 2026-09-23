@@ -1,0 +1,49 @@
+{
+ "robot": "kuavo",
+ "dof_actuated": 29,
+ "dof_total_incl_floating_base": 35,
+ "seq": "fight1",
+ "opt_pkl": "/home/xinmiao/code/dancefleet/curobo/../results/fleet_v0/kuavo/kuavo_lafan_fight1_pareto_v0_20260721_212907.pkl",
+ "T": 7347,
+ "fd_verification": {
+  "max_abs_err_m": 0.0001074373722076416,
+  "n_frames_checked": 5,
+  "n_dofs_checked": 6,
+  "passed": true
+ },
+ "at_q_ik": {
+  "n_frames_total": 7347,
+  "n_frames_valid": 7347,
+  "ratio_mean": 0.8793923258781433,
+  "ratio_median": 0.9103813767433167,
+  "ratio_p10": 0.7318940758705139,
+  "ratio_p90": 0.9792972207069397,
+  "ratio_min": 0.35820722579956055,
+  "ratio_max": 0.9988236427307129,
+  "min_sval_mean": 0.06268861144781113,
+  "rank_deficient_frame_frac": 0.0,
+  "cond_mean": 44.64634323120117,
+  "high_cond_frame_frac": 0.0
+ },
+ "at_q_opt": {
+  "n_frames_total": 7347,
+  "n_frames_valid": 7347,
+  "ratio_mean": 0.8728175163269043,
+  "ratio_median": 0.90406733751297,
+  "ratio_p10": 0.7187795639038086,
+  "ratio_p90": 0.9779611229896545,
+  "ratio_min": 0.35774609446525574,
+  "ratio_max": 0.9993642568588257,
+  "min_sval_mean": 0.06419448554515839,
+  "rank_deficient_frame_frac": 0.0,
+  "cond_mean": 43.299991607666016,
+  "high_cond_frame_frac": 0.0
+ },
+ "tool_frames_used_for_J": [
+  "base_link",
+  "zarm_l7_link",
+  "zarm_r7_link",
+  "leg_l6_link",
+  "leg_r6_link"
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "seq": "fight1",
+ "opt_pkl": "/home/xinmiao/code/dancefleet/results/pareto_v0/fight1/g1_lafan_fight1_pareto_k0p05_20260721_133813.pkl",
+ "T": 7347,
+ "fd_verification": {
+  "max_abs_err_m": 4.698336124420166e-05,
+  "n_frames_checked": 5,
+  "n_dofs_checked": 6,
+  "passed": true
+ },
+ "at_q_ik": {
+  "n_frames_total": 7347,
+  "n_frames_valid": 7347,
+  "ratio_mean": 0.9114533066749573,
+  "ratio_median": 0.9325215220451355,
+  "ratio_p10": 0.8155889511108398,
+  "ratio_p90": 0.9819042682647705,
+  "ratio_min": 0.23249080777168274,
+  "ratio_max": 0.9993245601654053,
+  "min_sval_mean": 0.06286802887916565,
+  "rank_deficient_frame_frac": 0.0,
+  "cond_mean": 42.4463996887207,
+  "high_cond_frame_frac": 0.0
+ },
+ "at_q_opt": {
+  "n_frames_total": 7347,
+  "n_frames_valid": 7347,
+  "ratio_mean": 0.9040298461914062,
+  "ratio_median": 0.9281030297279358,
+  "ratio_p10": 0.7961090207099915,
+  "ratio_p90": 0.981760561466217,
+  "ratio_min": 0.23379617929458618,
+  "ratio_max": 0.9992968440055847,
+  "min_sval_mean": 0.06504050642251968,
+  "rank_deficient_frame_frac": 0.0,
+  "cond_mean": 40.58696746826172,
+  "high_cond_frame_frac": 0.0
+ },
+ "tool_frames_used_for_J": [
+  "pelvis",
+  "left_wrist_yaw_link",
+  "right_wrist_yaw_link",
+  "left_ankle_roll_link",
+  "right_ankle_roll_link"
+ ]
+}

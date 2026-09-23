@@ -1,0 +1,819 @@
+<robot name="noetix_n2">
+  <link name="float_base" /><joint name="base_fixed" type="fixed"><origin rpy="0 0 0" xyz="0 0 0" /><parent link="float_base" /><child link="base_link" /></joint><link name="base_link">
+    <inertial>
+      <origin xyz="0.0033233 0.00022809 0.048682" rpy="1.57136275 -0.190456572 -0.000635148716" />
+      <mass value="10.906" />
+      <inertia ixx="0.0371587" iyy="0.0298573" izz="0.017205" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="0.0100666807 6.07036766e-05 0.0902224191" rpy="-0.00108538012 0.0064153095 -0.00343734617" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/noetix_n2_ccrp/meshes/base_link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.0100666807 6.07036766e-05 0.0902224191" rpy="-0.00108538012 0.0064153095 -0.00343734617" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/noetix_n2_ccrp/meshes/base_link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.0100666807 6.07036766e-05 0.0902224191" rpy="-0.00108538012 0.0064153095 -0.00343734617" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/noetix_n2_ccrp/meshes/base_link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.0100666807 6.07036766e-05 0.0902224191" rpy="-0.00108538012 0.0064153095 -0.00343734617" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/noetix_n2_ccrp/meshes/base_link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="neck_sphere" />
+  <link name="head_sphere" />
+  <link name="L_arm_shoulder_pitch_Link">
+    <inertial>
+      <origin xyz="0.0029295 -0.0009965 -0.0082628" rpy="-0.289514909 0.0123680143 -0.000533413474" />
+      <mass value="0.53256" />
+      <inertia ixx="0.00025804" iyy="0.000190945" izz="0.000189905" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="0.000852007003 -0.00340868938 0.000935308754" rpy="1.13415373 -1.53587404 1.03448806" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/noetix_n2_ccrp/meshes/l_arm_shoulder_pitch_Link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.000852007003 -0.00340868938 0.000935308754" rpy="1.13415373 -1.53587404 1.03448806" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/noetix_n2_ccrp/meshes/l_arm_shoulder_pitch_Link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.000852007003 -0.00340868938 0.000935308754" rpy="1.13415373 -1.53587404 1.03448806" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/noetix_n2_ccrp/meshes/l_arm_shoulder_pitch_Link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.000852007003 -0.00340868938 0.000935308754" rpy="1.13415373 -1.53587404 1.03448806" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/noetix_n2_ccrp/meshes/l_arm_shoulder_pitch_Link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="L_arm_shoulder_roll_Link">
+    <inertial>
+      <origin xyz="0.0036277 0.029074 -0.054867" rpy="1.23094508 0.0164577392 0.0245476345" />
+      <mass value="0.77513" />
+      <inertia ixx="0.00046279" iyy="0.000406969" izz="0.000344461" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="0.00360364654 0.0255545131 -0.0475751241" rpy="0.0292732114 -0.215357136 1.50814592" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/noetix_n2_ccrp/meshes/l_arm_shoulder_roll_Link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.00360364654 0.0255545131 -0.0475751241" rpy="0.0292732114 -0.215357136 1.50814592" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/noetix_n2_ccrp/meshes/l_arm_shoulder_roll_Link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00360364654 0.0255545131 -0.0475751241" rpy="0.0292732114 -0.215357136 1.50814592" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/noetix_n2_ccrp/meshes/l_arm_shoulder_roll_Link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.00360364654 0.0255545131 -0.0475751241" rpy="0.0292732114 -0.215357136 1.50814592" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/noetix_n2_ccrp/meshes/l_arm_shoulder_roll_Link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="L_arm_shoulder_yaw_Link">
+    <inertial>
+      <origin xyz="0.0025992 4.9093e-05 -0.15799" rpy="-0.0318580366 0.00666102055 1.57164918" />
+      <mass value="0.62854" />
+      <inertia ixx="0.000347235" iyy="0.000256092" izz="0.000224593" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="0.00263940932 -0.00252227513 -0.162119146" rpy="-0.103139852 -0.0164109464 0.0562688479" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/noetix_n2_ccrp/meshes/l_arm_shoulder_yaw_Link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.00263940932 -0.00252227513 -0.162119146" rpy="-0.103139852 -0.0164109464 0.0562688479" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/noetix_n2_ccrp/meshes/l_arm_shoulder_yaw_Link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00263940932 -0.00252227513 -0.162119146" rpy="-0.103139852 -0.0164109464 0.0562688479" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/noetix_n2_ccrp/meshes/l_arm_shoulder_yaw_Link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.00263940932 -0.00252227513 -0.162119146" rpy="-0.103139852 -0.0164109464 0.0562688479" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/noetix_n2_ccrp/meshes/l_arm_shoulder_yaw_Link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="L_arm_elbow_Link">
+    <inertial>
+      <origin xyz="-0.003975 0.000743355 -0.0898509" rpy="0.00657481843 0.00505614346 1.56463419" />
+      <mass value="0.421265" />
+      <inertia ixx="0.00117383" iyy="0.00116124" izz="8.14627e-05" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="-0.0029769403 0.000698773412 -0.0479579745" rpy="-0.0149732735 0.0335563272 -0.0028837935" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/noetix_n2_ccrp/meshes/l_arm_elbow_Link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="-0.0029769403 0.000698773412 -0.0479579745" rpy="-0.0149732735 0.0335563272 -0.0028837935" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/noetix_n2_ccrp/meshes/l_arm_elbow_Link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.0029769403 0.000698773412 -0.0479579745" rpy="-0.0149732735 0.0335563272 -0.0028837935" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/noetix_n2_ccrp/meshes/l_arm_elbow_Link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="-0.0029769403 0.000698773412 -0.0479579745" rpy="-0.0149732735 0.0335563272 -0.0028837935" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/noetix_n2_ccrp/meshes/l_arm_elbow_Link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.00449979819 -4.8440951e-06 -0.195230463" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/noetix_n2_ccrp/meshes/l_arm_hand_Link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="-0.00449979819 -4.8440951e-06 -0.195230463" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/noetix_n2_ccrp/meshes/l_arm_hand_Link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.00449979819 -4.8440951e-06 -0.195230463" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/noetix_n2_ccrp/meshes/l_arm_hand_Link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="-0.00449979819 -4.8440951e-06 -0.195230463" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/noetix_n2_ccrp/meshes/l_arm_hand_Link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="left_hand" />
+  <link name="hips_sphere" />
+  <link name="L_leg_hip_yaw_link">
+    <inertial>
+      <origin xyz="-0.022328 -0.0010228 0.019477" rpy="0.0765010459 -0.00842194331 -0.000792338658" />
+      <mass value="1.3433" />
+      <inertia ixx="0.00217787" iyy="0.00125732" izz="0.00118511" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="-0.0328176919 -0.00120563554 0.00205296294" rpy="1.56170821 -0.00976315707 -0.00988385555" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/noetix_n2_ccrp/meshes/l_leg_hip_yaw_link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="-0.0328176919 -0.00120563554 0.00205296294" rpy="1.56170821 -0.00976315707 -0.00988385555" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/noetix_n2_ccrp/meshes/l_leg_hip_yaw_link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.0328176919 -0.00120563554 0.00205296294" rpy="1.56170821 -0.00976315707 -0.00988385555" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/noetix_n2_ccrp/meshes/l_leg_hip_yaw_link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="-0.0328176919 -0.00120563554 0.00205296294" rpy="1.56170821 -0.00976315707 -0.00988385555" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/noetix_n2_ccrp/meshes/l_leg_hip_yaw_link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="L_leg_hip_roll_link">
+    <inertial>
+      <origin xyz="0.084108 -0.01988 0.0020216" rpy="1.57765809 -0.00204194502 1.57893339" />
+      <mass value="1.9691" />
+      <inertia ixx="0.00412375" iyy="0.00254132" izz="0.00200053" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="0.0902616454 -0.0285823704 0.002521702" rpy="1.59534058 -0.0105596041 1.34191593" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/noetix_n2_ccrp/meshes/l_leg_hip_roll_link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.0902616454 -0.0285823704 0.002521702" rpy="1.59534058 -0.0105596041 1.34191593" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/noetix_n2_ccrp/meshes/l_leg_hip_roll_link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.0902616454 -0.0285823704 0.002521702" rpy="1.59534058 -0.0105596041 1.34191593" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/noetix_n2_ccrp/meshes/l_leg_hip_roll_link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.0902616454 -0.0285823704 0.002521702" rpy="1.59534058 -0.0105596041 1.34191593" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/noetix_n2_ccrp/meshes/l_leg_hip_roll_link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="L_leg_hip_pitch_link">
+    <inertial>
+      <origin xyz="0.0048954 0.046764 -0.028101" rpy="-0.0988791124 0.0522108144 1.56223362" />
+      <mass value="3.1965" />
+      <inertia ixx="0.0119674" iyy="0.00925577" izz="0.00320108" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="0.00529925249 0.0517777299 -0.032904537" rpy="-0.214815598 0.252397845 1.27281152" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/noetix_n2_ccrp/meshes/l_leg_hip_pitch_link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.00529925249 0.0517777299 -0.032904537" rpy="-0.214815598 0.252397845 1.27281152" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/noetix_n2_ccrp/meshes/l_leg_hip_pitch_link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00529925249 0.0517777299 -0.032904537" rpy="-0.214815598 0.252397845 1.27281152" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/noetix_n2_ccrp/meshes/l_leg_hip_pitch_link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.00529925249 0.0517777299 -0.032904537" rpy="-0.214815598 0.252397845 1.27281152" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/noetix_n2_ccrp/meshes/l_leg_hip_pitch_link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="L_leg_knee_link">
+    <inertial>
+      <origin xyz="0.019958 0.022256 -0.088003" rpy="0.00691534086 -0.0405715138 1.58793452" />
+      <mass value="1.6352" />
+      <inertia ixx="0.00497646" iyy="0.00457421" izz="0.00061164" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="0.0176688216 0.0239633238 -0.0865234575" rpy="-0.0505127619 -0.0316435714 0.119405965" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/noetix_n2_ccrp/meshes/l_leg_knee_link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.0176688216 0.0239633238 -0.0865234575" rpy="-0.0505127619 -0.0316435714 0.119405965" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/noetix_n2_ccrp/meshes/l_leg_knee_link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.0176688216 0.0239633238 -0.0865234575" rpy="-0.0505127619 -0.0316435714 0.119405965" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/noetix_n2_ccrp/meshes/l_leg_knee_link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.0176688216 0.0239633238 -0.0865234575" rpy="-0.0505127619 -0.0316435714 0.119405965" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/noetix_n2_ccrp/meshes/l_leg_knee_link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="L_leg_ankle_link">
+    <inertial>
+      <origin xyz="0.016737 0.019094 -0.019954" rpy="-2.21139284 -1.55551381 -0.933573108" />
+      <mass value="0.62716" />
+      <inertia ixx="0.00106349" iyy="0.00094107" izz="0.000182528" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="0.0138518675 0.0191173802 -0.0192815414" rpy="-3.11462633 -1.53210914 -0.0272059966" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/noetix_n2_ccrp/meshes/l_leg_ankle_link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.0138518675 0.0191173802 -0.0192815414" rpy="-3.11462633 -1.53210914 -0.0272059966" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/noetix_n2_ccrp/meshes/l_leg_ankle_link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.0138518675 0.0191173802 -0.0192815414" rpy="-3.11462633 -1.53210914 -0.0272059966" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/noetix_n2_ccrp/meshes/l_leg_ankle_link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.0138518675 0.0191173802 -0.0192815414" rpy="-3.11462633 -1.53210914 -0.0272059966" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/noetix_n2_ccrp/meshes/l_leg_ankle_link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="left_foot_end_link" />
+  <link name="left_toe_link" />
+  <link name="R_arm_shoulder_pitch_Link">
+    <inertial>
+      <origin xyz="0.0029295 7.0945e-05 -0.0083273" rpy="0.289464265 0.0123674355 0.000531587455" />
+      <mass value="0.53256" />
+      <inertia ixx="0.00025804" iyy="0.000190945" izz="0.000189905" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="0.00085203734 0.00347396817 9.28008877e-06" rpy="2.00209564 -1.53592841 -1.02924635" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/noetix_n2_ccrp/meshes/r_arm_shoulder_pitch_Link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.00085203734 0.00347396817 9.28008877e-06" rpy="2.00209564 -1.53592841 -1.02924635" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/noetix_n2_ccrp/meshes/r_arm_shoulder_pitch_Link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00085203734 0.00347396817 9.28008877e-06" rpy="2.00209564 -1.53592841 -1.02924635" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/noetix_n2_ccrp/meshes/r_arm_shoulder_pitch_Link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.00085203734 0.00347396817 9.28008877e-06" rpy="2.00209564 -1.53592841 -1.02924635" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/noetix_n2_ccrp/meshes/r_arm_shoulder_pitch_Link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="R_arm_shoulder_roll_Link">
+    <inertial>
+      <origin xyz="0.0036281 -0.029171 -0.05579" rpy="1.91064498 0.0164264578 -0.0245710738" />
+      <mass value="0.77513" />
+      <inertia ixx="0.00046279" iyy="0.000406969" izz="0.000344461" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="0.00360399566 -0.0256510427 -0.0484965089" rpy="0.0293256289 0.215400472 1.63344338" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/noetix_n2_ccrp/meshes/r_arm_shoulder_roll_Link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.00360399566 -0.0256510427 -0.0484965089" rpy="0.0293256289 0.215400472 1.63344338" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/noetix_n2_ccrp/meshes/r_arm_shoulder_roll_Link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00360399566 -0.0256510427 -0.0484965089" rpy="0.0293256289 0.215400472 1.63344338" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/noetix_n2_ccrp/meshes/r_arm_shoulder_roll_Link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.00360399566 -0.0256510427 -0.0484965089" rpy="0.0293256289 0.215400472 1.63344338" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/noetix_n2_ccrp/meshes/r_arm_shoulder_roll_Link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="R_arm_shoulder_yaw_Link">
+    <inertial>
+      <origin xyz="0.0025992 -5.4055e-05 -0.15892" rpy="-0.0318616086 -0.00666313861 1.56996332" />
+      <mass value="0.62854" />
+      <inertia ixx="0.000347235" iyy="0.000256092" izz="0.000224593" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="0.00263972837 0.00251669378 -0.163045164" rpy="0.103155114 -0.0163991144 -0.0570203351" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/noetix_n2_ccrp/meshes/r_arm_shoulder_yaw_Link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.00263972837 0.00251669378 -0.163045164" rpy="0.103155114 -0.0163991144 -0.0570203351" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/noetix_n2_ccrp/meshes/r_arm_shoulder_yaw_Link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.00263972837 0.00251669378 -0.163045164" rpy="0.103155114 -0.0163991144 -0.0570203351" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/noetix_n2_ccrp/meshes/r_arm_shoulder_yaw_Link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.00263972837 0.00251669378 -0.163045164" rpy="0.103155114 -0.0163991144 -0.0570203351" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/noetix_n2_ccrp/meshes/r_arm_shoulder_yaw_Link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="R_arm_elbow_Link">
+    <inertial>
+      <origin xyz="-0.003975 -0.000743374 -0.0898506" rpy="0.00657413634 -0.00505691975 1.57708857" />
+      <mass value="0.421265" />
+      <inertia ixx="0.0011738" iyy="0.00116121" izz="8.14627e-05" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="-0.00297676623 -0.000698473514 -0.047963157" rpy="0.0149643449 0.0335434057 0.0028615264" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/noetix_n2_ccrp/meshes/r_arm_elbow_Link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="-0.00297676623 -0.000698473514 -0.047963157" rpy="0.0149643449 0.0335434057 0.0028615264" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/noetix_n2_ccrp/meshes/r_arm_elbow_Link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.00297676623 -0.000698473514 -0.047963157" rpy="0.0149643449 0.0335434057 0.0028615264" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/noetix_n2_ccrp/meshes/r_arm_elbow_Link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="-0.00297676623 -0.000698473514 -0.047963157" rpy="0.0149643449 0.0335434057 0.0028615264" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/noetix_n2_ccrp/meshes/r_arm_elbow_Link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.00449982322 4.93345208e-06 -0.195227583" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/noetix_n2_ccrp/meshes/r_arm_hand_Link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="-0.00449982322 4.93345208e-06 -0.195227583" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/noetix_n2_ccrp/meshes/r_arm_hand_Link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.00449982322 4.93345208e-06 -0.195227583" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/noetix_n2_ccrp/meshes/r_arm_hand_Link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="-0.00449982322 4.93345208e-06 -0.195227583" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/noetix_n2_ccrp/meshes/r_arm_hand_Link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="right_hand" />
+  <link name="R_leg_hip_yaw_link">
+    <inertial>
+      <origin xyz="-0.022328 0.0011618 0.019477" rpy="-0.0767037678 -0.00841785831 0.00106868376" />
+      <mass value="1.3433" />
+      <inertia ixx="0.00217787" iyy="0.00125732" izz="0.00118511" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="-0.0328175542 0.00124195144 0.00205344519" rpy="1.57880428 -0.00976084239 0.0106102852" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/noetix_n2_ccrp/meshes/r_leg_hip_yaw_link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="-0.0328175542 0.00124195144 0.00205344519" rpy="1.57880428 -0.00976084239 0.0106102852" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/noetix_n2_ccrp/meshes/r_leg_hip_yaw_link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="-0.0328175542 0.00124195144 0.00205344519" rpy="1.57880428 -0.00976084239 0.0106102852" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/noetix_n2_ccrp/meshes/r_leg_hip_yaw_link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="-0.0328175542 0.00124195144 0.00205344519" rpy="1.57880428 -0.00976084239 0.0106102852" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/noetix_n2_ccrp/meshes/r_leg_hip_yaw_link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="R_leg_hip_roll_link">
+    <inertial>
+      <origin xyz="0.084108 0.01988 0.0020216" rpy="1.57763508 0.00204483543 1.56266425" />
+      <mass value="1.9691" />
+      <inertia ixx="0.00412375" iyy="0.00254132" izz="0.00200043" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="0.090260324 0.0285813917 0.00251498022" rpy="1.59552328 0.0102658423 1.79972782" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/noetix_n2_ccrp/meshes/r_leg_hip_roll_link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.090260324 0.0285813917 0.00251498022" rpy="1.59552328 0.0102658423 1.79972782" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/noetix_n2_ccrp/meshes/r_leg_hip_roll_link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.090260324 0.0285813917 0.00251498022" rpy="1.59552328 0.0102658423 1.79972782" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/noetix_n2_ccrp/meshes/r_leg_hip_roll_link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.090260324 0.0285813917 0.00251498022" rpy="1.59552328 0.0102658423 1.79972782" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/noetix_n2_ccrp/meshes/r_leg_hip_roll_link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="R_leg_hip_pitch_link">
+    <inertial>
+      <origin xyz="0.0048945 -0.046711 -0.028102" rpy="-0.0988793357 -0.0522122267 1.57936195" />
+      <mass value="3.1964" />
+      <inertia ixx="0.0119674" iyy="0.00925597" izz="0.00320118" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="0.0052972639 -0.0517365562 -0.0329169945" rpy="-0.213384316 -0.255067589 1.86237813" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/noetix_n2_ccrp/meshes/r_leg_hip_pitch_link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.0052972639 -0.0517365562 -0.0329169945" rpy="-0.213384316 -0.255067589 1.86237813" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/noetix_n2_ccrp/meshes/r_leg_hip_pitch_link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.0052972639 -0.0517365562 -0.0329169945" rpy="-0.213384316 -0.255067589 1.86237813" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/noetix_n2_ccrp/meshes/r_leg_hip_pitch_link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.0052972639 -0.0517365562 -0.0329169945" rpy="-0.213384316 -0.255067589 1.86237813" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/noetix_n2_ccrp/meshes/r_leg_hip_pitch_link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="R_leg_knee_link">
+    <inertial>
+      <origin xyz="0.019954 -0.022258 -0.088003" rpy="0.0069205358 0.0405692522 1.55366249" />
+      <mass value="1.6354" />
+      <inertia ixx="0.00497656" iyy="0.00457431" izz="0.000611731" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="0.0176680725 -0.0239626833 -0.0865239796" rpy="0.050510528 -0.0316321165 -0.119367305" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/noetix_n2_ccrp/meshes/r_leg_knee_link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.0176680725 -0.0239626833 -0.0865239796" rpy="0.050510528 -0.0316321165 -0.119367305" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/noetix_n2_ccrp/meshes/r_leg_knee_link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.0176680725 -0.0239626833 -0.0865239796" rpy="0.050510528 -0.0316321165 -0.119367305" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/noetix_n2_ccrp/meshes/r_leg_knee_link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.0176680725 -0.0239626833 -0.0865239796" rpy="0.050510528 -0.0316321165 -0.119367305" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/noetix_n2_ccrp/meshes/r_leg_knee_link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="R_leg_ankle_link">
+    <inertial>
+      <origin xyz="0.016737 -0.019095 -0.019954" rpy="2.21146552 -1.55551518 0.933512235" />
+      <mass value="0.62716" />
+      <inertia ixx="0.00106349" iyy="0.00094106" izz="0.000182538" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="0.0143307741 -0.0191159903 -0.0201890476" rpy="3.11418417 -1.53427322 0.0276201524" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/noetix_n2_ccrp/meshes/r_leg_ankle_link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.0143307741 -0.0191159903 -0.0201890476" rpy="3.11418417 -1.53427322 0.0276201524" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/noetix_n2_ccrp/meshes/r_leg_ankle_link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <visual>
+      <origin xyz="0.0143307741 -0.0191159903 -0.0201890476" rpy="3.11418417 -1.53427322 0.0276201524" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/noetix_n2_ccrp/meshes/r_leg_ankle_link.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.0143307741 -0.0191159903 -0.0201890476" rpy="3.11418417 -1.53427322 0.0276201524" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/noetix_n2_ccrp/meshes/r_leg_ankle_link.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="right_foot_end_link" />
+  <link name="right_toe_link" />
+  <joint name="neck_sphere_fixed" type="fixed">
+    <origin xyz="0.003069 0 0.17743" rpy="0 0 0" />
+    <parent link="base_link" />
+    <child link="neck_sphere" />
+  </joint>
+  <joint name="head_sphere_fixed" type="fixed">
+    <origin xyz="0 0 0.1" rpy="0 0 0" />
+    <parent link="neck_sphere" />
+    <child link="head_sphere" />
+  </joint>
+  <joint name="L_arm_shoulder_pitch_joint" type="revolute">
+    <origin xyz="0.003069 0.16731 0.17743" rpy="-1.39630016 0 0" />
+    <parent link="base_link" />
+    <child link="L_arm_shoulder_pitch_Link" />
+    <axis xyz="0 0 1" />
+    <limit lower="-2.7" upper="2.7" effort="100" velocity="10" />
+  </joint>
+  <joint name="L_arm_shoulder_roll_joint" type="revolute">
+    <origin xyz="0 0 0" rpy="1.39630016 0 0" />
+    <parent link="L_arm_shoulder_pitch_Link" />
+    <child link="L_arm_shoulder_roll_Link" />
+    <axis xyz="1 0 0" />
+    <limit lower="0" upper="2.1" effort="100" velocity="10" />
+  </joint>
+  <joint name="L_arm_shoulder_yaw_joint" type="revolute">
+    <origin xyz="0 0.030484 0" rpy="0 0 0" />
+    <parent link="L_arm_shoulder_roll_Link" />
+    <child link="L_arm_shoulder_yaw_Link" />
+    <axis xyz="0 0 1" />
+    <limit lower="-2.7" upper="2.7" effort="100" velocity="10" />
+  </joint>
+  <joint name="L_arm_elbow_joint" type="revolute">
+    <origin xyz="0.0030284 0 -0.17141" rpy="0 0 0" />
+    <parent link="L_arm_shoulder_yaw_Link" />
+    <child link="L_arm_elbow_Link" />
+    <axis xyz="0 1 0" />
+    <limit lower="-1.8" upper="1" effort="100" velocity="10" />
+  </joint>
+  <joint name="left_hand_fixed" type="fixed">
+    <origin xyz="0 0 -0.2" rpy="0 0 0" />
+    <parent link="L_arm_elbow_Link" />
+    <child link="left_hand" />
+  </joint>
+  <joint name="hips_sphere_fixed" type="fixed">
+    <origin xyz="0 0 -0.21" rpy="0 0 0" />
+    <parent link="base_link" />
+    <child link="hips_sphere" />
+  </joint>
+  <joint name="L_leg_hip_yaw_joint" type="revolute">
+    <origin xyz="-0.065793 0.091233 -0.14593" rpy="0 0.78539962 0" />
+    <parent link="base_link" />
+    <child link="L_leg_hip_yaw_link" />
+    <axis xyz="0 0 1" />
+    <limit lower="-0.65" upper="1" effort="100" velocity="10" />
+  </joint>
+  <joint name="L_leg_hip_roll_joint" type="revolute">
+    <origin xyz="0 0 0" rpy="0 0 0" />
+    <parent link="L_leg_hip_yaw_link" />
+    <child link="L_leg_hip_roll_link" />
+    <axis xyz="1 0 0" />
+    <limit lower="-0.65" upper="1" effort="100" velocity="10" />
+  </joint>
+  <joint name="L_leg_hip_pitch_joint" type="revolute">
+    <origin xyz="0.09758 -0.0012327 0.0021351" rpy="0 -0.78539962 0" />
+    <parent link="L_leg_hip_roll_link" />
+    <child link="L_leg_hip_pitch_link" />
+    <axis xyz="0 1 0" />
+    <limit lower="-1.57" upper="0.78" effort="100" velocity="10" />
+  </joint>
+  <joint name="L_leg_knee_joint" type="revolute">
+    <origin xyz="0 0 -0.2" rpy="0 0 0" />
+    <parent link="L_leg_hip_pitch_link" />
+    <child link="L_leg_knee_link" />
+    <axis xyz="0 1 0" />
+    <limit lower="0" upper="2.2" effort="100" velocity="10" />
+  </joint>
+  <joint name="L_leg_ankle_joint" type="revolute">
+    <origin xyz="0.015 0 -0.25957" rpy="0 0 0" />
+    <parent link="L_leg_knee_link" />
+    <child link="L_leg_ankle_link" />
+    <axis xyz="0 1 0" />
+    <limit lower="-1" upper="0.75" effort="100" velocity="10" />
+  </joint>
+  <joint name="left_foot_end_link_fixed" type="fixed">
+    <origin xyz="-0.065 0.018 -0.04" rpy="0 0 0" />
+    <parent link="L_leg_ankle_link" />
+    <child link="left_foot_end_link" />
+  </joint>
+  <joint name="left_toe_link_fixed" type="fixed">
+    <origin xyz="0.11 0.018 -0.04" rpy="0 0 0" />
+    <parent link="L_leg_ankle_link" />
+    <child link="left_toe_link" />
+  </joint>
+  <joint name="R_arm_shoulder_pitch_joint" type="revolute">
+    <origin xyz="0.003069 -0.16721 0.17835" rpy="1.39630016 0 0" />
+    <parent link="base_link" />
+    <child link="R_arm_shoulder_pitch_Link" />
+    <axis xyz="0 0 -1" />
+    <limit lower="-2.7" upper="2.7" effort="100" velocity="10" />
+  </joint>
+  <joint name="R_arm_shoulder_roll_joint" type="revolute">
+    <origin xyz="0 0 0" rpy="-1.39630016 0 0" />
+    <parent link="R_arm_shoulder_pitch_Link" />
+    <child link="R_arm_shoulder_roll_Link" />
+    <axis xyz="1 0 0" />
+    <limit lower="-2.1" upper="0" effort="100" velocity="10" />
+  </joint>
+  <joint name="R_arm_shoulder_yaw_joint" type="revolute">
+    <origin xyz="0 -0.030576 0" rpy="0 0 0" />
+    <parent link="R_arm_shoulder_roll_Link" />
+    <child link="R_arm_shoulder_yaw_Link" />
+    <axis xyz="0 0 1" />
+    <limit lower="-2.7" upper="2.7" effort="100" velocity="10" />
+  </joint>
+  <joint name="R_arm_elbow_joint" type="revolute">
+    <origin xyz="0.0030284 0 -0.17234" rpy="0 0 0" />
+    <parent link="R_arm_shoulder_yaw_Link" />
+    <child link="R_arm_elbow_Link" />
+    <axis xyz="0 1 0" />
+    <limit lower="-1.8" upper="1" effort="100" velocity="10" />
+  </joint>
+  <joint name="right_hand_fixed" type="fixed">
+    <origin xyz="0 0 -0.2" rpy="0 0 0" />
+    <parent link="R_arm_elbow_Link" />
+    <child link="right_hand" />
+  </joint>
+  <joint name="R_leg_hip_yaw_joint" type="revolute">
+    <origin xyz="-0.065793 -0.091233 -0.14593" rpy="0 0.78539962 0" />
+    <parent link="base_link" />
+    <child link="R_leg_hip_yaw_link" />
+    <axis xyz="0 0 1" />
+    <limit lower="-1" upper="0.65" effort="100" velocity="10" />
+  </joint>
+  <joint name="R_leg_hip_roll_joint" type="revolute">
+    <origin xyz="0 0 0" rpy="0 0 0" />
+    <parent link="R_leg_hip_yaw_link" />
+    <child link="R_leg_hip_roll_link" />
+    <axis xyz="1 0 0" />
+    <limit lower="-1" upper="0.65" effort="100" velocity="10" />
+  </joint>
+  <joint name="R_leg_hip_pitch_joint" type="revolute">
+    <origin xyz="0.09758 0.0012327 0.0021351" rpy="0 -0.78539962 0" />
+    <parent link="R_leg_hip_roll_link" />
+    <child link="R_leg_hip_pitch_link" />
+    <axis xyz="0 1 0" />
+    <limit lower="-1.57" upper="0.78" effort="100" velocity="10" />
+  </joint>
+  <joint name="R_leg_knee_joint" type="revolute">
+    <origin xyz="0 0 -0.2" rpy="0 0 0" />
+    <parent link="R_leg_hip_pitch_link" />
+    <child link="R_leg_knee_link" />
+    <axis xyz="0 1 0" />
+    <limit lower="0" upper="2.2" effort="100" velocity="10" />
+  </joint>
+  <joint name="R_leg_ankle_joint" type="revolute">
+    <origin xyz="0.015 0 -0.25957" rpy="0 0 0" />
+    <parent link="R_leg_knee_link" />
+    <child link="R_leg_ankle_link" />
+    <axis xyz="0 1 0" />
+    <limit lower="-1" upper="0.75" effort="100" velocity="10" />
+  </joint>
+  <joint name="right_foot_end_link_fixed" type="fixed">
+    <origin xyz="-0.065 -0.018 -0.04" rpy="0 0 0" />
+    <parent link="R_leg_ankle_link" />
+    <child link="right_foot_end_link" />
+  </joint>
+  <joint name="right_toe_link_fixed" type="fixed">
+    <origin xyz="0.11 -0.018 -0.04" rpy="0 0 0" />
+    <parent link="R_leg_ankle_link" />
+    <child link="right_toe_link" />
+  </joint>
+</robot>

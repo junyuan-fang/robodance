@@ -1,0 +1,81 @@
+{
+ "keypoint_class": {
+  "noetix_n2": "elbow",
+  "unitree_h1": "elbow",
+  "booster_t1": "wrist/hand",
+  "pm01": "elbow",
+  "pnd_adam": "wrist/hand",
+  "unitree_h1_2": "wrist/hand",
+  "kuavo": "wrist/hand",
+  "tienkung": "wrist/hand",
+  "unitree_g1": "wrist",
+  "agibot_x2": "wrist/hand",
+  "limx_oli": "wrist/hand",
+  "unitree_h2": "wrist/hand"
+ },
+ "keypoint_body": {
+  "noetix_n2": "L_arm_elbow_Link",
+  "unitree_h1": "left_elbow_link",
+  "booster_t1": "left_hand_link",
+  "pm01": "LINK_ELBOW_YAW_L",
+  "pnd_adam": "wristYawLeft",
+  "unitree_h1_2": "left_wrist_yaw_link",
+  "kuavo": "zarm_l7_link",
+  "tienkung": "wrist_roll_l_link",
+  "unitree_g1": "left_wrist_yaw_link",
+  "agibot_x2": "left_wrist_roll_link",
+  "limx_oli": "left_wrist_roll_link",
+  "unitree_h2": "left_wrist_yaw_link"
+ },
+ "regressions_full_n12": {
+  "observed": {
+   "pearson_r": 0.8817364882609371,
+   "pearson_p": 0.00014890961808224188,
+   "slope": 0.008833969734152972,
+   "spearman_rho": 0.7376628640381956,
+   "spearman_p": 0.006174471180372038
+  },
+  "floor": {
+   "pearson_r": 0.988147603993933,
+   "pearson_p": 1.805854936613435e-09,
+   "slope": 0.011677429210340314,
+   "spearman_rho": 1.0,
+   "spearman_p": 0.0
+  },
+  "excess": {
+   "pearson_r": -0.5338528446832053,
+   "pearson_p": 0.07381786744862168,
+   "slope": -0.002843459476187348,
+   "spearman_rho": -0.524875499411793,
+   "spearman_p": 0.07974785464816993
+  }
+ },
+ "regressions_wristgrp": {
+  "n": 9,
+  "observed": {
+   "pearson_r": 0.7135950668993475,
+   "pearson_p": 0.03086216698182475,
+   "slope": 0.008849521891938324,
+   "spearman_rho": 0.37953605763829484
+  },
+  "floor": {
+   "pearson_r": 0.9963070672658266,
+   "slope": 0.00930516069961919
+  },
+  "excess": {
+   "pearson_r": -0.056693388253455074,
+   "pearson_p": 0.8848140777166117,
+   "slope": -0.0004556388076808722,
+   "spearman_rho": -0.18976802881914742,
+   "spearman_p": 0.624822149809052
+  }
+ },
+ "excess_one_sample_ttest": {
+  "t": 22.687289468129393,
+  "p": 1.3766023260298186e-10,
+  "mean": 0.1590459297100703,
+  "std": 0.024284578497740093,
+  "all_positive": true
+ },
+ "floor_mc_vs_analytic_maxdiff": 0.010430355866750007
+}

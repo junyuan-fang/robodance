@@ -1,0 +1,74 @@
+{
+ "robot": "unitree_h2",
+ "seq": "w_m1_turnchange",
+ "preset": "pareto_v0",
+ "pkl_out": "/home/xinmiao/code/dancefleet/curobo/../results/amass_v0/unitree_h2/unitree_h2_amass_w_m1_turnchange_pareto_v0_20260722_144710.pkl",
+ "reference_pkl": "/home/xinmiao/code/GMR/outputs/h2_amass_w_m1_turnchange.pkl",
+ "T": 363,
+ "n_iters": 600,
+ "wall_time_s": 1.9424421787261963,
+ "mean_track_err_mm": 5.1700344774872065,
+ "max_track_err_mm": 163.08879852294922,
+ "jerk_q_before": 0.0004721757723018527,
+ "jerk_q_after": 8.400883416470606e-06,
+ "jerk_root_before": 0.00010033977014245465,
+ "jerk_root_after": 1.6461986263038852e-07,
+ "selfcoll_frames_before": 0,
+ "selfcoll_frames_after": 0,
+ "weights": {
+  "tracking": 30.0,
+  "smooth": 100.0,
+  "selfcoll": 7.5,
+  "contact": 0.5,
+  "root_smooth": 100000.0,
+  "use_toe_contact": true,
+  "tracking_huber_delta": 0.0
+ },
+ "history_tail": [
+  {
+   "iter": 595,
+   "loss": 0.02105078659951687,
+   "track_rmse_m": 0.009982415474951267,
+   "smooth": 8.4073953985353e-06,
+   "root_smooth": 1.6496092314355337e-07,
+   "selfcoll": 0.0,
+   "contact": 0.0014489926397800446
+  },
+  {
+   "iter": 596,
+   "loss": 0.021044155582785606,
+   "track_rmse_m": 0.009982749819755554,
+   "smooth": 8.406064807786606e-06,
+   "root_smooth": 1.6489380527673347e-07,
+   "selfcoll": 0.0,
+   "contact": 0.0014490181347355247
+  },
+  {
+   "iter": 597,
+   "loss": 0.021036960184574127,
+   "track_rmse_m": 0.009983085095882416,
+   "smooth": 8.404756954405457e-06,
+   "root_smooth": 1.6482113096571993e-07,
+   "selfcoll": 0.0,
+   "contact": 0.0014490274479612708
+  },
+  {
+   "iter": 598,
+   "loss": 0.021030670031905174,
+   "track_rmse_m": 0.009983416646718979,
+   "smooth": 8.403469109907746e-06,
+   "root_smooth": 1.6475749475830526e-07,
+   "selfcoll": 0.0,
+   "contact": 0.001449031406082213
+  },
+  {
+   "iter": 599,
+   "loss": 0.02102407068014145,
+   "track_rmse_m": 0.009983750991523266,
+   "smooth": 8.402175808441825e-06,
+   "root_smooth": 1.646907037411438e-07,
+   "selfcoll": 0.0,
+   "contact": 0.0014490489847958088
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "dance": "dance1",
+ "preset": "v1_full",
+ "pkl_out": "/tmp/claude-1001/-home-xinmiao-code/bfaa2f9b-373b-49e8-b721-9e5c23f002a6/scratchpad/isolation_out/g1_lafan_dance1_wp2_v1_full_20260721_131802.pkl",
+ "T": 3944,
+ "n_iters": 600,
+ "wall_time_s": 2.7302186489105225,
+ "mean_track_err_mm": 21.34913131594658,
+ "max_track_err_mm": 281.0003459453583,
+ "jerk_q_before": 0.02549373358488083,
+ "jerk_q_after": 0.0001041753712343052,
+ "jerk_root_before": 4.1979801608249545e-05,
+ "jerk_root_after": 3.4436519058544945e-07,
+ "selfcoll_frames_before": 2357,
+ "selfcoll_frames_after": 1933,
+ "weights": {
+  "tracking": 30.0,
+  "smooth": 2000.0,
+  "selfcoll": 150.0,
+  "contact": 10.0,
+  "root_smooth": 100000.0,
+  "use_toe_contact": true,
+  "tracking_huber_delta": 0.03
+ },
+ "history_tail": [
+  {
+   "iter": 595,
+   "loss": 0.2853747606277466,
+   "track_rmse_m": 0.025705823674798012,
+   "smooth": 0.0001047065743478015,
+   "root_smooth": 3.456746071606176e-07,
+   "selfcoll": 0.000142545803100802,
+   "contact": 1.8858985640690662e-05
+  },
+  {
+   "iter": 596,
+   "loss": 0.28513798117637634,
+   "track_rmse_m": 0.02570912428200245,
+   "smooth": 0.00010460027260705829,
+   "root_smooth": 3.4541375271146535e-07,
+   "selfcoll": 0.00014252655091695487,
+   "contact": 1.8830083718057722e-05
+  },
+  {
+   "iter": 597,
+   "loss": 0.28490105271339417,
+   "track_rmse_m": 0.025712450966238976,
+   "smooth": 0.00010449394176248461,
+   "root_smooth": 3.4514695812504215e-07,
+   "selfcoll": 0.00014251060201786458,
+   "contact": 1.880073978099972e-05
+  },
+  {
+   "iter": 598,
+   "loss": 0.2846635580062866,
+   "track_rmse_m": 0.025715798139572144,
+   "smooth": 0.00010438747995067388,
+   "root_smooth": 3.448859047239239e-07,
+   "selfcoll": 0.00014248801744543016,
+   "contact": 1.8771799659589306e-05
+  },
+  {
+   "iter": 599,
+   "loss": 0.2844279706478119,
+   "track_rmse_m": 0.02571914531290531,
+   "smooth": 0.00010428173118270934,
+   "root_smooth": 3.4462496500964335e-07,
+   "selfcoll": 0.00014246904174797237,
+   "contact": 1.8742799511528574e-05
+  }
+ ]
+}

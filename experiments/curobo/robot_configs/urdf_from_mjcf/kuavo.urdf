@@ -1,0 +1,883 @@
+<robot name="kuavo">
+  <link name="base_link">
+    <inertial>
+      <origin xyz="-0.0505652 -0.00027382 -0.00742912" rpy="0.0869570572 0.782196977 -0.0006826074" />
+      <mass value="8.04799" />
+      <inertia ixx="0.104723" iyy="0.0623837" izz="0.0608765" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="-0.0342615692 -0.000453293284 0.00212619666" rpy="-1.52092243 -1.00165038 3.13256003" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/kuavo_ccrp/meshes/torso.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="-0.0342615692 -0.000453293284 0.00212619666" rpy="-1.52092243 -1.00165038 3.13256003" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/kuavo_ccrp/meshes/torso.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="hips_sphere" />
+  <link name="leg_l1_link">
+    <inertial>
+      <origin xyz="-0.00387208 9.033e-05 0.00079719" rpy="1.13772159 -1.52864987 2.01958176" />
+      <mass value="1.89946" />
+      <inertia ixx="0.00349044" iyy="0.00305646" izz="0.00238638" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="-0.00829152829 5.20977034e-05 0.00288058361" rpy="1.55819865 -0.0379198859 1.57613107" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/kuavo_ccrp/meshes/l_leg_roll.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="-0.00829152829 5.20977034e-05 0.00288058361" rpy="1.55819865 -0.0379198859 1.57613107" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/kuavo_ccrp/meshes/l_leg_roll.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="leg_l2_link">
+    <inertial>
+      <origin xyz="0.0002359 -0.00789588 -0.0910478" rpy="2.16201169 0.00939115104 0.00654805373" />
+      <mass value="0.7864" />
+      <inertia ixx="0.00359008" iyy="0.00259357" izz="0.00190572" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="-0.000104345657 -0.00264197614 -0.102194905" rpy="1.79810118 0.00127020479 -0.00609961542" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/kuavo_ccrp/meshes/l_leg_yaw.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="-0.000104345657 -0.00264197614 -0.102194905" rpy="1.79810118 0.00127020479 -0.00609961542" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/kuavo_ccrp/meshes/l_leg_yaw.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="leg_l3_link">
+    <inertial>
+      <origin xyz="0.00279916 0.0153274 -0.0858676" rpy="0.0228087537 -0.0389337947 0.128161267" />
+      <mass value="6.52392" />
+      <inertia ixx="0.058727" iyy="0.0573321" izz="0.0154733" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="0.00226587136 0.00845399481 -0.0975085626" rpy="-0.0140154834 -0.0380359421 0.00528257736" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/kuavo_ccrp/meshes/l_leg_pitch.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.00226587136 0.00845399481 -0.0975085626" rpy="-0.0140154834 -0.0380359421 0.00528257736" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/kuavo_ccrp/meshes/l_leg_pitch.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="leg_l4_link">
+    <inertial>
+      <origin xyz="0.00569729 -5.18e-05 -0.161592" rpy="-0.00104846476 0.010209586 3.67753485e-06" />
+      <mass value="3.55159" />
+      <inertia ixx="0.0430538" iyy="0.0426274" izz="0.00324531" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="0.0134639573 -8.62982483e-05 -0.142536638" rpy="0.0763487282 -0.00102566862 1.5818838" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/kuavo_ccrp/meshes/l_knee.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.0134639573 -8.62982483e-05 -0.142536638" rpy="0.0763487282 -0.00102566862 1.5818838" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/kuavo_ccrp/meshes/l_knee.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="leg_l5_link">
+    <inertial>
+      <origin xyz="0 0 0" rpy="1.57079633 -1.57079633 0" />
+      <mass value="0.07554" />
+      <inertia ixx="1.268e-05" iyy="7.29e-06" izz="7.29e-06" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="7.11746981e-08 -5.76474503e-10 -3.46462721e-09" rpy="1.57079633 -1.57079633 0" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/kuavo_ccrp/meshes/l_foot_pitch.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="7.11746981e-08 -5.76474503e-10 -3.46462721e-09" rpy="1.57079633 -1.57079633 0" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/kuavo_ccrp/meshes/l_foot_pitch.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="leg_l6_link">
+    <inertial>
+      <origin xyz="0.0301552 -1.60169e-06 -0.0354358" rpy="3.14122784 -1.47650123 0.000338844151" />
+      <mass value="0.608522" />
+      <inertia ixx="0.0020548" iyy="0.00193363" izz="0.000487855" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="0.0338964324 1.50846577e-05 -0.0406405922" rpy="-3.13225815 -1.51221954 -0.00955186892" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/kuavo_ccrp/meshes/l_foot_roll.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.0338964324 1.50846577e-05 -0.0406405922" rpy="-3.13225815 -1.51221954 -0.00955186892" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/kuavo_ccrp/meshes/l_foot_roll.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="left_foot_end_link" />
+  <link name="left_toe_link" />
+  <link name="leg_r1_link">
+    <inertial>
+      <origin xyz="-0.00387208 -9.033e-05 0.00079719" rpy="-1.13772159 -1.52864987 -2.01958176" />
+      <mass value="1.89946" />
+      <inertia ixx="0.00349044" iyy="0.00305646" izz="0.00238638" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="-0.00755947071 6.51254886e-05 0.00270367015" rpy="1.51798511 0.0231518814 1.57212712" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/kuavo_ccrp/meshes/r_leg_roll.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="-0.00755947071 6.51254886e-05 0.00270367015" rpy="1.51798511 0.0231518814 1.57212712" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/kuavo_ccrp/meshes/r_leg_roll.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="leg_r2_link">
+    <inertial>
+      <origin xyz="0.0002359 0.00789588 -0.0910478" rpy="0.979580959 0.00939115104 -0.00654805373" />
+      <mass value="0.7864" />
+      <inertia ixx="0.00359008" iyy="0.00259357" izz="0.00190572" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="-0.0002166726 0.00207462841 -0.0989284042" rpy="1.13075247 -0.0108055658 0.00433622452" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/kuavo_ccrp/meshes/r_leg_yaw.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="-0.0002166726 0.00207462841 -0.0989284042" rpy="1.13075247 -0.0108055658 0.00433622452" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/kuavo_ccrp/meshes/r_leg_yaw.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="leg_r3_link">
+    <inertial>
+      <origin xyz="0.00279916 -0.0153274 -0.0858676" rpy="-0.0228087537 -0.0389337947 -0.128161267" />
+      <mass value="6.52392" />
+      <inertia ixx="0.058727" iyy="0.0573321" izz="0.0154733" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="0.00248629939 -0.00822321413 -0.0965898007" rpy="0.0244818949 -0.0402213272 -0.0104888667" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/kuavo_ccrp/meshes/r_leg_pitch.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.00248629939 -0.00822321413 -0.0965898007" rpy="0.0244818949 -0.0402213272 -0.0104888667" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/kuavo_ccrp/meshes/r_leg_pitch.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="leg_r4_link">
+    <inertial>
+      <origin xyz="0.00569729 5.18e-05 -0.161592" rpy="0.00104846476 0.010209586 -3.67753485e-06" />
+      <mass value="3.55159" />
+      <inertia ixx="0.0430538" iyy="0.0426274" izz="0.00324531" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="0.013437169 0.000110984272 -0.145645472" rpy="0.0740030202 0.000562155451 1.5912146" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/kuavo_ccrp/meshes/r_knee.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.013437169 0.000110984272 -0.145645472" rpy="0.0740030202 0.000562155451 1.5912146" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/kuavo_ccrp/meshes/r_knee.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="leg_r5_link">
+    <inertial>
+      <origin xyz="0 0 0" rpy="1.57079633 -1.57079633 0" />
+      <mass value="0.07554" />
+      <inertia ixx="1.268e-05" iyy="7.29e-06" izz="7.29e-06" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="-7.11746972e-08 -5.76474503e-10 3.4646272e-09" rpy="1.57079633 -1.57079633 0" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/kuavo_ccrp/meshes/r_foot_pitch.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="-7.11746972e-08 -5.76474503e-10 3.4646272e-09" rpy="1.57079633 -1.57079633 0" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/kuavo_ccrp/meshes/r_foot_pitch.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="leg_r6_link">
+    <inertial>
+      <origin xyz="0.0301552 1.60169e-06 -0.0354358" rpy="-3.14122554 -1.47650123 -0.000341158797" />
+      <mass value="0.608522" />
+      <inertia ixx="0.0020548" iyy="0.00193363" izz="0.000487855" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="0.0327699309 1.45804592e-05 -0.0402323379" rpy="3.12880325 -1.50542695 0.0134611432" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/kuavo_ccrp/meshes/r_foot_roll.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.0327699309 1.45804592e-05 -0.0402323379" rpy="3.12880325 -1.50542695 0.0134611432" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/kuavo_ccrp/meshes/r_foot_roll.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="right_foot_end_link" />
+  <link name="right_toe_link" />
+  <link name="waist_yaw">
+    <inertial>
+      <origin xyz="0.05349912 -0.00093618 0.17379544" rpy="0.0228565127 -0.0272699455 -0.00224954032" />
+      <mass value="20.1085" />
+      <inertia ixx="0.350479" iyy="0.274099" izz="0.212075" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="0.00643935373 -0.00115642786 0.16285417" rpy="0.0150592622 -0.0288412629 0.0144526439" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/kuavo_ccrp/meshes/waist_yaw.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.00643935373 -0.00115642786 0.16285417" rpy="0.0150592622 -0.0288412629 0.0144526439" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/kuavo_ccrp/meshes/waist_yaw.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="neck_sphere" />
+  <link name="zarm_l1_link">
+    <inertial>
+      <origin xyz="0.00140078 -0.010235 -0.00030514" rpy="1.56468008 0.0369710218 -0.0591650985" />
+      <mass value="1.01296" />
+      <inertia ixx="0.00147543" iyy="0.00144282" izz="0.000964459" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="0.000464999112 -0.0126045344 -0.000325592635" rpy="1.54241087 -0.553171737 0.00448019848" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/kuavo_ccrp/meshes/l_arm_pitch.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.000464999112 -0.0126045344 -0.000325592635" rpy="1.54241087 -0.553171737 0.00448019848" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/kuavo_ccrp/meshes/l_arm_pitch.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="zarm_l2_link">
+    <inertial>
+      <origin xyz="-0.00070214 -6.01e-06 -0.0462779" rpy="0.200312103 -0.000263160298 1.5705382" />
+      <mass value="0.43789" />
+      <inertia ixx="0.00128467" iyy="0.000885488" izz="0.000770102" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="4.59484145e-05 3.92612836e-05 -0.0290306874" rpy="-0.0127665719 0.00316864167 1.57365171" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/kuavo_ccrp/meshes/l_arm_roll.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="4.59484145e-05 3.92612836e-05 -0.0290306874" rpy="-0.0127665719 0.00316864167 1.57365171" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/kuavo_ccrp/meshes/l_arm_roll.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="zarm_l3_link">
+    <inertial>
+      <origin xyz="0.00964741 0.00319323 -0.229195" rpy="0.139027762 -0.0768102504 -0.692749843" />
+      <mass value="1.83545" />
+      <inertia ixx="0.00743246" iyy="0.00738062" izz="0.00181201" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="0.00643469755 0.00129439402 -0.212619159" rpy="-0.129837053 -0.0087702388 1.72739168" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/kuavo_ccrp/meshes/l_arm_yaw.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.00643469755 0.00129439402 -0.212619159" rpy="-0.129837053 -0.0087702388 1.72739168" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/kuavo_ccrp/meshes/l_arm_yaw.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="zarm_l4_link">
+    <inertial>
+      <origin xyz="-0.0182629 0.00208235 -0.0669584" rpy="-0.0832148325 0.156437758 -0.0112632928" />
+      <mass value="0.6577" />
+      <inertia ixx="0.00157685" iyy="0.00134433" izz="0.00068768" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="-0.0160573657 0.000325191499 -0.0508654017" rpy="0.000995158941 0.203548524 0.00266728377" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/kuavo_ccrp/meshes/l_forearm.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="-0.0160573657 0.000325191499 -0.0508654017" rpy="0.000995158941 0.203548524 0.00266728377" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/kuavo_ccrp/meshes/l_forearm.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="zarm_l5_link">
+    <inertial>
+      <origin xyz="-0.00889277 1.406e-05 -0.0568964" rpy="0.422463948 0.00341112975 1.57005827" />
+      <mass value="0.67878" />
+      <inertia ixx="0.00105528" iyy="0.000734737" izz="0.000564267" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="-0.00312604564 0.000107447595 -0.0599916979" rpy="0.198048191 -0.00166409788 1.56955669" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/kuavo_ccrp/meshes/l_hand_yaw.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="-0.00312604564 0.000107447595 -0.0599916979" rpy="0.198048191 -0.00166409788 1.56955669" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/kuavo_ccrp/meshes/l_hand_yaw.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="zarm_l6_link">
+    <inertial>
+      <origin xyz="-0.0017411 0.00664955 -0.0143008" rpy="1.77281796 -0.907366089 1.47458436" />
+      <mass value="0.51231" />
+      <inertia ixx="0.000316031" iyy="0.000292605" izz="0.000195864" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="-0.000566922684 0.00360869371 -0.0164029014" rpy="2.12752397 -1.28480133 1.13008288" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/kuavo_ccrp/meshes/l_hand_roll.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="-0.000566922684 0.00360869371 -0.0164029014" rpy="2.12752397 -1.28480133 1.13008288" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/kuavo_ccrp/meshes/l_hand_roll.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="zarm_l7_link">
+    <inertial>
+      <origin xyz="0.00481393 0.00873606 -0.0837543" rpy="0 0 1.57079633" />
+      <mass value="0.7374" />
+      <inertia ixx="0.00133239" iyy="0.00112502" izz="0.000373427" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="0.00428220085 0.000596256947 -0.0991149158" rpy="-0.114486324 0.0414660528 0.782184661" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/kuavo_ccrp/meshes/l_hand_pitch_nohand.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.00428220085 0.000596256947 -0.0991149158" rpy="-0.114486324 0.0414660528 0.782184661" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/kuavo_ccrp/meshes/l_hand_pitch_nohand.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="zarm_r1_link">
+    <inertial>
+      <origin xyz="0.00140078 0.010235 -0.00030514" rpy="1.57691257 0.0369710218 0.0591650985" />
+      <mass value="1.01296" />
+      <inertia ixx="0.00147543" iyy="0.00144282" izz="0.000964459" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="0.000165703843 0.0127604329 0.000194338114" rpy="1.54806169 0.362166404 -0.00500493086" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/kuavo_ccrp/meshes/r_arm_pitch.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.000165703843 0.0127604329 0.000194338114" rpy="1.54806169 0.362166404 -0.00500493086" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/kuavo_ccrp/meshes/r_arm_pitch.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="zarm_r2_link">
+    <inertial>
+      <origin xyz="-0.00070214 6.01e-06 -0.0462779" rpy="0.200312103 0.000263160298 1.57105445" />
+      <mass value="0.43789" />
+      <inertia ixx="0.00128467" iyy="0.000885488" izz="0.000770102" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="-0.000294666796 -0.000161221459 -0.0294441589" rpy="0.0290219588 0.00222922136 1.57443091" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/kuavo_ccrp/meshes/r_arm_roll.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="-0.000294666796 -0.000161221459 -0.0294441589" rpy="0.0290219588 0.00222922136 1.57443091" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/kuavo_ccrp/meshes/r_arm_roll.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="zarm_r3_link">
+    <inertial>
+      <origin xyz="0.00964741 -0.00319323 -0.229195" rpy="-0.139027762 -0.0768102504 0.692749843" />
+      <mass value="1.83545" />
+      <inertia ixx="0.00743246" iyy="0.00738062" izz="0.00181201" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="0.00649501461 -0.0015594496 -0.212785545" rpy="-0.130973923 0.00333462742 1.39390355" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/kuavo_ccrp/meshes/r_arm_yaw.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.00649501461 -0.0015594496 -0.212785545" rpy="-0.130973923 0.00333462742 1.39390355" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/kuavo_ccrp/meshes/r_arm_yaw.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="zarm_r4_link">
+    <inertial>
+      <origin xyz="-0.0182629 -0.00208235 -0.0669584" rpy="0.0832148325 0.156437758 0.0112632928" />
+      <mass value="0.6577" />
+      <inertia ixx="0.00157685" iyy="0.00134433" izz="0.00068768" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="-0.0160004607 -1.33550487e-05 -0.050735955" rpy="-0.00549149039 0.206892262 -0.0011756522" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/kuavo_ccrp/meshes/r_forearm.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="-0.0160004607 -1.33550487e-05 -0.050735955" rpy="-0.00549149039 0.206892262 -0.0011756522" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/kuavo_ccrp/meshes/r_forearm.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="zarm_r5_link">
+    <inertial>
+      <origin xyz="-0.00889277 -1.406e-05 -0.0568964" rpy="0.422463948 -0.00341112975 1.57153438" />
+      <mass value="0.67878" />
+      <inertia ixx="0.00105528" iyy="0.000734737" izz="0.000564267" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="-0.00174761842 -9.35308928e-05 -0.0595429438" rpy="0.235454223 -0.00785682334 1.57256182" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/kuavo_ccrp/meshes/r_hand_yaw.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="-0.00174761842 -9.35308928e-05 -0.0595429438" rpy="0.235454223 -0.00785682334 1.57256182" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/kuavo_ccrp/meshes/r_hand_yaw.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="zarm_r6_link">
+    <inertial>
+      <origin xyz="-0.0017411 -0.00664955 -0.0143008" rpy="-1.77281796 -0.907366089 -1.47458436" />
+      <mass value="0.51231" />
+      <inertia ixx="0.000316031" iyy="0.000292605" izz="0.000195864" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="-0.000590348451 -0.00371091695 -0.0163499465" rpy="-2.09062463 -1.26526541 -1.17230886" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/kuavo_ccrp/meshes/r_hand_roll.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="-0.000590348451 -0.00371091695 -0.0163499465" rpy="-2.09062463 -1.26526541 -1.17230886" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/kuavo_ccrp/meshes/r_hand_roll.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="zarm_r7_link">
+    <inertial>
+      <origin xyz="0.00481393 -0.00870857 -0.0836411" rpy="0 0 1.57079633" />
+      <mass value="0.7374" />
+      <inertia ixx="0.00131607" iyy="0.00110836" izz="0.000374168" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="0.00468670011 -0.000229510426 -0.103174997" rpy="-0.135219672 -0.0688764575 2.33631206" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/kuavo_ccrp/meshes/r_hand_pitch_nohand.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.00468670011 -0.000229510426 -0.103174997" rpy="-0.135219672 -0.0688764575 2.33631206" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/kuavo_ccrp/meshes/r_hand_pitch_nohand.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="zhead_1_link">
+    <inertial>
+      <origin xyz="-0.00029696 -0.0027932 -0.0376999" rpy="0.0498968418 0.00286938118 0.00834525009" />
+      <mass value="0.81695" />
+      <inertia ixx="0.00206265" iyy="0.00192336" izz="0.000654121" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="-0.000369399278 -0.00133148642 -0.0437061261" rpy="0.0346072267 0.00807597362 -0.0121148093" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/kuavo_ccrp/meshes/head_yaw.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="-0.000369399278 -0.00133148642 -0.0437061261" rpy="0.0346072267 0.00807597362 -0.0121148093" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/kuavo_ccrp/meshes/head_yaw.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="head_radar_link">
+    <inertial>
+      <origin xyz="0.00018505 -6.52e-06 0.01776962" rpy="0 0 0" />
+      <mass value="0.0001" />
+      <inertia ixx="1e-12" iyy="1e-12" izz="1e-12" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="-0.000153546854 8.88311424e-05 0.0203605173" rpy="-0.564558281 -1.53998697 -2.58366039" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/kuavo_ccrp/meshes/head_radar.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="-0.000153546854 8.88311424e-05 0.0203605173" rpy="-0.564558281 -1.53998697 -2.58366039" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/kuavo_ccrp/meshes/head_radar.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="zhead_2_link">
+    <inertial>
+      <origin xyz="0.0352257 0.00045985 0.0449437" rpy="2.75587268 -1.09310994 0.419562713" />
+      <mass value="0.8238" />
+      <inertia ixx="0.00481577" iyy="0.00472128" izz="0.00406429" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="0.0302407637 1.33813386e-05 0.0407209879" rpy="3.12538802 -0.985328836 0.0191912747" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/kuavo_ccrp/meshes/head_pitch.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.0302407637 1.33813386e-05 0.0407209879" rpy="3.12538802 -0.985328836 0.0191912747" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/kuavo_ccrp/meshes/head_pitch.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="head_camera_base_link">
+    <inertial>
+      <origin xyz="0.0047177 7.85e-05 0.01403306" rpy="0 0 0" />
+      <mass value="0.0001" />
+      <inertia ixx="1e-12" iyy="1e-12" izz="1e-12" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="0.00216870603 -0.0014040173 0.0137587287" rpy="-1.626979 -1.34168373 -3.09605373" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/kuavo_ccrp/meshes/head_camera_base.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.00216870603 -0.0014040173 0.0137587287" rpy="-1.626979 -1.34168373 -3.09605373" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/kuavo_ccrp/meshes/head_camera_base.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="head_camera_depth_link">
+    <inertial>
+      <origin xyz="-0.0005 0 0" rpy="0 0 0" />
+      <mass value="7.85398163e-05" />
+      <inertia ixx="1e-10" iyy="1e-10" izz="1e-10" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="-0.0005 4.16143321e-07 1.93667113e-21" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/kuavo_ccrp/meshes/head_camera_depth.STL" scale="1 1 1" />
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="-0.0005 4.16143321e-07 1.93667113e-21" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="/home/xinmiao/code/GMR/assets/kuavo_ccrp/meshes/head_camera_depth.STL" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="hips_sphere_fixed" type="fixed">
+    <origin xyz="0 0 -0.066" rpy="0 0 0" />
+    <parent link="base_link" />
+    <child link="hips_sphere" />
+  </joint>
+  <joint name="leg_l1_joint" type="revolute">
+    <origin xyz="0 0.095075 -0.066" rpy="0 0 0" />
+    <parent link="base_link" />
+    <child link="leg_l1_link" />
+    <axis xyz="1 0 0" />
+    <limit lower="-0.314159" upper="0.663225" effort="100" velocity="10" />
+  </joint>
+  <joint name="leg_l2_joint" type="revolute">
+    <origin xyz="0 0 0" rpy="0 0 0" />
+    <parent link="leg_l1_link" />
+    <child link="leg_l2_link" />
+    <axis xyz="0 0 1" />
+    <limit lower="-0.785398" upper="1.91986" effort="100" velocity="10" />
+  </joint>
+  <joint name="leg_l3_joint" type="revolute">
+    <origin xyz="0 0 -0.1437" rpy="0 0 0" />
+    <parent link="leg_l2_link" />
+    <child link="leg_l3_link" />
+    <axis xyz="0 1 0" />
+    <limit lower="-1.91986" upper="1.5708" effort="100" velocity="10" />
+  </joint>
+  <joint name="leg_l4_joint" type="revolute">
+    <origin xyz="-0.0011639 0 -0.284" rpy="0 0 0" />
+    <parent link="leg_l3_link" />
+    <child link="leg_l4_link" />
+    <axis xyz="0 1 0" />
+    <limit lower="0" upper="2.53073" effort="100" velocity="10" />
+  </joint>
+  <joint name="leg_l5_joint" type="revolute">
+    <origin xyz="0.002 0 -0.416" rpy="0 0 0" />
+    <parent link="leg_l4_link" />
+    <child link="leg_l5_link" />
+    <axis xyz="0 1 0" />
+    <limit lower="-0.872665" upper="0.349066" effort="100" velocity="10" />
+  </joint>
+  <joint name="leg_l6_joint" type="revolute">
+    <origin xyz="0 0 0" rpy="0 0 0" />
+    <parent link="leg_l5_link" />
+    <child link="leg_l6_link" />
+    <axis xyz="1 0 0" />
+    <limit lower="-0.261799" upper="0.261799" effort="100" velocity="10" />
+  </joint>
+  <joint name="left_foot_end_link_fixed" type="fixed">
+    <origin xyz="-0.065 0 -0.06" rpy="0 0 0" />
+    <parent link="leg_l6_link" />
+    <child link="left_foot_end_link" />
+  </joint>
+  <joint name="left_toe_link_fixed" type="fixed">
+    <origin xyz="0.17 0 -0.06" rpy="0 0 0" />
+    <parent link="leg_l6_link" />
+    <child link="left_toe_link" />
+  </joint>
+  <joint name="leg_r1_joint" type="revolute">
+    <origin xyz="0 -0.095075 -0.066" rpy="0 0 0" />
+    <parent link="base_link" />
+    <child link="leg_r1_link" />
+    <axis xyz="1 0 0" />
+    <limit lower="-0.663225" upper="0.314159" effort="100" velocity="10" />
+  </joint>
+  <joint name="leg_r2_joint" type="revolute">
+    <origin xyz="0 0 0" rpy="0 0 0" />
+    <parent link="leg_r1_link" />
+    <child link="leg_r2_link" />
+    <axis xyz="0 0 1" />
+    <limit lower="-1.91986" upper="0.785398" effort="100" velocity="10" />
+  </joint>
+  <joint name="leg_r3_joint" type="revolute">
+    <origin xyz="0 0 -0.1437" rpy="0 0 0" />
+    <parent link="leg_r2_link" />
+    <child link="leg_r3_link" />
+    <axis xyz="0 1 0" />
+    <limit lower="-1.91986" upper="1.5708" effort="100" velocity="10" />
+  </joint>
+  <joint name="leg_r4_joint" type="revolute">
+    <origin xyz="-0.0011639 0 -0.284" rpy="0 0 0" />
+    <parent link="leg_r3_link" />
+    <child link="leg_r4_link" />
+    <axis xyz="0 1 0" />
+    <limit lower="0" upper="2.53073" effort="100" velocity="10" />
+  </joint>
+  <joint name="leg_r5_joint" type="revolute">
+    <origin xyz="0.002 0 -0.416" rpy="0 0 0" />
+    <parent link="leg_r4_link" />
+    <child link="leg_r5_link" />
+    <axis xyz="0 1 0" />
+    <limit lower="-0.872665" upper="0.349066" effort="100" velocity="10" />
+  </joint>
+  <joint name="leg_r6_joint" type="revolute">
+    <origin xyz="0 0 0" rpy="0 0 0" />
+    <parent link="leg_r5_link" />
+    <child link="leg_r6_link" />
+    <axis xyz="1 0 0" />
+    <limit lower="-0.261799" upper="0.261799" effort="100" velocity="10" />
+  </joint>
+  <joint name="right_foot_end_link_fixed" type="fixed">
+    <origin xyz="-0.065 0 -0.06" rpy="0 0 0" />
+    <parent link="leg_r6_link" />
+    <child link="right_foot_end_link" />
+  </joint>
+  <joint name="right_toe_link_fixed" type="fixed">
+    <origin xyz="0.17 0 -0.06" rpy="0 0 0" />
+    <parent link="leg_r6_link" />
+    <child link="right_toe_link" />
+  </joint>
+  <joint name="waist_yaw_joint" type="revolute">
+    <origin xyz="0 0 0.1114" rpy="0 0 0" />
+    <parent link="base_link" />
+    <child link="waist_yaw" />
+    <axis xyz="0 0 1" />
+    <limit lower="-3.14159" upper="3.14159" effort="100" velocity="10" />
+  </joint>
+  <joint name="neck_sphere_fixed" type="fixed">
+    <origin xyz="-0.003 0 0.283" rpy="0 0 0" />
+    <parent link="waist_yaw" />
+    <child link="neck_sphere" />
+  </joint>
+  <joint name="zarm_l1_joint" type="revolute">
+    <origin xyz="-0.003 0.2527 0.283" rpy="0 0 0" />
+    <parent link="waist_yaw" />
+    <child link="zarm_l1_link" />
+    <axis xyz="0 1 0" />
+    <limit lower="-3.14159" upper="1.5708" effort="100" velocity="10" />
+  </joint>
+  <joint name="zarm_l2_joint" type="revolute">
+    <origin xyz="0 0 0" rpy="0 0 0" />
+    <parent link="zarm_l1_link" />
+    <child link="zarm_l2_link" />
+    <axis xyz="1 0 0" />
+    <limit lower="-0.349066" upper="3.49066" effort="100" velocity="10" />
+  </joint>
+  <joint name="zarm_l3_joint" type="revolute">
+    <origin xyz="0 0 0" rpy="0 0 0" />
+    <parent link="zarm_l2_link" />
+    <child link="zarm_l3_link" />
+    <axis xyz="0 0 1" />
+    <limit lower="-1.48353" upper="1.48353" effort="100" velocity="10" />
+  </joint>
+  <joint name="zarm_l4_joint" type="revolute">
+    <origin xyz="0.02 0 -0.2837" rpy="0 0 0" />
+    <parent link="zarm_l3_link" />
+    <child link="zarm_l4_link" />
+    <axis xyz="0 1 0" />
+    <limit lower="-2.61799" upper="0" effort="100" velocity="10" />
+  </joint>
+  <joint name="zarm_l5_joint" type="revolute">
+    <origin xyz="-0.02 0 -0.1201" rpy="0 0 0" />
+    <parent link="zarm_l4_link" />
+    <child link="zarm_l5_link" />
+    <axis xyz="0 0 1" />
+    <limit lower="-1.5708" upper="1.5708" effort="100" velocity="10" />
+  </joint>
+  <joint name="zarm_l6_joint" type="revolute">
+    <origin xyz="0 0 -0.114" rpy="0 0 0" />
+    <parent link="zarm_l5_link" />
+    <child link="zarm_l6_link" />
+    <axis xyz="1 0 0" />
+    <limit lower="-1.309" upper="0.698132" effort="100" velocity="10" />
+  </joint>
+  <joint name="zarm_l7_joint" type="revolute">
+    <origin xyz="0 0 -0.021" rpy="0 0 0" />
+    <parent link="zarm_l6_link" />
+    <child link="zarm_l7_link" />
+    <axis xyz="0 1 0" />
+    <limit lower="-0.698132" upper="0.698132" effort="100" velocity="10" />
+  </joint>
+  <joint name="zarm_r1_joint" type="revolute">
+    <origin xyz="-0.003 -0.2527 0.283" rpy="0 0 0" />
+    <parent link="waist_yaw" />
+    <child link="zarm_r1_link" />
+    <axis xyz="0 1 0" />
+    <limit lower="-3.14159" upper="1.5708" effort="100" velocity="10" />
+  </joint>
+  <joint name="zarm_r2_joint" type="revolute">
+    <origin xyz="0 0 0" rpy="0 0 0" />
+    <parent link="zarm_r1_link" />
+    <child link="zarm_r2_link" />
+    <axis xyz="1 0 0" />
+    <limit lower="-3.49066" upper="0.349066" effort="100" velocity="10" />
+  </joint>
+  <joint name="zarm_r3_joint" type="revolute">
+    <origin xyz="0 0 0" rpy="0 0 0" />
+    <parent link="zarm_r2_link" />
+    <child link="zarm_r3_link" />
+    <axis xyz="0 0 1" />
+    <limit lower="-1.48353" upper="1.48353" effort="100" velocity="10" />
+  </joint>
+  <joint name="zarm_r4_joint" type="revolute">
+    <origin xyz="0.02 0 -0.2837" rpy="0 0 0" />
+    <parent link="zarm_r3_link" />
+    <child link="zarm_r4_link" />
+    <axis xyz="0 1 0" />
+    <limit lower="-2.61799" upper="0" effort="100" velocity="10" />
+  </joint>
+  <joint name="zarm_r5_joint" type="revolute">
+    <origin xyz="-0.02 0 -0.1201" rpy="0 0 0" />
+    <parent link="zarm_r4_link" />
+    <child link="zarm_r5_link" />
+    <axis xyz="0 0 1" />
+    <limit lower="-1.5708" upper="1.5708" effort="100" velocity="10" />
+  </joint>
+  <joint name="zarm_r6_joint" type="revolute">
+    <origin xyz="0 0 -0.114" rpy="0 0 0" />
+    <parent link="zarm_r5_link" />
+    <child link="zarm_r6_link" />
+    <axis xyz="1 0 0" />
+    <limit lower="-0.698132" upper="1.309" effort="100" velocity="10" />
+  </joint>
+  <joint name="zarm_r7_joint" type="revolute">
+    <origin xyz="0 0 -0.021" rpy="0 0 0" />
+    <parent link="zarm_r6_link" />
+    <child link="zarm_r7_link" />
+    <axis xyz="0 1 0" />
+    <limit lower="-0.698132" upper="0.698132" effort="100" velocity="10" />
+  </joint>
+  <joint name="zhead_1_joint" type="revolute">
+    <origin xyz="-0.003 0 0.49535" rpy="0 0 0" />
+    <parent link="waist_yaw" />
+    <child link="zhead_1_link" />
+    <axis xyz="0 0 1" />
+    <limit lower="-1.5708" upper="1.5708" effort="100" velocity="10" />
+  </joint>
+  <joint name="head_radar_link_fixed" type="fixed">
+    <origin xyz="0 0 -0.078453" rpy="0 0 0" />
+    <parent link="zhead_1_link" />
+    <child link="head_radar_link" />
+  </joint>
+  <joint name="zhead_2_joint" type="revolute">
+    <origin xyz="0 0 0" rpy="0 0 0" />
+    <parent link="zhead_1_link" />
+    <child link="zhead_2_link" />
+    <axis xyz="0 1 0" />
+    <limit lower="-0.523599" upper="0.523599" effort="100" velocity="10" />
+  </joint>
+  <joint name="head_camera_base_link_fixed" type="fixed">
+    <origin xyz="0.099619 0 0.032844" rpy="0 0.340599956 0" />
+    <parent link="zhead_2_link" />
+    <child link="head_camera_base_link" />
+  </joint>
+  <joint name="head_camera_depth_link_fixed" type="fixed">
+    <origin xyz="0.011715 0.0475 0.014312" rpy="0 0 0" />
+    <parent link="head_camera_base_link" />
+    <child link="head_camera_depth_link" />
+  </joint>
+</robot>

@@ -1,0 +1,235 @@
+{
+ "floor_g1": 0.7559289460184544,
+ "sequences": {
+  "walk1": {
+   "new": false,
+   "B1": {
+    "skate": 11.21,
+    "jerk": 432.6,
+    "root_jerk": 46.95,
+    "selfcoll": 0.0055
+   },
+   "pareto_v0": {
+    "skate": 7.31,
+    "jerk": 86.3,
+    "root_jerk": 9.06,
+    "selfcoll": 0.0004
+   },
+   "delta_pct": {
+    "skate": -34.79036574487066,
+    "jerk": -80.05085529357375,
+    "root_jerk": -80.70287539936102,
+    "selfcoll": -92.72727272727272
+   },
+   "nullspace_ratio": 0.928,
+   "excess_over_floor": 0.17207105398154565
+  },
+  "walk3": {
+   "new": true,
+   "B1": {
+    "skate": 8.58,
+    "jerk": 466.6,
+    "root_jerk": 44.42,
+    "selfcoll": 0.0192
+   },
+   "pareto_v0": {
+    "skate": 5.15,
+    "jerk": 75.1,
+    "root_jerk": 6.43,
+    "selfcoll": 0.0004
+   },
+   "delta_pct": {
+    "skate": -39.97668997668997,
+    "jerk": -83.90484354907844,
+    "root_jerk": -85.5245384961729,
+    "selfcoll": -97.91666666666666
+   },
+   "nullspace_ratio": 0.9392749667167664,
+   "excess_over_floor": 0.18334602069831196
+  },
+  "run1": {
+   "new": true,
+   "B1": {
+    "skate": 13.5,
+    "jerk": 931.0,
+    "root_jerk": 83.12,
+    "selfcoll": 0.0219
+   },
+   "pareto_v0": {
+    "skate": 11.42,
+    "jerk": 142.2,
+    "root_jerk": 10.59,
+    "selfcoll": 0.0004
+   },
+   "delta_pct": {
+    "skate": -15.407407407407408,
+    "jerk": -84.72610096670246,
+    "root_jerk": -87.25938402309913,
+    "selfcoll": -98.17351598173516
+   },
+   "nullspace_ratio": 0.9078572988510132,
+   "excess_over_floor": 0.1519283528325588
+  },
+  "sprint1": {
+   "new": true,
+   "B1": {
+    "skate": 9.07,
+    "jerk": 653.3,
+    "root_jerk": 63.28,
+    "selfcoll": 0.2059
+   },
+   "pareto_v0": {
+    "skate": 8.26,
+    "jerk": 105.8,
+    "root_jerk": 5.4,
+    "selfcoll": 0.0452
+   },
+   "delta_pct": {
+    "skate": -8.930540242557889,
+    "jerk": -83.80529618858105,
+    "root_jerk": -91.46649810366625,
+    "selfcoll": -78.04759592034969
+   },
+   "nullspace_ratio": 0.9139517545700073,
+   "excess_over_floor": 0.15802280855155293
+  },
+  "jumps1": {
+   "new": true,
+   "B1": {
+    "skate": 8.47,
+    "jerk": 796.2,
+    "root_jerk": 62.35,
+    "selfcoll": 0.1204
+   },
+   "pareto_v0": {
+    "skate": 5.47,
+    "jerk": 115.8,
+    "root_jerk": 17.0,
+    "selfcoll": 0.0329
+   },
+   "delta_pct": {
+    "skate": -35.419126328217246,
+    "jerk": -85.4559155990957,
+    "root_jerk": -72.73456295108261,
+    "selfcoll": -72.67441860465115
+   },
+   "nullspace_ratio": 0.9121382832527161,
+   "excess_over_floor": 0.15620933723426167
+  },
+  "obstacles1": {
+   "new": true,
+   "B1": {
+    "skate": 11.09,
+    "jerk": 742.9,
+    "root_jerk": 65.88,
+    "selfcoll": 0.0671
+   },
+   "pareto_v0": {
+    "skate": 4.37,
+    "jerk": 115.2,
+    "root_jerk": 10.77,
+    "selfcoll": 0.0187
+   },
+   "delta_pct": {
+    "skate": -60.595130748422,
+    "jerk": -84.49320231525104,
+    "root_jerk": -83.65209471766849,
+    "selfcoll": -72.1311475409836
+   },
+   "nullspace_ratio": 0.9294825196266174,
+   "excess_over_floor": 0.17355357360816304
+  },
+  "dance1": {
+   "new": false,
+   "B1": {
+    "skate": 11.55,
+    "jerk": 1856.0,
+    "root_jerk": 95.79,
+    "selfcoll": 0.0756
+   },
+   "pareto_v0": {
+    "skate": 10.15,
+    "jerk": 191.3,
+    "root_jerk": 10.67,
+    "selfcoll": 0.0246
+   },
+   "delta_pct": {
+    "skate": -12.121212121212123,
+    "jerk": -89.69288793103448,
+    "root_jerk": -88.86105021400981,
+    "selfcoll": -67.46031746031747
+   },
+   "nullspace_ratio": 0.9549,
+   "excess_over_floor": 0.19897105398154558
+  },
+  "dance2": {
+   "new": true,
+   "B1": {
+    "skate": 15.86,
+    "jerk": 1284.5,
+    "root_jerk": 85.25,
+    "selfcoll": 0.1424
+   },
+   "pareto_v0": {
+    "skate": 17.63,
+    "jerk": 150.8,
+    "root_jerk": 14.32,
+    "selfcoll": 0.0338
+   },
+   "delta_pct": {
+    "skate": 11.16015132408575,
+    "jerk": -88.2600233553912,
+    "root_jerk": -83.20234604105573,
+    "selfcoll": -76.26404494382022
+   },
+   "nullspace_ratio": 0.927933394908905,
+   "excess_over_floor": 0.17200444889045063
+  },
+  "fight1": {
+   "new": false,
+   "B1": {
+    "skate": 18.15,
+    "jerk": 1018.3,
+    "root_jerk": 90.81,
+    "selfcoll": 0.0278
+   },
+   "pareto_v0": {
+    "skate": 17.01,
+    "jerk": 132.0,
+    "root_jerk": 13.16,
+    "selfcoll": 0.0125
+   },
+   "delta_pct": {
+    "skate": -6.280991735537174,
+    "jerk": -87.0372188942355,
+    "root_jerk": -85.50820394229711,
+    "selfcoll": -55.035971223021576
+   },
+   "nullspace_ratio": 0.9115,
+   "excess_over_floor": 0.15557105398154558
+  },
+  "fightsports1": {
+   "new": true,
+   "B1": {
+    "skate": 12.89,
+    "jerk": 877.8,
+    "root_jerk": 72.29,
+    "selfcoll": 0.0389
+   },
+   "pareto_v0": {
+    "skate": 12.62,
+    "jerk": 118.7,
+    "root_jerk": 16.53,
+    "selfcoll": 0.0177
+   },
+   "delta_pct": {
+    "skate": -2.0946470131885286,
+    "jerk": -86.4775575301891,
+    "root_jerk": -77.13376677272099,
+    "selfcoll": -54.498714652956295
+   },
+   "nullspace_ratio": 0.8808066844940186,
+   "excess_over_floor": 0.12487773847556416
+  }
+ }
+}

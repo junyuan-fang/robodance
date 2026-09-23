@@ -1,0 +1,221 @@
+{
+ "generated": "2026-07-21 13:23:19",
+ "robot": "unitree_g1",
+ "note": "3-way comparison: B1 baseline (per-frame IK) vs round-1 WP2 (results/wp2_v0, pre-fix) vs round-2 WP2 (results/wp2_v1, toe-contact fix + root-smoothness fix, preset=full). All numbers from benchmark/metrics.py::analyze() via benchmark/eval_wp2.py, full-length LAFAN1 sequences (walk1 T=7840, dance1 T=3944, fight1 T=7347).",
+ "entries": [
+  {
+   "dance": "walk1",
+   "baseline": {
+    "skate_cm_s": 11.21,
+    "jerk_mean_rad_s3": 432.6,
+    "root_jerk_m_s3": 46.95,
+    "selfcoll_frame_frac": 0.0055
+   },
+   "round1_wp2_v0": {
+    "skate_cm_s": 20.31,
+    "jerk_mean_rad_s3": 67.3,
+    "root_jerk_m_s3": 114.67,
+    "selfcoll_frame_frac": 0.0
+   },
+   "round2_wp2_v1": {
+    "skate_cm_s": 12.31,
+    "jerk_mean_rad_s3": 73.4,
+    "root_jerk_m_s3": 9.04,
+    "selfcoll_frame_frac": 0.0
+   },
+   "round1_vs_baseline_pct": {
+    "skate_cm_s": 81.2,
+    "jerk_mean_rad_s3": -84.4,
+    "root_jerk_m_s3": 144.2,
+    "selfcoll_frame_frac": -100.0
+   },
+   "round2_vs_baseline_pct": {
+    "skate_cm_s": 9.8,
+    "jerk_mean_rad_s3": -83.0,
+    "root_jerk_m_s3": -80.7,
+    "selfcoll_frame_frac": -100.0
+   },
+   "round2_vs_round1_pct": {
+    "skate_cm_s": -39.4,
+    "jerk_mean_rad_s3": 9.1,
+    "root_jerk_m_s3": -92.1,
+    "selfcoll_frame_frac": null
+   }
+  },
+  {
+   "dance": "dance1",
+   "baseline": {
+    "skate_cm_s": 11.55,
+    "jerk_mean_rad_s3": 1856.0,
+    "root_jerk_m_s3": 95.79,
+    "selfcoll_frame_frac": 0.0756
+   },
+   "round1_wp2_v0": {
+    "skate_cm_s": 19.36,
+    "jerk_mean_rad_s3": 158.4,
+    "root_jerk_m_s3": 210.34,
+    "selfcoll_frame_frac": 0.0079
+   },
+   "round2_wp2_v1": {
+    "skate_cm_s": 14.46,
+    "jerk_mean_rad_s3": 163.5,
+    "root_jerk_m_s3": 10.64,
+    "selfcoll_frame_frac": 0.0084
+   },
+   "round1_vs_baseline_pct": {
+    "skate_cm_s": 67.6,
+    "jerk_mean_rad_s3": -91.5,
+    "root_jerk_m_s3": 119.6,
+    "selfcoll_frame_frac": -89.6
+   },
+   "round2_vs_baseline_pct": {
+    "skate_cm_s": 25.2,
+    "jerk_mean_rad_s3": -91.2,
+    "root_jerk_m_s3": -88.9,
+    "selfcoll_frame_frac": -88.9
+   },
+   "round2_vs_round1_pct": {
+    "skate_cm_s": -25.3,
+    "jerk_mean_rad_s3": 3.2,
+    "root_jerk_m_s3": -94.9,
+    "selfcoll_frame_frac": 6.3
+   }
+  },
+  {
+   "dance": "fight1",
+   "baseline": {
+    "skate_cm_s": 18.15,
+    "jerk_mean_rad_s3": 1018.3,
+    "root_jerk_m_s3": 90.81,
+    "selfcoll_frame_frac": 0.0278
+   },
+   "round1_wp2_v0": {
+    "skate_cm_s": 38.68,
+    "jerk_mean_rad_s3": 94.6,
+    "root_jerk_m_s3": 182.55,
+    "selfcoll_frame_frac": 0.0098
+   },
+   "round2_wp2_v1": {
+    "skate_cm_s": 34.48,
+    "jerk_mean_rad_s3": 104.7,
+    "root_jerk_m_s3": 13.16,
+    "selfcoll_frame_frac": 0.0109
+   },
+   "round1_vs_baseline_pct": {
+    "skate_cm_s": 113.1,
+    "jerk_mean_rad_s3": -90.7,
+    "root_jerk_m_s3": 101.0,
+    "selfcoll_frame_frac": -64.7
+   },
+   "round2_vs_baseline_pct": {
+    "skate_cm_s": 90.0,
+    "jerk_mean_rad_s3": -89.7,
+    "root_jerk_m_s3": -85.5,
+    "selfcoll_frame_frac": -60.8
+   },
+   "round2_vs_round1_pct": {
+    "skate_cm_s": -10.9,
+    "jerk_mean_rad_s3": 10.7,
+    "root_jerk_m_s3": -92.8,
+    "selfcoll_frame_frac": 11.2
+   }
+  }
+ ],
+ "isolation_test_dance1": {
+  "note": "Problem-1 A/B isolation test (dance1 full-length, root_smooth=1e5 fixed ON in all 4, measured through metrics.py) -- tests toe-contact fix (A) vs Huber tracking loss (B) independently.",
+  "v1_neither": {
+   "skate_cm_s": 23.56,
+   "jerk_mean_rad_s3": 161.9,
+   "root_jerk_m_s3": 10.67,
+   "selfcoll_frame_frac": 0.0091
+  },
+  "v1_huber_only": {
+   "skate_cm_s": 23.38,
+   "jerk_mean_rad_s3": 160.7,
+   "root_jerk_m_s3": 10.67,
+   "selfcoll_frame_frac": 0.0068
+  },
+  "v1_contact_fix_only": {
+   "skate_cm_s": 14.46,
+   "jerk_mean_rad_s3": 163.5,
+   "root_jerk_m_s3": 10.64,
+   "selfcoll_frame_frac": 0.0084
+  },
+  "v1_full_both_fixes": {
+   "skate_cm_s": 14.85,
+   "jerk_mean_rad_s3": 162.3,
+   "root_jerk_m_s3": 10.63,
+   "selfcoll_frame_frac": 0.0063
+  },
+  "verdict": "Toe-contact fix (A) is the fix that moves the needle (-38.6% skate vs v1_neither); Huber loss (B) alone is essentially a no-op (-0.8%) and combined with A is neutral-to-slightly-worse (+2.7%) -- confirmed on fight1 too (contact_fix_only 34.48 vs full 37.05 cm/s, +7.4% worse with Huber added). Round-2 default preset ('full') therefore has Huber OFF."
+ },
+ "isolation_test_fight1": {
+  "v1_contact_fix_only": {
+   "skate_cm_s": 34.48,
+   "jerk_mean_rad_s3": 104.7,
+   "root_jerk_m_s3": 13.16,
+   "selfcoll_frame_frac": 0.0109
+  },
+  "v1_full_both_fixes": {
+   "skate_cm_s": 37.05,
+   "jerk_mean_rad_s3": 103.4,
+   "root_jerk_m_s3": 13.15,
+   "selfcoll_frame_frac": 0.0102
+  }
+ },
+ "root_smooth_weight_sweep_dance1": {
+  "note": "root_smooth weight sweep (toe-contact + huber both on, dance1 full-length, measured through metrics.py) -- picked the smallest value where root_jerk saturates.",
+  "0": {
+   "skate_cm_s": 7.09,
+   "jerk_mean_rad_s3": 158.4,
+   "root_jerk_m_s3": 225.46,
+   "selfcoll_frame_frac": 0.0066
+  },
+  "1e5": {
+   "skate_cm_s": 14.85,
+   "jerk_mean_rad_s3": 162.3,
+   "root_jerk_m_s3": 10.63,
+   "selfcoll_frame_frac": 0.0063
+  },
+  "3e5": {
+   "skate_cm_s": 15.07,
+   "jerk_mean_rad_s3": 162.9,
+   "root_jerk_m_s3": 10.63,
+   "selfcoll_frame_frac": 0.0063
+  },
+  "1e6": {
+   "skate_cm_s": 15.45,
+   "jerk_mean_rad_s3": 163.2,
+   "root_jerk_m_s3": 10.63,
+   "selfcoll_frame_frac": 0.0063
+  },
+  "3e6": {
+   "skate_cm_s": 15.47,
+   "jerk_mean_rad_s3": 163.3,
+   "root_jerk_m_s3": 10.63,
+   "selfcoll_frame_frac": 0.0066
+  },
+  "chosen": "1e5",
+  "verdict": "root_jerk saturates at the smallest tested weight (10.63-10.67 regardless of weight from 1e5 to 3e6); skate gets slightly WORSE as root_smooth increases (a real trade-off -- over-constraining root translation costs foot-placement precision), so 1e5 (smallest saturating value) was chosen. Note root_smooth=0 gives the BEST dance1 skate (7.09, better than baseline) but leaves root_jerk badly regressed (225 vs baseline 95.79) -- confirms these two fixes are in real tension on this sequence, not independent."
+ },
+ "fight1_contact_weight_sweep": {
+  "note": "manual nudge attempt on fight1 (still-regressed skate) -- did NOT help.",
+  "contact_10": {
+   "skate_cm_s": 34.48,
+   "mean_track_err_mm": 18.89
+  },
+  "contact_30": {
+   "skate_cm_s": 38.78,
+   "mean_track_err_mm": 19.6
+  },
+  "contact_60": {
+   "skate_cm_s": 41.48,
+   "mean_track_err_mm": 19.95
+  },
+  "contact_100": {
+   "skate_cm_s": 43.7,
+   "mean_track_err_mm": 20.25
+  },
+  "verdict": "Increasing contact weight makes fight1 skate WORSE, not better -- default contact=10 is already the best of the tested values. Not a simple weight-tuning fix."
+ }
+}

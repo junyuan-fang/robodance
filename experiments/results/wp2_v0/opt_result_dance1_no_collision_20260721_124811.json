@@ -1,0 +1,62 @@
+{
+ "dance": "dance1",
+ "preset": "no_collision",
+ "pkl_out": "/home/xinmiao/code/dancefleet/results/wp2_v0/g1_lafan_dance1_wp2_no_collision_20260721_124811.pkl",
+ "T": 3944,
+ "n_iters": 600,
+ "wall_time_s": 1.5706522464752197,
+ "mean_track_err_mm": 16.6068272665143,
+ "max_track_err_mm": 219.94753181934357,
+ "jerk_q_before": 0.02549373358488083,
+ "jerk_q_after": 0.00010133143950952217,
+ "selfcoll_frames_before": 2357,
+ "selfcoll_frames_after": 2299,
+ "weights": {
+  "tracking": 30.0,
+  "smooth": 2000.0,
+  "selfcoll": 0.0,
+  "contact": 10.0
+ },
+ "history_tail": [
+  {
+   "iter": 595,
+   "loss": 0.21836315095424652,
+   "track_rmse_m": 0.02207598090171814,
+   "smooth": 0.00010184678103541955,
+   "selfcoll": 0.0004019196785520762,
+   "contact": 4.911555151920766e-06
+  },
+  {
+   "iter": 596,
+   "loss": 0.21815912425518036,
+   "track_rmse_m": 0.022077979519963264,
+   "smooth": 0.00010174346243729815,
+   "selfcoll": 0.00040190896834246814,
+   "contact": 4.909096787741873e-06
+  },
+  {
+   "iter": 597,
+   "loss": 0.21795536577701569,
+   "track_rmse_m": 0.022079981863498688,
+   "smooth": 0.00010164026025449857,
+   "selfcoll": 0.000401898636482656,
+   "contact": 4.906382400804432e-06
+  },
+  {
+   "iter": 598,
+   "loss": 0.21775181591510773,
+   "track_rmse_m": 0.022081978619098663,
+   "smooth": 0.00010153718903893605,
+   "selfcoll": 0.0004018880717922002,
+   "contact": 4.903207354800543e-06
+  },
+  {
+   "iter": 599,
+   "loss": 0.21754857897758484,
+   "track_rmse_m": 0.022083977237343788,
+   "smooth": 0.0001014342560665682,
+   "selfcoll": 0.0004018777108285576,
+   "contact": 4.900540261587594e-06
+  }
+ ]
+}

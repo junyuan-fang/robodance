@@ -1,0 +1,187 @@
+{
+ "seqs": [
+  "walk1",
+  "dance1",
+  "fight1"
+ ],
+ "k_values": [
+  0.0,
+  0.1,
+  0.3,
+  1.0,
+  3.0,
+  10.0
+ ],
+ "n_iters": 600,
+ "base_weights": {
+  "smooth": 2000.0,
+  "selfcoll": 150.0,
+  "contact": 10.0,
+  "tracking": 30.0,
+  "root_smooth": 100000.0
+ },
+ "runs": [
+  {
+   "seq": "walk1",
+   "k": 0.0,
+   "tag": "k0p0",
+   "pkl_out": "/home/xinmiao/code/dancefleet/results/pareto_v0/walk1/g1_lafan_walk1_pareto_k0p0_20260721_133456.pkl",
+   "opt_result_json": "/home/xinmiao/code/dancefleet/results/pareto_v0/walk1/opt_result_walk1_k0p0_20260721_133456.json",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/g1_lafan_walk1_stage.pkl",
+   "wall_time_s": 3.1908223628997803
+  },
+  {
+   "seq": "walk1",
+   "k": 0.1,
+   "tag": "k0p1",
+   "pkl_out": "/home/xinmiao/code/dancefleet/results/pareto_v0/walk1/g1_lafan_walk1_pareto_k0p1_20260721_133458.pkl",
+   "opt_result_json": "/home/xinmiao/code/dancefleet/results/pareto_v0/walk1/opt_result_walk1_k0p1_20260721_133458.json",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/g1_lafan_walk1_stage.pkl",
+   "wall_time_s": 2.2869741916656494
+  },
+  {
+   "seq": "walk1",
+   "k": 0.3,
+   "tag": "k0p3",
+   "pkl_out": "/home/xinmiao/code/dancefleet/results/pareto_v0/walk1/g1_lafan_walk1_pareto_k0p3_20260721_133501.pkl",
+   "opt_result_json": "/home/xinmiao/code/dancefleet/results/pareto_v0/walk1/opt_result_walk1_k0p3_20260721_133501.json",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/g1_lafan_walk1_stage.pkl",
+   "wall_time_s": 2.289006233215332
+  },
+  {
+   "seq": "walk1",
+   "k": 1.0,
+   "tag": "k1p0",
+   "pkl_out": "/home/xinmiao/code/dancefleet/results/pareto_v0/walk1/g1_lafan_walk1_pareto_k1p0_20260721_133503.pkl",
+   "opt_result_json": "/home/xinmiao/code/dancefleet/results/pareto_v0/walk1/opt_result_walk1_k1p0_20260721_133503.json",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/g1_lafan_walk1_stage.pkl",
+   "wall_time_s": 2.2970829010009766
+  },
+  {
+   "seq": "walk1",
+   "k": 3.0,
+   "tag": "k3p0",
+   "pkl_out": "/home/xinmiao/code/dancefleet/results/pareto_v0/walk1/g1_lafan_walk1_pareto_k3p0_20260721_133505.pkl",
+   "opt_result_json": "/home/xinmiao/code/dancefleet/results/pareto_v0/walk1/opt_result_walk1_k3p0_20260721_133505.json",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/g1_lafan_walk1_stage.pkl",
+   "wall_time_s": 2.3076071739196777
+  },
+  {
+   "seq": "walk1",
+   "k": 10.0,
+   "tag": "k10p0",
+   "pkl_out": "/home/xinmiao/code/dancefleet/results/pareto_v0/walk1/g1_lafan_walk1_pareto_k10p0_20260721_133508.pkl",
+   "opt_result_json": "/home/xinmiao/code/dancefleet/results/pareto_v0/walk1/opt_result_walk1_k10p0_20260721_133508.json",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/g1_lafan_walk1_stage.pkl",
+   "wall_time_s": 2.289416551589966
+  },
+  {
+   "seq": "dance1",
+   "k": 0.0,
+   "tag": "k0p0",
+   "pkl_out": "/home/xinmiao/code/dancefleet/results/pareto_v0/dance1/g1_lafan_dance1_pareto_k0p0_20260721_133510.pkl",
+   "opt_result_json": "/home/xinmiao/code/dancefleet/results/pareto_v0/dance1/opt_result_dance1_k0p0_20260721_133510.json",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/g1_lafan_dance1_stage.pkl",
+   "wall_time_s": 2.1718454360961914
+  },
+  {
+   "seq": "dance1",
+   "k": 0.1,
+   "tag": "k0p1",
+   "pkl_out": "/home/xinmiao/code/dancefleet/results/pareto_v0/dance1/g1_lafan_dance1_pareto_k0p1_20260721_133512.pkl",
+   "opt_result_json": "/home/xinmiao/code/dancefleet/results/pareto_v0/dance1/opt_result_dance1_k0p1_20260721_133512.json",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/g1_lafan_dance1_stage.pkl",
+   "wall_time_s": 2.1511917114257812
+  },
+  {
+   "seq": "dance1",
+   "k": 0.3,
+   "tag": "k0p3",
+   "pkl_out": "/home/xinmiao/code/dancefleet/results/pareto_v0/dance1/g1_lafan_dance1_pareto_k0p3_20260721_133514.pkl",
+   "opt_result_json": "/home/xinmiao/code/dancefleet/results/pareto_v0/dance1/opt_result_dance1_k0p3_20260721_133514.json",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/g1_lafan_dance1_stage.pkl",
+   "wall_time_s": 2.145319700241089
+  },
+  {
+   "seq": "dance1",
+   "k": 1.0,
+   "tag": "k1p0",
+   "pkl_out": "/home/xinmiao/code/dancefleet/results/pareto_v0/dance1/g1_lafan_dance1_pareto_k1p0_20260721_133516.pkl",
+   "opt_result_json": "/home/xinmiao/code/dancefleet/results/pareto_v0/dance1/opt_result_dance1_k1p0_20260721_133516.json",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/g1_lafan_dance1_stage.pkl",
+   "wall_time_s": 2.1605629920959473
+  },
+  {
+   "seq": "dance1",
+   "k": 3.0,
+   "tag": "k3p0",
+   "pkl_out": "/home/xinmiao/code/dancefleet/results/pareto_v0/dance1/g1_lafan_dance1_pareto_k3p0_20260721_133518.pkl",
+   "opt_result_json": "/home/xinmiao/code/dancefleet/results/pareto_v0/dance1/opt_result_dance1_k3p0_20260721_133518.json",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/g1_lafan_dance1_stage.pkl",
+   "wall_time_s": 2.144702196121216
+  },
+  {
+   "seq": "dance1",
+   "k": 10.0,
+   "tag": "k10p0",
+   "pkl_out": "/home/xinmiao/code/dancefleet/results/pareto_v0/dance1/g1_lafan_dance1_pareto_k10p0_20260721_133520.pkl",
+   "opt_result_json": "/home/xinmiao/code/dancefleet/results/pareto_v0/dance1/opt_result_dance1_k10p0_20260721_133520.json",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/g1_lafan_dance1_stage.pkl",
+   "wall_time_s": 2.146726608276367
+  },
+  {
+   "seq": "fight1",
+   "k": 0.0,
+   "tag": "k0p0",
+   "pkl_out": "/home/xinmiao/code/dancefleet/results/pareto_v0/fight1/g1_lafan_fight1_pareto_k0p0_20260721_133523.pkl",
+   "opt_result_json": "/home/xinmiao/code/dancefleet/results/pareto_v0/fight1/opt_result_fight1_k0p0_20260721_133523.json",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/g1_lafan_fight1_stage.pkl",
+   "wall_time_s": 2.321465253829956
+  },
+  {
+   "seq": "fight1",
+   "k": 0.1,
+   "tag": "k0p1",
+   "pkl_out": "/home/xinmiao/code/dancefleet/results/pareto_v0/fight1/g1_lafan_fight1_pareto_k0p1_20260721_133525.pkl",
+   "opt_result_json": "/home/xinmiao/code/dancefleet/results/pareto_v0/fight1/opt_result_fight1_k0p1_20260721_133525.json",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/g1_lafan_fight1_stage.pkl",
+   "wall_time_s": 2.299089193344116
+  },
+  {
+   "seq": "fight1",
+   "k": 0.3,
+   "tag": "k0p3",
+   "pkl_out": "/home/xinmiao/code/dancefleet/results/pareto_v0/fight1/g1_lafan_fight1_pareto_k0p3_20260721_133527.pkl",
+   "opt_result_json": "/home/xinmiao/code/dancefleet/results/pareto_v0/fight1/opt_result_fight1_k0p3_20260721_133527.json",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/g1_lafan_fight1_stage.pkl",
+   "wall_time_s": 2.307631731033325
+  },
+  {
+   "seq": "fight1",
+   "k": 1.0,
+   "tag": "k1p0",
+   "pkl_out": "/home/xinmiao/code/dancefleet/results/pareto_v0/fight1/g1_lafan_fight1_pareto_k1p0_20260721_133530.pkl",
+   "opt_result_json": "/home/xinmiao/code/dancefleet/results/pareto_v0/fight1/opt_result_fight1_k1p0_20260721_133530.json",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/g1_lafan_fight1_stage.pkl",
+   "wall_time_s": 2.2982168197631836
+  },
+  {
+   "seq": "fight1",
+   "k": 3.0,
+   "tag": "k3p0",
+   "pkl_out": "/home/xinmiao/code/dancefleet/results/pareto_v0/fight1/g1_lafan_fight1_pareto_k3p0_20260721_133532.pkl",
+   "opt_result_json": "/home/xinmiao/code/dancefleet/results/pareto_v0/fight1/opt_result_fight1_k3p0_20260721_133532.json",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/g1_lafan_fight1_stage.pkl",
+   "wall_time_s": 2.2885520458221436
+  },
+  {
+   "seq": "fight1",
+   "k": 10.0,
+   "tag": "k10p0",
+   "pkl_out": "/home/xinmiao/code/dancefleet/results/pareto_v0/fight1/g1_lafan_fight1_pareto_k10p0_20260721_133534.pkl",
+   "opt_result_json": "/home/xinmiao/code/dancefleet/results/pareto_v0/fight1/opt_result_fight1_k10p0_20260721_133534.json",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/g1_lafan_fight1_stage.pkl",
+   "wall_time_s": 2.3016674518585205
+  }
+ ]
+}

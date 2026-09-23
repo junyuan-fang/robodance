@@ -1,0 +1,49 @@
+{
+ "robot": "tienkung",
+ "dof_actuated": 29,
+ "dof_total_incl_floating_base": 35,
+ "seq": "walk1",
+ "opt_pkl": "../results/fleet_v0/tienkung/tienkung_lafan_walk1_pareto_v0_20260721_152531.pkl",
+ "T": 7840,
+ "fd_verification": {
+  "max_abs_err_m": 9.250640869140625e-05,
+  "n_frames_checked": 5,
+  "n_dofs_checked": 6,
+  "passed": true
+ },
+ "at_q_ik": {
+  "n_frames_total": 7840,
+  "n_frames_valid": 7840,
+  "ratio_mean": 0.9127290844917297,
+  "ratio_median": 0.932020366191864,
+  "ratio_p10": 0.8195907473564148,
+  "ratio_p90": 0.9811770915985107,
+  "ratio_min": 0.3602829575538635,
+  "ratio_max": 0.998685359954834,
+  "min_sval_mean": 0.05940718203783035,
+  "rank_deficient_frame_frac": 0.0,
+  "cond_mean": 45.86431884765625,
+  "high_cond_frame_frac": 0.0
+ },
+ "at_q_opt": {
+  "n_frames_total": 7840,
+  "n_frames_valid": 7840,
+  "ratio_mean": 0.9125978946685791,
+  "ratio_median": 0.9328368306159973,
+  "ratio_p10": 0.8181644082069397,
+  "ratio_p90": 0.9811705946922302,
+  "ratio_min": 0.35914549231529236,
+  "ratio_max": 0.9989705681800842,
+  "min_sval_mean": 0.05985630303621292,
+  "rank_deficient_frame_frac": 0.0,
+  "cond_mean": 45.53008270263672,
+  "high_cond_frame_frac": 0.0
+ },
+ "tool_frames_used_for_J": [
+  "pelvis",
+  "wrist_roll_l_link",
+  "wrist_roll_r_link",
+  "ankle_roll_l_link",
+  "ankle_roll_r_link"
+ ]
+}

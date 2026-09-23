@@ -1,0 +1,118 @@
+{
+ "generated": "2026-07-21 13:20:25",
+ "config": {
+  "fps": 30.0,
+  "contact_margin_m": 0.02,
+  "source": "wp2_prototype.py optimized trajectories"
+ },
+ "rows": [
+  {
+   "robot": "unitree_g1",
+   "frames": 3944,
+   "foot_bodies": [
+    "left_toe_link",
+    "right_toe_link"
+   ],
+   "foot_detection_method": "structural",
+   "foot_sanity_warnings": [],
+   "floor_z_assumed": 0.0783,
+   "skate_cm_s": 14.46,
+   "skate_m_min": 6.042,
+   "jerk_mean_rad_s3": 163.5,
+   "root_jerk_m_s3": 10.64,
+   "selfcoll_frame_frac": 0.0084,
+   "has_selfcollision_pairs": true,
+   "source_pkl": "g1_lafan_dance1_wp2_full_20260721_131939.pkl"
+  },
+  {
+   "robot": "unitree_g1",
+   "frames": 3944,
+   "foot_bodies": [
+    "left_toe_link",
+    "right_toe_link"
+   ],
+   "foot_detection_method": "structural",
+   "foot_sanity_warnings": [],
+   "floor_z_assumed": 0.0783,
+   "skate_cm_s": 14.63,
+   "skate_m_min": 6.153,
+   "jerk_mean_rad_s3": 163.5,
+   "root_jerk_m_s3": 10.64,
+   "selfcoll_frame_frac": 0.0743,
+   "has_selfcollision_pairs": true,
+   "source_pkl": "g1_lafan_dance1_wp2_no_collision_20260721_131958.pkl"
+  },
+  {
+   "robot": "unitree_g1",
+   "frames": 3944,
+   "foot_bodies": [
+    "left_toe_link",
+    "right_toe_link"
+   ],
+   "foot_detection_method": "structural",
+   "foot_sanity_warnings": [],
+   "floor_z_assumed": 0.0734,
+   "skate_cm_s": 28.37,
+   "skate_m_min": 10.161,
+   "jerk_mean_rad_s3": 149.6,
+   "root_jerk_m_s3": 10.66,
+   "selfcoll_frame_frac": 0.0074,
+   "has_selfcollision_pairs": true,
+   "source_pkl": "g1_lafan_dance1_wp2_no_contact_20260721_132010.pkl"
+  },
+  {
+   "robot": "unitree_g1",
+   "frames": 3944,
+   "foot_bodies": [
+    "left_toe_link",
+    "right_toe_link"
+   ],
+   "foot_detection_method": "structural",
+   "foot_sanity_warnings": [],
+   "floor_z_assumed": 0.075,
+   "skate_cm_s": 10.24,
+   "skate_m_min": 2.693,
+   "jerk_mean_rad_s3": 4805.6,
+   "root_jerk_m_s3": 10.64,
+   "selfcoll_frame_frac": 0.0307,
+   "has_selfcollision_pairs": true,
+   "source_pkl": "g1_lafan_dance1_wp2_no_smooth_20260721_132004.pkl"
+  },
+  {
+   "robot": "unitree_g1",
+   "frames": 7347,
+   "foot_bodies": [
+    "left_toe_link",
+    "right_toe_link"
+   ],
+   "foot_detection_method": "structural",
+   "foot_sanity_warnings": [],
+   "floor_z_assumed": 0.0769,
+   "skate_cm_s": 34.48,
+   "skate_m_min": 9.219,
+   "jerk_mean_rad_s3": 104.7,
+   "root_jerk_m_s3": 13.16,
+   "selfcoll_frame_frac": 0.0109,
+   "has_selfcollision_pairs": true,
+   "source_pkl": "g1_lafan_fight1_wp2_full_20260721_131945.pkl"
+  },
+  {
+   "robot": "unitree_g1",
+   "frames": 7840,
+   "foot_bodies": [
+    "left_toe_link",
+    "right_toe_link"
+   ],
+   "foot_detection_method": "structural",
+   "foot_sanity_warnings": [],
+   "floor_z_assumed": 0.0345,
+   "skate_cm_s": 12.31,
+   "skate_m_min": 6.989,
+   "jerk_mean_rad_s3": 73.4,
+   "root_jerk_m_s3": 9.04,
+   "selfcoll_frame_frac": 0.0,
+   "has_selfcollision_pairs": true,
+   "source_pkl": "g1_lafan_walk1_wp2_full_20260721_131933.pkl"
+  }
+ ]
+}

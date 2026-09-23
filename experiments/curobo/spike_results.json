@@ -1,0 +1,24 @@
+{
+  "adam": {
+    "optimizer": "adam",
+    "wall_time": 0.5123484134674072,
+    "n_iters": 400,
+    "final_track_rmse_mm": 8.36421549320221,
+    "converged_iter": 306,
+    "jerk_before": 0.023337800055742264,
+    "jerk_after": 2.4288581698783673e-05,
+    "peak_mem_MB": 14.732288,
+    "nan_hit": false
+  },
+  "lbfgs": {
+    "optimizer": "lbfgs",
+    "wall_time": 0.3224005699157715,
+    "n_iters": 218,
+    "final_track_rmse_mm": 6.09938707202673,
+    "converged_iter": 110,
+    "jerk_before": 0.023337800055742264,
+    "jerk_after": 1.318504655500874e-05,
+    "peak_mem_MB": 24.41472,
+    "nan_hit": false
+  }
+}

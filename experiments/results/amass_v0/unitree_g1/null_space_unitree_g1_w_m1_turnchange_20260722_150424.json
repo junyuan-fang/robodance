@@ -1,0 +1,14 @@
+{
+ "robot": "unitree_g1",
+ "dof_actuated": 29,
+ "seq": "w_m1_turnchange",
+ "T": 363,
+ "fd_verification": {
+  "max_abs_err_m": 3.2842159271240234e-05,
+  "passed": true
+ },
+ "at_q_ik": {
+  "ratio_mean": 0.8756614923477173,
+  "ratio_median": 0.9016894698143005
+ }
+}

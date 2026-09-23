@@ -1,0 +1,74 @@
+{
+ "dance": "walk1",
+ "k": 0.3,
+ "tag": "k0p3",
+ "pkl_out": "/home/xinmiao/code/dancefleet/results/pareto_v0/walk1/g1_lafan_walk1_pareto_k0p3_20260721_133501.pkl",
+ "reference_pkl": "/home/xinmiao/code/GMR/outputs/g1_lafan_walk1_stage.pkl",
+ "T": 7840,
+ "n_iters": 600,
+ "wall_time_s": 2.2799222469329834,
+ "mean_track_err_mm": 9.511563275009394,
+ "max_track_err_mm": 405.05561232566833,
+ "jerk_q_before": 0.0010494183516129851,
+ "jerk_q_after": 2.4366137949982658e-05,
+ "jerk_root_before": 7.078162525431253e-06,
+ "jerk_root_after": 2.1178615838834958e-07,
+ "selfcoll_frames_before": 811,
+ "selfcoll_frames_after": 588,
+ "weights": {
+  "tracking": 30.0,
+  "smooth": 600.0,
+  "selfcoll": 45.0,
+  "contact": 3.0,
+  "root_smooth": 100000.0,
+  "use_toe_contact": true,
+  "tracking_huber_delta": 0.0
+ },
+ "history_tail": [
+  {
+   "iter": 595,
+   "loss": 0.04422926902770996,
+   "track_rmse_m": 0.015044042840600014,
+   "smooth": 2.4441864297841676e-05,
+   "root_smooth": 2.1259882032609312e-07,
+   "selfcoll": 7.00427517585922e-06,
+   "contact": 0.00039979274151846766
+  },
+  {
+   "iter": 596,
+   "loss": 0.04420473054051399,
+   "track_rmse_m": 0.015045706182718277,
+   "smooth": 2.442645563860424e-05,
+   "root_smooth": 2.124362339372965e-07,
+   "selfcoll": 7.005165571172256e-06,
+   "contact": 0.00039960030699148774
+  },
+  {
+   "iter": 597,
+   "loss": 0.04418030381202698,
+   "track_rmse_m": 0.015047368593513966,
+   "smooth": 2.4411314370809123e-05,
+   "root_smooth": 2.1227297963832825e-07,
+   "selfcoll": 7.0063611019577365e-06,
+   "contact": 0.00039941060822457075
+  },
+  {
+   "iter": 598,
+   "loss": 0.04415586218237877,
+   "track_rmse_m": 0.015049035660922527,
+   "smooth": 2.439621130179148e-05,
+   "root_smooth": 2.1210958323081286e-07,
+   "selfcoll": 7.006756732153008e-06,
+   "contact": 0.0003992216079495847
+  },
+  {
+   "iter": 599,
+   "loss": 0.04413139075040817,
+   "track_rmse_m": 0.015050712041556835,
+   "smooth": 2.438117007841356e-05,
+   "root_smooth": 2.1194719579398225e-07,
+   "selfcoll": 7.003478003753116e-06,
+   "contact": 0.0003990314726252109
+  }
+ ]
+}

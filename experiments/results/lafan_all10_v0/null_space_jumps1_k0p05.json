@@ -1,0 +1,46 @@
+{
+ "seq": "jumps1",
+ "opt_pkl": "/home/xinmiao/code/dancefleet/results/lafan_all10_v0/jumps1/g1_lafan_jumps1_pareto_k0p05_20260723_145142.pkl",
+ "T": 7334,
+ "fd_verification": {
+  "max_abs_err_m": 0.00010617822408676147,
+  "n_frames_checked": 5,
+  "n_dofs_checked": 6,
+  "passed": true
+ },
+ "at_q_ik": {
+  "n_frames_total": 7334,
+  "n_frames_valid": 7334,
+  "ratio_mean": 0.9121382832527161,
+  "ratio_median": 0.9383453130722046,
+  "ratio_p10": 0.8034098148345947,
+  "ratio_p90": 0.9859088063240051,
+  "ratio_min": 0.2535354495048523,
+  "ratio_max": 0.9994580745697021,
+  "min_sval_mean": 0.055992092937231064,
+  "rank_deficient_frame_frac": 0.0,
+  "cond_mean": 50.291656494140625,
+  "high_cond_frame_frac": 0.0
+ },
+ "at_q_opt": {
+  "n_frames_total": 7334,
+  "n_frames_valid": 7334,
+  "ratio_mean": 0.9068298935890198,
+  "ratio_median": 0.9339587688446045,
+  "ratio_p10": 0.7924515604972839,
+  "ratio_p90": 0.9852029085159302,
+  "ratio_min": 0.2513733506202698,
+  "ratio_max": 0.9994423985481262,
+  "min_sval_mean": 0.056954383850097656,
+  "rank_deficient_frame_frac": 0.0,
+  "cond_mean": 48.99217224121094,
+  "high_cond_frame_frac": 0.0
+ },
+ "tool_frames_used_for_J": [
+  "pelvis",
+  "left_wrist_yaw_link",
+  "right_wrist_yaw_link",
+  "left_ankle_roll_link",
+  "right_ankle_roll_link"
+ ]
+}

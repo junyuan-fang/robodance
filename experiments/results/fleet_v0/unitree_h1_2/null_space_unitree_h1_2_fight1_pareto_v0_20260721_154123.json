@@ -1,0 +1,49 @@
+{
+ "robot": "unitree_h1_2",
+ "dof_actuated": 27,
+ "dof_total_incl_floating_base": 33,
+ "seq": "fight1",
+ "opt_pkl": "../results/fleet_v0/unitree_h1_2/unitree_h1_2_lafan_fight1_pareto_v0_20260721_152544.pkl",
+ "T": 7347,
+ "fd_verification": {
+  "max_abs_err_m": 0.00011223554611206055,
+  "n_frames_checked": 5,
+  "n_dofs_checked": 6,
+  "passed": true
+ },
+ "at_q_ik": {
+  "n_frames_total": 7347,
+  "n_frames_valid": 7347,
+  "ratio_mean": 0.8779340982437134,
+  "ratio_median": 0.904687762260437,
+  "ratio_p10": 0.7389206290245056,
+  "ratio_p90": 0.9771612882614136,
+  "ratio_min": 0.17770515382289886,
+  "ratio_max": 0.9986141920089722,
+  "min_sval_mean": 0.07240688800811768,
+  "rank_deficient_frame_frac": 0.0,
+  "cond_mean": 38.23188781738281,
+  "high_cond_frame_frac": 0.0
+ },
+ "at_q_opt": {
+  "n_frames_total": 7347,
+  "n_frames_valid": 7347,
+  "ratio_mean": 0.8735410571098328,
+  "ratio_median": 0.9001414775848389,
+  "ratio_p10": 0.7316446304321289,
+  "ratio_p90": 0.9764682650566101,
+  "ratio_min": 0.1760069578886032,
+  "ratio_max": 0.9984087347984314,
+  "min_sval_mean": 0.07360240072011948,
+  "rank_deficient_frame_frac": 0.0,
+  "cond_mean": 37.4831428527832,
+  "high_cond_frame_frac": 0.0
+ },
+ "tool_frames_used_for_J": [
+  "pelvis",
+  "left_wrist_yaw_link",
+  "right_wrist_yaw_link",
+  "left_ankle_roll_link",
+  "right_ankle_roll_link"
+ ]
+}

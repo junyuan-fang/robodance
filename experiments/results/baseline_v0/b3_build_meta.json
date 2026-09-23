@@ -1,0 +1,2067 @@
+{
+ "config": {
+  "seqs": [
+   "lafan_walk1",
+   "lafan_walk3",
+   "lafan_run1",
+   "lafan_jumps1",
+   "lafan_obstacles1",
+   "lafan_dance1",
+   "lafan_dance2",
+   "lafan_sprint1",
+   "lafan_fight1",
+   "lafan_fightsports1"
+  ],
+  "robots": null,
+  "cutoff_hz": 6.0,
+  "order": 4,
+  "feather_frames": 5,
+  "min_window": 3,
+  "max_window": 45,
+  "pkl_dir": "/home/xinmiao/code/GMR/outputs",
+  "out_dir": "/home/xinmiao/code/GMR/outputs_b3",
+  "meta_out": "/home/xinmiao/code/dancefleet/results/baseline_v0/b3_build_meta.json"
+ },
+ "runs": [
+  {
+   "robot": "unitree_g1",
+   "seq": "lafan_walk1",
+   "frames": 7840,
+   "foot_bodies": [
+    "left_toe_link",
+    "right_toe_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 515,
+   "n_locked_frames": 7854,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/unitree_g1_lafan_walk1_b3.pkl",
+   "wall_s": 1.91
+  },
+  {
+   "robot": "agibot_x2",
+   "seq": "lafan_walk1",
+   "frames": 7840,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 490,
+   "n_locked_frames": 5573,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/agibot_x2_lafan_walk1_b3.pkl",
+   "wall_s": 2.18
+  },
+  {
+   "robot": "unitree_h1",
+   "seq": "lafan_walk1",
+   "frames": 7840,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 400,
+   "n_locked_frames": 3071,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/unitree_h1_lafan_walk1_b3.pkl",
+   "wall_s": 0.69
+  },
+  {
+   "robot": "tienkung",
+   "seq": "lafan_walk1",
+   "frames": 7840,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 489,
+   "n_locked_frames": 5654,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/tienkung_lafan_walk1_b3.pkl",
+   "wall_s": 0.96
+  },
+  {
+   "robot": "kuavo",
+   "seq": "lafan_walk1",
+   "frames": 7840,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 457,
+   "n_locked_frames": 3838,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/kuavo_lafan_walk1_b3.pkl",
+   "wall_s": 1.03
+  },
+  {
+   "robot": "pm01",
+   "seq": "lafan_walk1",
+   "frames": 7840,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 472,
+   "n_locked_frames": 4505,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/pm01_lafan_walk1_b3.pkl",
+   "wall_s": 2.06
+  },
+  {
+   "robot": "noetix_n2",
+   "seq": "lafan_walk1",
+   "frames": 7840,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 484,
+   "n_locked_frames": 5517,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/noetix_n2_lafan_walk1_b3.pkl",
+   "wall_s": 1.79
+  },
+  {
+   "robot": "unitree_h2",
+   "seq": "lafan_walk1",
+   "frames": 7840,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 493,
+   "n_locked_frames": 3701,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/unitree_h2_lafan_walk1_b3.pkl",
+   "wall_s": 0.73
+  },
+  {
+   "robot": "booster_t1",
+   "seq": "lafan_walk1",
+   "frames": 7840,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 481,
+   "n_locked_frames": 5455,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/booster_t1_lafan_walk1_b3.pkl",
+   "wall_s": 0.88
+  },
+  {
+   "robot": "limx_oli",
+   "seq": "lafan_walk1",
+   "frames": 7840,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 491,
+   "n_locked_frames": 4650,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/limx_oli_lafan_walk1_b3.pkl",
+   "wall_s": 0.86
+  },
+  {
+   "robot": "pnd_adam",
+   "seq": "lafan_walk1",
+   "frames": 7840,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 481,
+   "n_locked_frames": 5026,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/pnd_adam_lafan_walk1_b3.pkl",
+   "wall_s": 1.06
+  },
+  {
+   "robot": "unitree_h1_2",
+   "seq": "lafan_walk1",
+   "frames": 7840,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 458,
+   "n_locked_frames": 4154,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/unitree_h1_2_lafan_walk1_b3.pkl",
+   "wall_s": 0.86
+  },
+  {
+   "robot": "unitree_g1",
+   "seq": "lafan_walk3",
+   "frames": 7399,
+   "foot_bodies": [
+    "left_toe_link",
+    "right_toe_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 428,
+   "n_locked_frames": 8066,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/unitree_g1_lafan_walk3_b3.pkl",
+   "wall_s": 0.98
+  },
+  {
+   "robot": "agibot_x2",
+   "seq": "lafan_walk3",
+   "frames": 7399,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 414,
+   "n_locked_frames": 7477,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/agibot_x2_lafan_walk3_b3.pkl",
+   "wall_s": 2.08
+  },
+  {
+   "robot": "unitree_h1",
+   "seq": "lafan_walk3",
+   "frames": 7399,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 374,
+   "n_locked_frames": 5656,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/unitree_h1_lafan_walk3_b3.pkl",
+   "wall_s": 0.88
+  },
+  {
+   "robot": "tienkung",
+   "seq": "lafan_walk3",
+   "frames": 7399,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 405,
+   "n_locked_frames": 7030,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/tienkung_lafan_walk3_b3.pkl",
+   "wall_s": 0.97
+  },
+  {
+   "robot": "kuavo",
+   "seq": "lafan_walk3",
+   "frames": 7399,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 372,
+   "n_locked_frames": 5670,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/kuavo_lafan_walk3_b3.pkl",
+   "wall_s": 1.14
+  },
+  {
+   "robot": "pm01",
+   "seq": "lafan_walk3",
+   "frames": 7399,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 381,
+   "n_locked_frames": 6374,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/pm01_lafan_walk3_b3.pkl",
+   "wall_s": 2.09
+  },
+  {
+   "robot": "noetix_n2",
+   "seq": "lafan_walk3",
+   "frames": 7399,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 417,
+   "n_locked_frames": 7477,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/noetix_n2_lafan_walk3_b3.pkl",
+   "wall_s": 1.8
+  },
+  {
+   "robot": "unitree_h2",
+   "seq": "lafan_walk3",
+   "frames": 7399,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 517,
+   "n_locked_frames": 6111,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/unitree_h2_lafan_walk3_b3.pkl",
+   "wall_s": 0.84
+  },
+  {
+   "robot": "booster_t1",
+   "seq": "lafan_walk3",
+   "frames": 7399,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 410,
+   "n_locked_frames": 7021,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/booster_t1_lafan_walk3_b3.pkl",
+   "wall_s": 0.82
+  },
+  {
+   "robot": "limx_oli",
+   "seq": "lafan_walk3",
+   "frames": 7399,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 371,
+   "n_locked_frames": 5750,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/limx_oli_lafan_walk3_b3.pkl",
+   "wall_s": 0.88
+  },
+  {
+   "robot": "pnd_adam",
+   "seq": "lafan_walk3",
+   "frames": 7399,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 383,
+   "n_locked_frames": 6030,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/pnd_adam_lafan_walk3_b3.pkl",
+   "wall_s": 1.04
+  },
+  {
+   "robot": "unitree_h1_2",
+   "seq": "lafan_walk3",
+   "frames": 7399,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 381,
+   "n_locked_frames": 6041,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/unitree_h1_2_lafan_walk3_b3.pkl",
+   "wall_s": 0.92
+  },
+  {
+   "robot": "unitree_g1",
+   "seq": "lafan_run1",
+   "frames": 7135,
+   "foot_bodies": [
+    "left_toe_link",
+    "right_toe_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 532,
+   "n_locked_frames": 4157,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/unitree_g1_lafan_run1_b3.pkl",
+   "wall_s": 0.73
+  },
+  {
+   "robot": "agibot_x2",
+   "seq": "lafan_run1",
+   "frames": 7135,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 328,
+   "n_locked_frames": 2269,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/agibot_x2_lafan_run1_b3.pkl",
+   "wall_s": 1.7
+  },
+  {
+   "robot": "unitree_h1",
+   "seq": "lafan_run1",
+   "frames": 7135,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 40,
+   "n_locked_frames": 656,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/unitree_h1_lafan_run1_b3.pkl",
+   "wall_s": 0.37
+  },
+  {
+   "robot": "tienkung",
+   "seq": "lafan_run1",
+   "frames": 7135,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 41,
+   "n_locked_frames": 689,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/tienkung_lafan_run1_b3.pkl",
+   "wall_s": 0.36
+  },
+  {
+   "robot": "kuavo",
+   "seq": "lafan_run1",
+   "frames": 7135,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 42,
+   "n_locked_frames": 673,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/kuavo_lafan_run1_b3.pkl",
+   "wall_s": 0.53
+  },
+  {
+   "robot": "pm01",
+   "seq": "lafan_run1",
+   "frames": 7135,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 63,
+   "n_locked_frames": 769,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/pm01_lafan_run1_b3.pkl",
+   "wall_s": 1.46
+  },
+  {
+   "robot": "noetix_n2",
+   "seq": "lafan_run1",
+   "frames": 7135,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 384,
+   "n_locked_frames": 3024,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/noetix_n2_lafan_run1_b3.pkl",
+   "wall_s": 1.4
+  },
+  {
+   "robot": "unitree_h2",
+   "seq": "lafan_run1",
+   "frames": 7135,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 41,
+   "n_locked_frames": 645,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/unitree_h2_lafan_run1_b3.pkl",
+   "wall_s": 0.39
+  },
+  {
+   "robot": "booster_t1",
+   "seq": "lafan_run1",
+   "frames": 7135,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 359,
+   "n_locked_frames": 2805,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/booster_t1_lafan_run1_b3.pkl",
+   "wall_s": 0.55
+  },
+  {
+   "robot": "limx_oli",
+   "seq": "lafan_run1",
+   "frames": 7135,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 43,
+   "n_locked_frames": 654,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/limx_oli_lafan_run1_b3.pkl",
+   "wall_s": 0.43
+  },
+  {
+   "robot": "pnd_adam",
+   "seq": "lafan_run1",
+   "frames": 7135,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 47,
+   "n_locked_frames": 657,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/pnd_adam_lafan_run1_b3.pkl",
+   "wall_s": 0.53
+  },
+  {
+   "robot": "unitree_h1_2",
+   "seq": "lafan_run1",
+   "frames": 7135,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 41,
+   "n_locked_frames": 668,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/unitree_h1_2_lafan_run1_b3.pkl",
+   "wall_s": 0.43
+  },
+  {
+   "robot": "unitree_g1",
+   "seq": "lafan_jumps1",
+   "frames": 7334,
+   "foot_bodies": [
+    "left_toe_link",
+    "right_toe_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 522,
+   "n_locked_frames": 5284,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/unitree_g1_lafan_jumps1_b3.pkl",
+   "wall_s": 0.89
+  },
+  {
+   "robot": "agibot_x2",
+   "seq": "lafan_jumps1",
+   "frames": 7334,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 385,
+   "n_locked_frames": 3882,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/agibot_x2_lafan_jumps1_b3.pkl",
+   "wall_s": 1.96
+  },
+  {
+   "robot": "unitree_h1",
+   "seq": "lafan_jumps1",
+   "frames": 7334,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 224,
+   "n_locked_frames": 1627,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/unitree_h1_lafan_jumps1_b3.pkl",
+   "wall_s": 0.53
+  },
+  {
+   "robot": "tienkung",
+   "seq": "lafan_jumps1",
+   "frames": 7334,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 344,
+   "n_locked_frames": 3678,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/tienkung_lafan_jumps1_b3.pkl",
+   "wall_s": 0.77
+  },
+  {
+   "robot": "kuavo",
+   "seq": "lafan_jumps1",
+   "frames": 7334,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 294,
+   "n_locked_frames": 2456,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/kuavo_lafan_jumps1_b3.pkl",
+   "wall_s": 0.94
+  },
+  {
+   "robot": "pm01",
+   "seq": "lafan_jumps1",
+   "frames": 7334,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 326,
+   "n_locked_frames": 3284,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/pm01_lafan_jumps1_b3.pkl",
+   "wall_s": 1.9
+  },
+  {
+   "robot": "noetix_n2",
+   "seq": "lafan_jumps1",
+   "frames": 7334,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 374,
+   "n_locked_frames": 3905,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/noetix_n2_lafan_jumps1_b3.pkl",
+   "wall_s": 1.55
+  },
+  {
+   "robot": "unitree_h2",
+   "seq": "lafan_jumps1",
+   "frames": 7334,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 173,
+   "n_locked_frames": 2132,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/unitree_h2_lafan_jumps1_b3.pkl",
+   "wall_s": 0.59
+  },
+  {
+   "robot": "booster_t1",
+   "seq": "lafan_jumps1",
+   "frames": 7334,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 382,
+   "n_locked_frames": 3800,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/booster_t1_lafan_jumps1_b3.pkl",
+   "wall_s": 0.7
+  },
+  {
+   "robot": "limx_oli",
+   "seq": "lafan_jumps1",
+   "frames": 7334,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 247,
+   "n_locked_frames": 2302,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/limx_oli_lafan_jumps1_b3.pkl",
+   "wall_s": 0.65
+  },
+  {
+   "robot": "pnd_adam",
+   "seq": "lafan_jumps1",
+   "frames": 7334,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 207,
+   "n_locked_frames": 1496,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/pnd_adam_lafan_jumps1_b3.pkl",
+   "wall_s": 0.69
+  },
+  {
+   "robot": "unitree_h1_2",
+   "seq": "lafan_jumps1",
+   "frames": 7334,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 286,
+   "n_locked_frames": 2502,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/unitree_h1_2_lafan_jumps1_b3.pkl",
+   "wall_s": 0.68
+  },
+  {
+   "robot": "unitree_g1",
+   "seq": "lafan_obstacles1",
+   "frames": 5391,
+   "foot_bodies": [
+    "left_toe_link",
+    "right_toe_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 217,
+   "n_locked_frames": 2650,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/unitree_g1_lafan_obstacles1_b3.pkl",
+   "wall_s": 0.52
+  },
+  {
+   "robot": "agibot_x2",
+   "seq": "lafan_obstacles1",
+   "frames": 5391,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 210,
+   "n_locked_frames": 2335,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/agibot_x2_lafan_obstacles1_b3.pkl",
+   "wall_s": 1.48
+  },
+  {
+   "robot": "unitree_h1",
+   "seq": "lafan_obstacles1",
+   "frames": 5391,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 184,
+   "n_locked_frames": 1485,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/unitree_h1_lafan_obstacles1_b3.pkl",
+   "wall_s": 0.53
+  },
+  {
+   "robot": "tienkung",
+   "seq": "lafan_obstacles1",
+   "frames": 5391,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 207,
+   "n_locked_frames": 2213,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/tienkung_lafan_obstacles1_b3.pkl",
+   "wall_s": 0.57
+  },
+  {
+   "robot": "kuavo",
+   "seq": "lafan_obstacles1",
+   "frames": 5391,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 209,
+   "n_locked_frames": 1688,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/kuavo_lafan_obstacles1_b3.pkl",
+   "wall_s": 0.75
+  },
+  {
+   "robot": "pm01",
+   "seq": "lafan_obstacles1",
+   "frames": 5391,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 206,
+   "n_locked_frames": 1897,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/pm01_lafan_obstacles1_b3.pkl",
+   "wall_s": 1.68
+  },
+  {
+   "robot": "noetix_n2",
+   "seq": "lafan_obstacles1",
+   "frames": 5391,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 208,
+   "n_locked_frames": 2255,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/noetix_n2_lafan_obstacles1_b3.pkl",
+   "wall_s": 1.29
+  },
+  {
+   "robot": "unitree_h2",
+   "seq": "lafan_obstacles1",
+   "frames": 5391,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 187,
+   "n_locked_frames": 1723,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/unitree_h2_lafan_obstacles1_b3.pkl",
+   "wall_s": 0.5
+  },
+  {
+   "robot": "booster_t1",
+   "seq": "lafan_obstacles1",
+   "frames": 5391,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 204,
+   "n_locked_frames": 2177,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/booster_t1_lafan_obstacles1_b3.pkl",
+   "wall_s": 0.51
+  },
+  {
+   "robot": "limx_oli",
+   "seq": "lafan_obstacles1",
+   "frames": 5391,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 209,
+   "n_locked_frames": 1955,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/limx_oli_lafan_obstacles1_b3.pkl",
+   "wall_s": 0.61
+  },
+  {
+   "robot": "pnd_adam",
+   "seq": "lafan_obstacles1",
+   "frames": 5391,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 215,
+   "n_locked_frames": 1976,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/pnd_adam_lafan_obstacles1_b3.pkl",
+   "wall_s": 0.75
+  },
+  {
+   "robot": "unitree_h1_2",
+   "seq": "lafan_obstacles1",
+   "frames": 5391,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 198,
+   "n_locked_frames": 1871,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/unitree_h1_2_lafan_obstacles1_b3.pkl",
+   "wall_s": 0.6
+  },
+  {
+   "robot": "unitree_g1",
+   "seq": "lafan_dance1",
+   "frames": 3944,
+   "foot_bodies": [
+    "left_toe_link",
+    "right_toe_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 251,
+   "n_locked_frames": 2253,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/unitree_g1_lafan_dance1_b3.pkl",
+   "wall_s": 0.42
+  },
+  {
+   "robot": "agibot_x2",
+   "seq": "lafan_dance1",
+   "frames": 3944,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 161,
+   "n_locked_frames": 1537,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/agibot_x2_lafan_dance1_b3.pkl",
+   "wall_s": 1.1
+  },
+  {
+   "robot": "unitree_h1",
+   "seq": "lafan_dance1",
+   "frames": 3944,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 42,
+   "n_locked_frames": 788,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/unitree_h1_lafan_dance1_b3.pkl",
+   "wall_s": 0.29
+  },
+  {
+   "robot": "tienkung",
+   "seq": "lafan_dance1",
+   "frames": 3944,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 44,
+   "n_locked_frames": 832,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/tienkung_lafan_dance1_b3.pkl",
+   "wall_s": 0.26
+  },
+  {
+   "robot": "kuavo",
+   "seq": "lafan_dance1",
+   "frames": 3944,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 42,
+   "n_locked_frames": 781,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/kuavo_lafan_dance1_b3.pkl",
+   "wall_s": 0.4
+  },
+  {
+   "robot": "pm01",
+   "seq": "lafan_dance1",
+   "frames": 3944,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 62,
+   "n_locked_frames": 963,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/pm01_lafan_dance1_b3.pkl",
+   "wall_s": 1.24
+  },
+  {
+   "robot": "noetix_n2",
+   "seq": "lafan_dance1",
+   "frames": 3944,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 118,
+   "n_locked_frames": 873,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/noetix_n2_lafan_dance1_b3.pkl",
+   "wall_s": 0.85
+  },
+  {
+   "robot": "unitree_h2",
+   "seq": "lafan_dance1",
+   "frames": 3944,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 47,
+   "n_locked_frames": 790,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/unitree_h2_lafan_dance1_b3.pkl",
+   "wall_s": 0.29
+  },
+  {
+   "robot": "booster_t1",
+   "seq": "lafan_dance1",
+   "frames": 3944,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 114,
+   "n_locked_frames": 785,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/booster_t1_lafan_dance1_b3.pkl",
+   "wall_s": 0.22
+  },
+  {
+   "robot": "limx_oli",
+   "seq": "lafan_dance1",
+   "frames": 3944,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 43,
+   "n_locked_frames": 786,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/limx_oli_lafan_dance1_b3.pkl",
+   "wall_s": 0.31
+  },
+  {
+   "robot": "pnd_adam",
+   "seq": "lafan_dance1",
+   "frames": 3944,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 42,
+   "n_locked_frames": 740,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/pnd_adam_lafan_dance1_b3.pkl",
+   "wall_s": 0.46
+  },
+  {
+   "robot": "unitree_h1_2",
+   "seq": "lafan_dance1",
+   "frames": 3944,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 46,
+   "n_locked_frames": 804,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/unitree_h1_2_lafan_dance1_b3.pkl",
+   "wall_s": 0.33
+  },
+  {
+   "robot": "unitree_g1",
+   "seq": "lafan_dance2",
+   "frames": 6771,
+   "foot_bodies": [
+    "left_toe_link",
+    "right_toe_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 502,
+   "n_locked_frames": 5016,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/unitree_g1_lafan_dance2_b3.pkl",
+   "wall_s": 0.76
+  },
+  {
+   "robot": "agibot_x2",
+   "seq": "lafan_dance2",
+   "frames": 6771,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 277,
+   "n_locked_frames": 3062,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/agibot_x2_lafan_dance2_b3.pkl",
+   "wall_s": 1.59
+  },
+  {
+   "robot": "unitree_h1",
+   "seq": "lafan_dance2",
+   "frames": 6771,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 84,
+   "n_locked_frames": 1022,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/unitree_h1_lafan_dance2_b3.pkl",
+   "wall_s": 0.4
+  },
+  {
+   "robot": "tienkung",
+   "seq": "lafan_dance2",
+   "frames": 6771,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 94,
+   "n_locked_frames": 1113,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/tienkung_lafan_dance2_b3.pkl",
+   "wall_s": 0.4
+  },
+  {
+   "robot": "kuavo",
+   "seq": "lafan_dance2",
+   "frames": 6771,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 84,
+   "n_locked_frames": 1035,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/kuavo_lafan_dance2_b3.pkl",
+   "wall_s": 0.55
+  },
+  {
+   "robot": "pm01",
+   "seq": "lafan_dance2",
+   "frames": 6771,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 103,
+   "n_locked_frames": 1147,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/pm01_lafan_dance2_b3.pkl",
+   "wall_s": 1.51
+  },
+  {
+   "robot": "noetix_n2",
+   "seq": "lafan_dance2",
+   "frames": 6771,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 258,
+   "n_locked_frames": 3065,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/noetix_n2_lafan_dance2_b3.pkl",
+   "wall_s": 1.24
+  },
+  {
+   "robot": "unitree_h2",
+   "seq": "lafan_dance2",
+   "frames": 6771,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 63,
+   "n_locked_frames": 948,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/unitree_h2_lafan_dance2_b3.pkl",
+   "wall_s": 0.42
+  },
+  {
+   "robot": "booster_t1",
+   "seq": "lafan_dance2",
+   "frames": 6771,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 237,
+   "n_locked_frames": 2720,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/booster_t1_lafan_dance2_b3.pkl",
+   "wall_s": 0.43
+  },
+  {
+   "robot": "limx_oli",
+   "seq": "lafan_dance2",
+   "frames": 6771,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 84,
+   "n_locked_frames": 1021,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/limx_oli_lafan_dance2_b3.pkl",
+   "wall_s": 0.45
+  },
+  {
+   "robot": "pnd_adam",
+   "seq": "lafan_dance2",
+   "frames": 6771,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 81,
+   "n_locked_frames": 1014,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/pnd_adam_lafan_dance2_b3.pkl",
+   "wall_s": 0.58
+  },
+  {
+   "robot": "unitree_h1_2",
+   "seq": "lafan_dance2",
+   "frames": 6771,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 93,
+   "n_locked_frames": 1093,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/unitree_h1_2_lafan_dance2_b3.pkl",
+   "wall_s": 0.46
+  },
+  {
+   "robot": "unitree_g1",
+   "seq": "lafan_sprint1",
+   "frames": 8194,
+   "foot_bodies": [
+    "left_toe_link",
+    "right_toe_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 421,
+   "n_locked_frames": 7972,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/unitree_g1_lafan_sprint1_b3.pkl",
+   "wall_s": 1.03
+  },
+  {
+   "robot": "agibot_x2",
+   "seq": "lafan_sprint1",
+   "frames": 8194,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 167,
+   "n_locked_frames": 3989,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/agibot_x2_lafan_sprint1_b3.pkl",
+   "wall_s": 1.91
+  },
+  {
+   "robot": "unitree_h1",
+   "seq": "lafan_sprint1",
+   "frames": 8194,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 134,
+   "n_locked_frames": 2694,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/unitree_h1_lafan_sprint1_b3.pkl",
+   "wall_s": 0.57
+  },
+  {
+   "robot": "tienkung",
+   "seq": "lafan_sprint1",
+   "frames": 8194,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 144,
+   "n_locked_frames": 2891,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/tienkung_lafan_sprint1_b3.pkl",
+   "wall_s": 0.65
+  },
+  {
+   "robot": "kuavo",
+   "seq": "lafan_sprint1",
+   "frames": 8194,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 138,
+   "n_locked_frames": 2762,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/kuavo_lafan_sprint1_b3.pkl",
+   "wall_s": 0.76
+  },
+  {
+   "robot": "pm01",
+   "seq": "lafan_sprint1",
+   "frames": 8194,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 141,
+   "n_locked_frames": 2986,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/pm01_lafan_sprint1_b3.pkl",
+   "wall_s": 1.83
+  },
+  {
+   "robot": "noetix_n2",
+   "seq": "lafan_sprint1",
+   "frames": 8194,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 175,
+   "n_locked_frames": 4348,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/noetix_n2_lafan_sprint1_b3.pkl",
+   "wall_s": 1.46
+  },
+  {
+   "robot": "unitree_h2",
+   "seq": "lafan_sprint1",
+   "frames": 8194,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 139,
+   "n_locked_frames": 2752,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/unitree_h2_lafan_sprint1_b3.pkl",
+   "wall_s": 0.66
+  },
+  {
+   "robot": "booster_t1",
+   "seq": "lafan_sprint1",
+   "frames": 8194,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 168,
+   "n_locked_frames": 4091,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/booster_t1_lafan_sprint1_b3.pkl",
+   "wall_s": 0.53
+  },
+  {
+   "robot": "limx_oli",
+   "seq": "lafan_sprint1",
+   "frames": 8194,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 139,
+   "n_locked_frames": 2677,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/limx_oli_lafan_sprint1_b3.pkl",
+   "wall_s": 0.7
+  },
+  {
+   "robot": "pnd_adam",
+   "seq": "lafan_sprint1",
+   "frames": 8194,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 140,
+   "n_locked_frames": 2694,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/pnd_adam_lafan_sprint1_b3.pkl",
+   "wall_s": 0.71
+  },
+  {
+   "robot": "unitree_h1_2",
+   "seq": "lafan_sprint1",
+   "frames": 8194,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 139,
+   "n_locked_frames": 2735,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/unitree_h1_2_lafan_sprint1_b3.pkl",
+   "wall_s": 0.63
+  },
+  {
+   "robot": "unitree_g1",
+   "seq": "lafan_fight1",
+   "frames": 7347,
+   "foot_bodies": [
+    "left_toe_link",
+    "right_toe_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 502,
+   "n_locked_frames": 3989,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/unitree_g1_lafan_fight1_b3.pkl",
+   "wall_s": 0.76
+  },
+  {
+   "robot": "agibot_x2",
+   "seq": "lafan_fight1",
+   "frames": 7347,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 348,
+   "n_locked_frames": 2850,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/agibot_x2_lafan_fight1_b3.pkl",
+   "wall_s": 1.69
+  },
+  {
+   "robot": "unitree_h1",
+   "seq": "lafan_fight1",
+   "frames": 7347,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 29,
+   "n_locked_frames": 268,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/unitree_h1_lafan_fight1_b3.pkl",
+   "wall_s": 0.39
+  },
+  {
+   "robot": "tienkung",
+   "seq": "lafan_fight1",
+   "frames": 7347,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 43,
+   "n_locked_frames": 353,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/tienkung_lafan_fight1_b3.pkl",
+   "wall_s": 0.35
+  },
+  {
+   "robot": "kuavo",
+   "seq": "lafan_fight1",
+   "frames": 7347,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 30,
+   "n_locked_frames": 280,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/kuavo_lafan_fight1_b3.pkl",
+   "wall_s": 0.49
+  },
+  {
+   "robot": "pm01",
+   "seq": "lafan_fight1",
+   "frames": 7347,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 54,
+   "n_locked_frames": 460,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/pm01_lafan_fight1_b3.pkl",
+   "wall_s": 1.48
+  },
+  {
+   "robot": "noetix_n2",
+   "seq": "lafan_fight1",
+   "frames": 7347,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 319,
+   "n_locked_frames": 2506,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/noetix_n2_lafan_fight1_b3.pkl",
+   "wall_s": 1.35
+  },
+  {
+   "robot": "unitree_h2",
+   "seq": "lafan_fight1",
+   "frames": 7347,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 21,
+   "n_locked_frames": 240,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/unitree_h2_lafan_fight1_b3.pkl",
+   "wall_s": 0.4
+  },
+  {
+   "robot": "booster_t1",
+   "seq": "lafan_fight1",
+   "frames": 7347,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 296,
+   "n_locked_frames": 2254,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/booster_t1_lafan_fight1_b3.pkl",
+   "wall_s": 0.48
+  },
+  {
+   "robot": "limx_oli",
+   "seq": "lafan_fight1",
+   "frames": 7347,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 34,
+   "n_locked_frames": 294,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/limx_oli_lafan_fight1_b3.pkl",
+   "wall_s": 0.42
+  },
+  {
+   "robot": "pnd_adam",
+   "seq": "lafan_fight1",
+   "frames": 7347,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 37,
+   "n_locked_frames": 311,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/pnd_adam_lafan_fight1_b3.pkl",
+   "wall_s": 0.56
+  },
+  {
+   "robot": "unitree_h1_2",
+   "seq": "lafan_fight1",
+   "frames": 7347,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 34,
+   "n_locked_frames": 299,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/unitree_h1_2_lafan_fight1_b3.pkl",
+   "wall_s": 0.41
+  },
+  {
+   "robot": "unitree_g1",
+   "seq": "lafan_fightsports1",
+   "frames": 7355,
+   "foot_bodies": [
+    "left_toe_link",
+    "right_toe_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 616,
+   "n_locked_frames": 4774,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/unitree_g1_lafan_fightsports1_b3.pkl",
+   "wall_s": 0.92
+  },
+  {
+   "robot": "agibot_x2",
+   "seq": "lafan_fightsports1",
+   "frames": 7355,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 402,
+   "n_locked_frames": 2527,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/agibot_x2_lafan_fightsports1_b3.pkl",
+   "wall_s": 1.7
+  },
+  {
+   "robot": "unitree_h1",
+   "seq": "lafan_fightsports1",
+   "frames": 7355,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 65,
+   "n_locked_frames": 754,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/unitree_h1_lafan_fightsports1_b3.pkl",
+   "wall_s": 0.42
+  },
+  {
+   "robot": "tienkung",
+   "seq": "lafan_fightsports1",
+   "frames": 7355,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 77,
+   "n_locked_frames": 1089,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/tienkung_lafan_fightsports1_b3.pkl",
+   "wall_s": 0.4
+  },
+  {
+   "robot": "kuavo",
+   "seq": "lafan_fightsports1",
+   "frames": 7355,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 53,
+   "n_locked_frames": 745,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/kuavo_lafan_fightsports1_b3.pkl",
+   "wall_s": 0.54
+  },
+  {
+   "robot": "pm01",
+   "seq": "lafan_fightsports1",
+   "frames": 7355,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 85,
+   "n_locked_frames": 1128,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/pm01_lafan_fightsports1_b3.pkl",
+   "wall_s": 1.52
+  },
+  {
+   "robot": "noetix_n2",
+   "seq": "lafan_fightsports1",
+   "frames": 7355,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 131,
+   "n_locked_frames": 898,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/noetix_n2_lafan_fightsports1_b3.pkl",
+   "wall_s": 1.16
+  },
+  {
+   "robot": "unitree_h2",
+   "seq": "lafan_fightsports1",
+   "frames": 7355,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 53,
+   "n_locked_frames": 895,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/unitree_h2_lafan_fightsports1_b3.pkl",
+   "wall_s": 0.43
+  },
+  {
+   "robot": "booster_t1",
+   "seq": "lafan_fightsports1",
+   "frames": 7355,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 221,
+   "n_locked_frames": 1472,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/booster_t1_lafan_fightsports1_b3.pkl",
+   "wall_s": 0.39
+  },
+  {
+   "robot": "limx_oli",
+   "seq": "lafan_fightsports1",
+   "frames": 7355,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 65,
+   "n_locked_frames": 903,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/limx_oli_lafan_fightsports1_b3.pkl",
+   "wall_s": 0.47
+  },
+  {
+   "robot": "pnd_adam",
+   "seq": "lafan_fightsports1",
+   "frames": 7355,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 69,
+   "n_locked_frames": 922,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/pnd_adam_lafan_fightsports1_b3.pkl",
+   "wall_s": 0.55
+  },
+  {
+   "robot": "unitree_h1_2",
+   "seq": "lafan_fightsports1",
+   "frames": 7355,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "cutoff_hz": 6.0,
+   "order": 4,
+   "feather_frames": 5,
+   "n_lock_windows": 60,
+   "n_locked_frames": 978,
+   "out_path": "/home/xinmiao/code/GMR/outputs_b3/unitree_h1_2_lafan_fightsports1_b3.pkl",
+   "wall_s": 0.47
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+NVIDIA GeForce RTX 5090 D v2, 580.159.03
+torch 2.11.0+cu128 cuda 12.8
+curobo 0.0.0
+mujoco 3.10.0

@@ -1,0 +1,74 @@
+{
+ "robot": "unitree_g1",
+ "seq": "mart_form1",
+ "preset": "pareto_v0",
+ "pkl_out": "/home/xinmiao/code/dancefleet/curobo/../results/amass_v0/unitree_g1/unitree_g1_amass_mart_form1_pareto_v0_20260722_150436.pkl",
+ "reference_pkl": "/home/xinmiao/code/GMR/outputs/g1_amass_mart_form1_stage.pkl",
+ "T": 555,
+ "n_iters": 600,
+ "wall_time_s": 2.1502246856689453,
+ "mean_track_err_mm": 8.051341120153666,
+ "max_track_err_mm": 162.67722845077515,
+ "jerk_q_before": 0.01656613126397133,
+ "jerk_q_after": 7.700692367507145e-05,
+ "jerk_root_before": 2.5956302124541253e-05,
+ "jerk_root_after": 1.9323874766996596e-07,
+ "selfcoll_frames_before": 355,
+ "selfcoll_frames_after": 325,
+ "weights": {
+  "tracking": 30.0,
+  "smooth": 100.0,
+  "selfcoll": 7.5,
+  "contact": 0.5,
+  "root_smooth": 100000.0,
+  "use_toe_contact": true,
+  "tracking_huber_delta": 0.0
+ },
+ "history_tail": [
+  {
+   "iter": 595,
+   "loss": 0.034669678658246994,
+   "track_rmse_m": 0.012782097794115543,
+   "smooth": 7.721423025941476e-05,
+   "root_smooth": 1.9375987392322713e-07,
+   "selfcoll": 0.0002181225281674415,
+   "contact": 0.0020697719883173704
+  },
+  {
+   "iter": 596,
+   "loss": 0.034654125571250916,
+   "track_rmse_m": 0.012781845405697823,
+   "smooth": 7.717250264249742e-05,
+   "root_smooth": 1.9365245407243492e-07,
+   "selfcoll": 0.00021808201563544571,
+   "contact": 0.0020694935228675604
+  },
+  {
+   "iter": 597,
+   "loss": 0.03463925048708916,
+   "track_rmse_m": 0.01278156042098999,
+   "smooth": 7.713102968409657e-05,
+   "root_smooth": 1.9355115910002496e-07,
+   "selfcoll": 0.00021804944844916463,
+   "contact": 0.00206922204233706
+  },
+  {
+   "iter": 598,
+   "loss": 0.034624096006155014,
+   "track_rmse_m": 0.012781228870153427,
+   "smooth": 7.708922203164548e-05,
+   "root_smooth": 1.934481730359039e-07,
+   "selfcoll": 0.00021801138063892722,
+   "contact": 0.0020689531229436398
+  },
+  {
+   "iter": 599,
+   "loss": 0.034608833491802216,
+   "track_rmse_m": 0.012780903838574886,
+   "smooth": 7.704845484113321e-05,
+   "root_smooth": 1.9334233058998507e-07,
+   "selfcoll": 0.00021798288798891008,
+   "contact": 0.002068678615614772
+  }
+ ]
+}

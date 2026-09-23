@@ -1,0 +1,49 @@
+{
+ "robot": "unitree_h1_2",
+ "dof_actuated": 27,
+ "dof_total_incl_floating_base": 33,
+ "seq": "walk1",
+ "opt_pkl": "../results/fleet_v0/unitree_h1_2/unitree_h1_2_lafan_walk1_pareto_v0_20260721_152540.pkl",
+ "T": 7840,
+ "fd_verification": {
+  "max_abs_err_m": 4.3645501136779785e-05,
+  "n_frames_checked": 5,
+  "n_dofs_checked": 6,
+  "passed": true
+ },
+ "at_q_ik": {
+  "n_frames_total": 7840,
+  "n_frames_valid": 7840,
+  "ratio_mean": 0.903702437877655,
+  "ratio_median": 0.9224487543106079,
+  "ratio_p10": 0.8092007040977478,
+  "ratio_p90": 0.9770305156707764,
+  "ratio_min": 0.3994479179382324,
+  "ratio_max": 0.999086320400238,
+  "min_sval_mean": 0.04388398304581642,
+  "rank_deficient_frame_frac": 0.0,
+  "cond_mean": 65.43793487548828,
+  "high_cond_frame_frac": 0.0
+ },
+ "at_q_opt": {
+  "n_frames_total": 7840,
+  "n_frames_valid": 7840,
+  "ratio_mean": 0.9007803201675415,
+  "ratio_median": 0.919777512550354,
+  "ratio_p10": 0.8025280237197876,
+  "ratio_p90": 0.976398229598999,
+  "ratio_min": 0.4045327305793762,
+  "ratio_max": 0.9989869594573975,
+  "min_sval_mean": 0.044247619807720184,
+  "rank_deficient_frame_frac": 0.0,
+  "cond_mean": 65.10208129882812,
+  "high_cond_frame_frac": 0.0
+ },
+ "tool_frames_used_for_J": [
+  "pelvis",
+  "left_wrist_yaw_link",
+  "right_wrist_yaw_link",
+  "left_ankle_roll_link",
+  "right_ankle_roll_link"
+ ]
+}

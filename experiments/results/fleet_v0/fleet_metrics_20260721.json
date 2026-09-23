@@ -1,0 +1,267 @@
+{
+ "generated": "2026-07-21 14:45:23",
+ "manifest": "/home/xinmiao/code/dancefleet/results/fleet_v0/fleet_manifest_20260721_144444.json",
+ "rows": [
+  {
+   "robot": "unitree_h1",
+   "seq": "walk1",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/dancefleet/results/fleet_v0/unitree_h1/unitree_h1_lafan_walk1_pareto_v0_20260721_144424.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/h1_lafan_walk1.pkl",
+   "skate_cm_s": 8.02,
+   "jerk_mean_rad_s3": 91.8,
+   "root_jerk_m_s3": 11.33,
+   "selfcoll_frame_frac": 0.1218,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.8187050826796021,
+   "track_p50_cm": 0.6322021802796429,
+   "track_p95_cm": 1.9253785417854834,
+   "track_max_cm": 30.196861050594038,
+   "tracking_keypoints": [
+    "pelvis",
+    "left_elbow_link",
+    "right_elbow_link",
+    "left_ankle_link",
+    "right_ankle_link"
+   ]
+  },
+  {
+   "robot": "unitree_h1",
+   "seq": "dance1",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/dancefleet/results/fleet_v0/unitree_h1/unitree_h1_lafan_dance1_pareto_v0_20260721_144426.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/h1_lafan_dance1.pkl",
+   "skate_cm_s": 3.57,
+   "jerk_mean_rad_s3": 197.1,
+   "root_jerk_m_s3": 13.79,
+   "selfcoll_frame_frac": 0.1235,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 1.3123777011022038,
+   "track_p50_cm": 1.0375864220993736,
+   "track_p95_cm": 3.286571587897243,
+   "track_max_cm": 22.346642701786408,
+   "tracking_keypoints": [
+    "pelvis",
+    "left_elbow_link",
+    "right_elbow_link",
+    "left_ankle_link",
+    "right_ankle_link"
+   ]
+  },
+  {
+   "robot": "unitree_h1",
+   "seq": "fight1",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/dancefleet/results/fleet_v0/unitree_h1/unitree_h1_lafan_fight1_pareto_v0_20260721_144428.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/h1_lafan_fight1.pkl",
+   "skate_cm_s": 59.14,
+   "jerk_mean_rad_s3": 140.7,
+   "root_jerk_m_s3": 17.1,
+   "selfcoll_frame_frac": 0.1089,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 1.3178560586481336,
+   "track_p50_cm": 0.8839678617804398,
+   "track_p95_cm": 3.3322846276622595,
+   "track_max_cm": 73.1478862506682,
+   "tracking_keypoints": [
+    "pelvis",
+    "left_elbow_link",
+    "right_elbow_link",
+    "left_ankle_link",
+    "right_ankle_link"
+   ]
+  },
+  {
+   "robot": "unitree_h2",
+   "seq": "walk1",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/dancefleet/results/fleet_v0/unitree_h2/unitree_h2_lafan_walk1_pareto_v0_20260721_144432.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/h2_lafan_walk1.pkl",
+   "skate_cm_s": 6.57,
+   "jerk_mean_rad_s3": 76.4,
+   "root_jerk_m_s3": 13.92,
+   "selfcoll_frame_frac": 0.0024,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.6978372837443206,
+   "track_p50_cm": 0.46259012150482837,
+   "track_p95_cm": 1.8689035367706812,
+   "track_max_cm": 54.38892568928534,
+   "tracking_keypoints": [
+    "pelvis",
+    "left_wrist_yaw_link",
+    "right_wrist_yaw_link",
+    "left_ankle_pitch_link",
+    "right_ankle_pitch_link"
+   ]
+  },
+  {
+   "robot": "unitree_h2",
+   "seq": "dance1",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/dancefleet/results/fleet_v0/unitree_h2/unitree_h2_lafan_dance1_pareto_v0_20260721_144435.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/h2_lafan_dance1.pkl",
+   "skate_cm_s": 2.95,
+   "jerk_mean_rad_s3": 159.1,
+   "root_jerk_m_s3": 16.35,
+   "selfcoll_frame_frac": 0.0385,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.9270641561444259,
+   "track_p50_cm": 0.69907535418458,
+   "track_p95_cm": 2.4490634643236127,
+   "track_max_cm": 36.123823669231385,
+   "tracking_keypoints": [
+    "pelvis",
+    "left_wrist_yaw_link",
+    "right_wrist_yaw_link",
+    "left_ankle_pitch_link",
+    "right_ankle_pitch_link"
+   ]
+  },
+  {
+   "robot": "unitree_h2",
+   "seq": "fight1",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/dancefleet/results/fleet_v0/unitree_h2/unitree_h2_lafan_fight1_pareto_v0_20260721_144437.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/h2_lafan_fight1.pkl",
+   "skate_cm_s": 55.46,
+   "jerk_mean_rad_s3": 117.1,
+   "root_jerk_m_s3": 19.88,
+   "selfcoll_frame_frac": 0.0497,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 1.0498237082596558,
+   "track_p50_cm": 0.5229135984540384,
+   "track_p95_cm": 3.036204751820724,
+   "track_max_cm": 102.90167753686599,
+   "tracking_keypoints": [
+    "pelvis",
+    "left_wrist_yaw_link",
+    "right_wrist_yaw_link",
+    "left_ankle_pitch_link",
+    "right_ankle_pitch_link"
+   ]
+  },
+  {
+   "robot": "pnd_adam",
+   "seq": "walk1",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/dancefleet/results/fleet_v0/pnd_adam/pnd_adam_lafan_walk1_pareto_v0_20260721_144440.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/pnd_adam_lafan_walk1.pkl",
+   "skate_cm_s": 3.92,
+   "jerk_mean_rad_s3": 90.2,
+   "root_jerk_m_s3": 12.64,
+   "selfcoll_frame_frac": 0.0001,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 0.7186079185656664,
+   "track_p50_cm": 0.5726265377326533,
+   "track_p95_cm": 1.6865180067656071,
+   "track_max_cm": 52.99523966753996,
+   "tracking_keypoints": [
+    "pelvis",
+    "wristYawLeft",
+    "wristYawRight",
+    "toeLeft",
+    "toeRight"
+   ]
+  },
+  {
+   "robot": "pnd_adam",
+   "seq": "dance1",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/dancefleet/results/fleet_v0/pnd_adam/pnd_adam_lafan_dance1_pareto_v0_20260721_144442.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/pnd_adam_lafan_dance1.pkl",
+   "skate_cm_s": 3.44,
+   "jerk_mean_rad_s3": 177.6,
+   "root_jerk_m_s3": 15.92,
+   "selfcoll_frame_frac": 0.0015,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 1.0895122779815594,
+   "track_p50_cm": 0.8932357545488219,
+   "track_p95_cm": 2.6629069726314802,
+   "track_max_cm": 36.4623337861944,
+   "tracking_keypoints": [
+    "pelvis",
+    "wristYawLeft",
+    "wristYawRight",
+    "toeLeft",
+    "toeRight"
+   ]
+  },
+  {
+   "robot": "pnd_adam",
+   "seq": "fight1",
+   "preset": "pareto_v0",
+   "pkl": "/home/xinmiao/code/dancefleet/results/fleet_v0/pnd_adam/pnd_adam_lafan_fight1_pareto_v0_20260721_144444.pkl",
+   "reference_pkl": "/home/xinmiao/code/GMR/outputs/pnd_adam_lafan_fight1.pkl",
+   "skate_cm_s": 40.72,
+   "jerk_mean_rad_s3": 135.1,
+   "root_jerk_m_s3": 19.09,
+   "selfcoll_frame_frac": 0.0001,
+   "has_selfcollision_pairs": true,
+   "foot_detection_method": "structural",
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_sanity_warnings": [],
+   "track_mean_cm": 1.1030125542697913,
+   "track_p50_cm": 0.7552711439980655,
+   "track_p95_cm": 2.991958080414767,
+   "track_max_cm": 57.78931617618789,
+   "tracking_keypoints": [
+    "pelvis",
+    "wristYawLeft",
+    "wristYawRight",
+    "toeLeft",
+    "toeRight"
+   ]
+  }
+ ]
+}

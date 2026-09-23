@@ -1,0 +1,30 @@
+{
+ "keypoints": [
+  "pelvis",
+  "left_wrist_yaw_link",
+  "right_wrist_yaw_link",
+  "left_ankle_roll_link",
+  "right_ankle_roll_link"
+ ],
+ "keypoint_source": "explicit",
+ "n_keypoints": 5,
+ "n_frames_compared": 3944,
+ "candidate_frames": 3944,
+ "reference_frames": 3944,
+ "frame_count_mismatch": false,
+ "mean_cm": 1.75213150730363,
+ "p50_cm": 1.3540176185847186,
+ "p95_cm": 4.750649257602838,
+ "max_cm": 21.842661148654045,
+ "per_keypoint_mean_cm": {
+  "pelvis": 1.1478331206546892,
+  "left_wrist_yaw_link": 2.152465486329776,
+  "right_wrist_yaw_link": 2.192677964185457,
+  "left_ankle_roll_link": 1.6927232408290678,
+  "right_ankle_roll_link": 1.5749577245191602
+ },
+ "robot": "unitree_g1",
+ "candidate_pkl": "/home/xinmiao/code/dancefleet/results/wp2_v0/g1_lafan_dance1_wp2_main_20260721_124800.pkl",
+ "reference_pkl": "/home/xinmiao/code/GMR/outputs/g1_lafan_dance1_stage.pkl",
+ "generated": "2026-07-21 13:08:35"
+}

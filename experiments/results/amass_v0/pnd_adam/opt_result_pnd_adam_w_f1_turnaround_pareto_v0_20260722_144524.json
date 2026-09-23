@@ -1,0 +1,74 @@
+{
+ "robot": "pnd_adam",
+ "seq": "w_f1_turnaround",
+ "preset": "pareto_v0",
+ "pkl_out": "/home/xinmiao/code/dancefleet/curobo/../results/amass_v0/pnd_adam/pnd_adam_amass_w_f1_turnaround_pareto_v0_20260722_144524.pkl",
+ "reference_pkl": "/home/xinmiao/code/GMR/outputs/pnd_adam_amass_w_f1_turnaround.pkl",
+ "T": 318,
+ "n_iters": 600,
+ "wall_time_s": 1.9553709030151367,
+ "mean_track_err_mm": 7.914338912814855,
+ "max_track_err_mm": 226.39290988445282,
+ "jerk_q_before": 0.0006078175501897931,
+ "jerk_q_after": 3.061572715523653e-05,
+ "jerk_root_before": 8.693131348991301e-06,
+ "jerk_root_after": 1.6540410285870166e-07,
+ "selfcoll_frames_before": 0,
+ "selfcoll_frames_after": 0,
+ "weights": {
+  "tracking": 30.0,
+  "smooth": 100.0,
+  "selfcoll": 7.5,
+  "contact": 0.5,
+  "root_smooth": 100000.0,
+  "use_toe_contact": true,
+  "tracking_huber_delta": 0.0
+ },
+ "history_tail": [
+  {
+   "iter": 595,
+   "loss": 0.030331719666719437,
+   "track_rmse_m": 0.01705501601099968,
+   "smooth": 3.062454561586492e-05,
+   "root_smooth": 1.6569248373343726e-07,
+   "selfcoll": 0.0,
+   "contact": 0.003947622608393431
+  },
+  {
+   "iter": 596,
+   "loss": 0.030326606705784798,
+   "track_rmse_m": 0.017055416479706764,
+   "smooth": 3.062277028220706e-05,
+   "root_smooth": 1.6563777194278373e-07,
+   "selfcoll": 0.0,
+   "contact": 0.003947872668504715
+  },
+  {
+   "iter": 597,
+   "loss": 0.030320819467306137,
+   "track_rmse_m": 0.017055824398994446,
+   "smooth": 3.062100222450681e-05,
+   "root_smooth": 1.655764236829782e-07,
+   "selfcoll": 0.0,
+   "contact": 0.00394808454439044
+  },
+  {
+   "iter": 598,
+   "loss": 0.030315784737467766,
+   "track_rmse_m": 0.017056234180927277,
+   "smooth": 3.061923052882776e-05,
+   "root_smooth": 1.6552256454360759e-07,
+   "selfcoll": 1.9776794091264094e-10,
+   "contact": 0.0039483001455664635
+  },
+  {
+   "iter": 599,
+   "loss": 0.03031000681221485,
+   "track_rmse_m": 0.017056647688150406,
+   "smooth": 3.061749157495797e-05,
+   "root_smooth": 1.6546128733807564e-07,
+   "selfcoll": 0.0,
+   "contact": 0.003948505502194166
+  }
+ ]
+}

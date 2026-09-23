@@ -1,0 +1,74 @@
+{
+ "dance": "fight1",
+ "k": 0.0,
+ "tag": "k0p0",
+ "pkl_out": "/home/xinmiao/code/dancefleet/results/pareto_v0/fight1/g1_lafan_fight1_pareto_k0p0_20260721_133523.pkl",
+ "reference_pkl": "/home/xinmiao/code/GMR/outputs/g1_lafan_fight1_stage.pkl",
+ "T": 7347,
+ "n_iters": 600,
+ "wall_time_s": 2.3130950927734375,
+ "mean_track_err_mm": 2.168013914342737,
+ "max_track_err_mm": 108.47630351781845,
+ "jerk_q_before": 0.0073417616076767445,
+ "jerk_q_after": 0.010715393349528313,
+ "jerk_root_before": 4.296310362406075e-05,
+ "jerk_root_after": 5.397203040047316e-07,
+ "selfcoll_frames_before": 2917,
+ "selfcoll_frames_after": 2926,
+ "weights": {
+  "tracking": 30.0,
+  "smooth": 0.0,
+  "selfcoll": 0.0,
+  "contact": 0.0,
+  "root_smooth": 100000.0,
+  "use_toe_contact": true,
+  "tracking_huber_delta": 0.0
+ },
+ "history_tail": [
+  {
+   "iter": 595,
+   "loss": 0.05523219332098961,
+   "track_rmse_m": 0.005808655638247728,
+   "smooth": 0.010709534399211407,
+   "root_smooth": 5.4219981393544e-07,
+   "selfcoll": 0.00015351330512203276,
+   "contact": 0.1851140707731247
+  },
+  {
+   "iter": 596,
+   "loss": 0.05518354848027229,
+   "track_rmse_m": 0.0058112009428441525,
+   "smooth": 0.010710704140365124,
+   "root_smooth": 5.41704480383487e-07,
+   "selfcoll": 0.0001535149203846231,
+   "contact": 0.18512284755706787
+  },
+  {
+   "iter": 597,
+   "loss": 0.055134888738393784,
+   "track_rmse_m": 0.005813747178763151,
+   "smooth": 0.01071187574416399,
+   "root_smooth": 5.412089763012773e-07,
+   "selfcoll": 0.0001535164046799764,
+   "contact": 0.18513163924217224
+  },
+  {
+   "iter": 598,
+   "loss": 0.05508601292967796,
+   "track_rmse_m": 0.00581629341468215,
+   "smooth": 0.010713047347962856,
+   "root_smooth": 5.407113690125698e-07,
+   "selfcoll": 0.0001535180927021429,
+   "contact": 0.1851404756307602
+  },
+  {
+   "iter": 599,
+   "loss": 0.055037349462509155,
+   "track_rmse_m": 0.0058188410475850105,
+   "smooth": 0.010714218951761723,
+   "root_smooth": 5.402158080869413e-07,
+   "selfcoll": 0.0001535196352051571,
+   "contact": 0.1851491928100586
+  }
+ ]
+}

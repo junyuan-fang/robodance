@@ -1,0 +1,215 @@
+{
+ "dance": "lafan_dance2",
+ "generated": "2026-07-21 13:01:32",
+ "config": {
+  "fps": 30.0,
+  "contact_margin_m": 0.02,
+  "baseline": "B3 Butterworth(6Hz)+foot-lock"
+ },
+ "rows": [
+  {
+   "robot": "unitree_g1",
+   "frames": 6771,
+   "foot_bodies": [
+    "left_toe_link",
+    "right_toe_link"
+   ],
+   "foot_detection_method": "structural",
+   "foot_sanity_warnings": [],
+   "floor_z_assumed": 0.1038,
+   "skate_cm_s": 15.4,
+   "skate_m_min": 7.744,
+   "jerk_mean_rad_s3": 598.4,
+   "root_jerk_m_s3": 45.97,
+   "selfcoll_frame_frac": 0.1434,
+   "has_selfcollision_pairs": true
+  },
+  {
+   "robot": "agibot_x2",
+   "frames": 6771,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "foot_sanity_warnings": [],
+   "floor_z_assumed": 0.0723,
+   "skate_cm_s": 9.66,
+   "skate_m_min": 3.432,
+   "jerk_mean_rad_s3": 468.4,
+   "root_jerk_m_s3": 52.62,
+   "selfcoll_frame_frac": 0.5029,
+   "has_selfcollision_pairs": true
+  },
+  {
+   "robot": "unitree_h1",
+   "frames": 6771,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "foot_sanity_warnings": [],
+   "floor_z_assumed": -0.1201,
+   "skate_cm_s": 21.61,
+   "skate_m_min": 2.848,
+   "jerk_mean_rad_s3": 493.3,
+   "root_jerk_m_s3": 67.07,
+   "selfcoll_frame_frac": 0.0764,
+   "has_selfcollision_pairs": true
+  },
+  {
+   "robot": "tienkung",
+   "frames": 6771,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "foot_sanity_warnings": [],
+   "floor_z_assumed": -0.0765,
+   "skate_cm_s": 17.89,
+   "skate_m_min": 2.163,
+   "jerk_mean_rad_s3": 537.7,
+   "root_jerk_m_s3": 59.05,
+   "selfcoll_frame_frac": 0.0824,
+   "has_selfcollision_pairs": true
+  },
+  {
+   "robot": "kuavo",
+   "frames": 6771,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "foot_sanity_warnings": [],
+   "floor_z_assumed": -0.1373,
+   "skate_cm_s": 20.52,
+   "skate_m_min": 2.622,
+   "jerk_mean_rad_s3": 470.2,
+   "root_jerk_m_s3": 70.38,
+   "selfcoll_frame_frac": 0.0798,
+   "has_selfcollision_pairs": true
+  },
+  {
+   "robot": "pm01",
+   "frames": 6771,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "foot_sanity_warnings": [],
+   "floor_z_assumed": 0.0259,
+   "skate_cm_s": 21.68,
+   "skate_m_min": 3.257,
+   "jerk_mean_rad_s3": 491.5,
+   "root_jerk_m_s3": 57.88,
+   "selfcoll_frame_frac": 0.2564,
+   "has_selfcollision_pairs": true
+  },
+  {
+   "robot": "noetix_n2",
+   "frames": 6771,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "foot_sanity_warnings": [],
+   "floor_z_assumed": 0.0443,
+   "skate_cm_s": 8.01,
+   "skate_m_min": 2.396,
+   "jerk_mean_rad_s3": 545.8,
+   "root_jerk_m_s3": 41.29,
+   "selfcoll_frame_frac": 0.1565,
+   "has_selfcollision_pairs": true
+  },
+  {
+   "robot": "unitree_h2",
+   "frames": 6771,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "foot_sanity_warnings": [],
+   "floor_z_assumed": -0.1843,
+   "skate_cm_s": 19.5,
+   "skate_m_min": 2.15,
+   "jerk_mean_rad_s3": 463.0,
+   "root_jerk_m_s3": 75.12,
+   "selfcoll_frame_frac": 0.1257,
+   "has_selfcollision_pairs": true
+  },
+  {
+   "robot": "booster_t1",
+   "frames": 6771,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "foot_sanity_warnings": [],
+   "floor_z_assumed": 0.0575,
+   "skate_cm_s": 9.23,
+   "skate_m_min": 2.807,
+   "jerk_mean_rad_s3": 470.7,
+   "root_jerk_m_s3": 44.3,
+   "selfcoll_frame_frac": 0.8195,
+   "has_selfcollision_pairs": true
+  },
+  {
+   "robot": "limx_oli",
+   "frames": 6771,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "foot_sanity_warnings": [],
+   "floor_z_assumed": -0.1404,
+   "skate_cm_s": 20.41,
+   "skate_m_min": 2.599,
+   "jerk_mean_rad_s3": 466.4,
+   "root_jerk_m_s3": 72.93,
+   "selfcoll_frame_frac": 0.0604,
+   "has_selfcollision_pairs": true
+  },
+  {
+   "robot": "pnd_adam",
+   "frames": 6771,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "foot_sanity_warnings": [],
+   "floor_z_assumed": -0.1459,
+   "skate_cm_s": 15.51,
+   "skate_m_min": 1.927,
+   "jerk_mean_rad_s3": 496.3,
+   "root_jerk_m_s3": 73.53,
+   "selfcoll_frame_frac": 0.0,
+   "has_selfcollision_pairs": true
+  },
+  {
+   "robot": "unitree_h1_2",
+   "frames": 6771,
+   "foot_bodies": [
+    "left_foot_end_link",
+    "right_foot_end_link"
+   ],
+   "foot_detection_method": "structural",
+   "foot_sanity_warnings": [],
+   "floor_z_assumed": -0.0865,
+   "skate_cm_s": 21.61,
+   "skate_m_min": 2.843,
+   "jerk_mean_rad_s3": 565.5,
+   "root_jerk_m_s3": 66.14,
+   "selfcoll_frame_frac": 0.0128,
+   "has_selfcollision_pairs": true
+  }
+ ]
+}

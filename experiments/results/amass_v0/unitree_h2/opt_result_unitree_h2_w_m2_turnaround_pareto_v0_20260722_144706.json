@@ -1,0 +1,74 @@
+{
+ "robot": "unitree_h2",
+ "seq": "w_m2_turnaround",
+ "preset": "pareto_v0",
+ "pkl_out": "/home/xinmiao/code/dancefleet/curobo/../results/amass_v0/unitree_h2/unitree_h2_amass_w_m2_turnaround_pareto_v0_20260722_144706.pkl",
+ "reference_pkl": "/home/xinmiao/code/GMR/outputs/h2_amass_w_m2_turnaround.pkl",
+ "T": 225,
+ "n_iters": 600,
+ "wall_time_s": 2.0658881664276123,
+ "mean_track_err_mm": 5.9425014071166515,
+ "max_track_err_mm": 79.93568480014801,
+ "jerk_q_before": 0.0011020132806152105,
+ "jerk_q_after": 1.6540954675292596e-05,
+ "jerk_root_before": 2.8712984203593805e-05,
+ "jerk_root_after": 5.150803872311371e-07,
+ "selfcoll_frames_before": 13,
+ "selfcoll_frames_after": 2,
+ "weights": {
+  "tracking": 30.0,
+  "smooth": 100.0,
+  "selfcoll": 7.5,
+  "contact": 0.5,
+  "root_smooth": 100000.0,
+  "use_toe_contact": true,
+  "tracking_huber_delta": 0.0
+ },
+ "history_tail": [
+  {
+   "iter": 595,
+   "loss": 0.05621626600623131,
+   "track_rmse_m": 0.009728369303047657,
+   "smooth": 1.6560221411054954e-05,
+   "root_smooth": 5.167220251678373e-07,
+   "selfcoll": 0.0,
+   "contact": 9.761336696101353e-05
+  },
+  {
+   "iter": 596,
+   "loss": 0.056183960288763046,
+   "track_rmse_m": 0.009729733690619469,
+   "smooth": 1.655715641390998e-05,
+   "root_smooth": 5.163939249541727e-07,
+   "selfcoll": 0.0,
+   "contact": 9.76381343207322e-05
+  },
+  {
+   "iter": 597,
+   "loss": 0.05615147575736046,
+   "track_rmse_m": 0.00973101332783699,
+   "smooth": 1.6552819943171926e-05,
+   "root_smooth": 5.160659952707647e-07,
+   "selfcoll": 0.0,
+   "contact": 9.763133857632056e-05
+  },
+  {
+   "iter": 598,
+   "loss": 0.056118760257959366,
+   "track_rmse_m": 0.009732193313539028,
+   "smooth": 1.654864172451198e-05,
+   "root_smooth": 5.157360760676966e-07,
+   "selfcoll": 0.0,
+   "contact": 9.763918933458626e-05
+  },
+  {
+   "iter": 599,
+   "loss": 0.05608585104346275,
+   "track_rmse_m": 0.009733295999467373,
+   "smooth": 1.65448545885738e-05,
+   "root_smooth": 5.154042241883872e-07,
+   "selfcoll": 0.0,
+   "contact": 9.766253060661256e-05
+  }
+ ]
+}

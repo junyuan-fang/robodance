@@ -1,0 +1,72 @@
+{
+ "dance": "walk1",
+ "preset": "full",
+ "pkl_out": "/home/xinmiao/code/dancefleet/results/wp2_v1/g1_lafan_walk1_wp2_full_20260721_131933.pkl",
+ "T": 7840,
+ "n_iters": 600,
+ "wall_time_s": 2.585890054702759,
+ "mean_track_err_mm": 12.031096685677767,
+ "max_track_err_mm": 414.45040702819824,
+ "jerk_q_before": 0.0010494183516129851,
+ "jerk_q_after": 2.1982763428241014e-05,
+ "jerk_root_before": 7.078162525431253e-06,
+ "jerk_root_after": 2.1133061522959906e-07,
+ "selfcoll_frames_before": 811,
+ "selfcoll_frames_after": 548,
+ "weights": {
+  "tracking": 30.0,
+  "smooth": 2000.0,
+  "selfcoll": 150.0,
+  "contact": 10.0,
+  "root_smooth": 100000.0,
+  "use_toe_contact": true,
+  "tracking_huber_delta": 0.0
+ },
+ "history_tail": [
+  {
+   "iter": 595,
+   "loss": 0.07817786186933517,
+   "track_rmse_m": 0.01847922056913376,
+   "smooth": 2.2061809431761503e-05,
+   "root_smooth": 2.1214218293152953e-07,
+   "selfcoll": 6.456826667999849e-06,
+   "contact": 0.0001627047167858109
+  },
+  {
+   "iter": 596,
+   "loss": 0.07813050597906113,
+   "track_rmse_m": 0.018481425940990448,
+   "smooth": 2.2046000594855286e-05,
+   "root_smooth": 2.119810034173497e-07,
+   "selfcoll": 6.456222308770521e-06,
+   "contact": 0.00016250828048214316
+  },
+  {
+   "iter": 597,
+   "loss": 0.07808269560337067,
+   "track_rmse_m": 0.01848362572491169,
+   "smooth": 2.203004260081798e-05,
+   "root_smooth": 2.1181728016017587e-07,
+   "selfcoll": 6.456417850131402e-06,
+   "contact": 0.00016230862820520997
+  },
+  {
+   "iter": 598,
+   "loss": 0.07803558558225632,
+   "track_rmse_m": 0.018485838547348976,
+   "smooth": 2.201432471338194e-05,
+   "root_smooth": 2.1165527641642257e-07,
+   "selfcoll": 6.456655682995915e-06,
+   "contact": 0.0001621116098249331
+  },
+  {
+   "iter": 599,
+   "loss": 0.07798834145069122,
+   "track_rmse_m": 0.018488069996237755,
+   "smooth": 2.199866867158562e-05,
+   "root_smooth": 2.114932158292504e-07,
+   "selfcoll": 6.455079983425094e-06,
+   "contact": 0.00016191571194212884
+  }
+ ]
+}

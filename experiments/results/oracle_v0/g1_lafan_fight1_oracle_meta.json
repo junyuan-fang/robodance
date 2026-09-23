@@ -1,0 +1,17 @@
+{
+  "robot": "unitree_g1",
+  "seq": "fight1",
+  "n_iter": 150,
+  "lr": 0.005,
+  "w_track": 20.0,
+  "w_smooth": 5.0,
+  "w_fric": 0.0,
+  "w_uni": 1.0,
+  "w_zmp": 0.3,
+  "mu": 0.6,
+  "T": 7347,
+  "final_Ldyn": 146.1290173512485,
+  "init_Ldyn": 671.7283580268679,
+  "track_vs_kin_cm": 0.5043648677593219,
+  "wall_s": 45.701170444488525
+}

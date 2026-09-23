@@ -1,0 +1,290 @@
+[
+  {
+    "robot": "unitree_g1",
+    "seq": "walk1",
+    "scored": {
+      "baseline": {
+        "friction_slip_frac": 0.009315977539561001,
+        "mu_req_p95": 0.434412277677668,
+        "reqGRF_over_BW_p95": 1.309102602227363,
+        "unilaterality_violation_frac": 0.0,
+        "zmp_out_of_support_frac": 0.155014034192396,
+        "zmp_dist_out_p95_cm": 6.465721994268471,
+        "joint_jerk_rms": 874.6576190433309,
+        "root_jerk_rms": 71.83299198297665
+      },
+      "kinematic": {
+        "friction_slip_frac": 0.008555740007661856,
+        "mu_req_p95": 0.41162117783000646,
+        "reqGRF_over_BW_p95": 1.209536885025823,
+        "unilaterality_violation_frac": 0.0005104645227156713,
+        "zmp_out_of_support_frac": 0.09300842051543762,
+        "zmp_dist_out_p95_cm": 3.1215690117354105,
+        "joint_jerk_rms": 151.3886363572744,
+        "root_jerk_rms": 12.422188549438275
+      },
+      "oracle": {
+        "friction_slip_frac": 0.00102262559120542,
+        "mu_req_p95": 0.35004182954321117,
+        "reqGRF_over_BW_p95": 1.2257058152665437,
+        "unilaterality_violation_frac": 0.0016590096988259315,
+        "zmp_out_of_support_frac": 0.044781832100025516,
+        "zmp_dist_out_p95_cm": 0.0,
+        "joint_jerk_rms": 116.84847388033536,
+        "root_jerk_rms": 57.23818511349026
+      }
+    },
+    "fidelity": {
+      "oracle_kp_dev_mean_cm": 0.307748486476408,
+      "oracle_pelvis_dev_mean_cm": 0.32431858858759793,
+      "oracle_kp_dev_p95_cm": 0.7127472237284218
+    },
+    "pct_captured_kinematically": {
+      "friction_slip_frac": 0.09166830693226351,
+      "zmp_out_of_support_frac": 0.5624999999999999,
+      "mu_req_p95": 0.2701313119890099,
+      "zmp_dist_out_p95_cm": 0.5172126153115584,
+      "reqGRF_over_BW_p95": 1.1938795345714812
+    }
+  },
+  {
+    "robot": "unitree_g1",
+    "seq": "dance1",
+    "scored": {
+      "baseline": {
+        "friction_slip_frac": 0.11889542316543084,
+        "mu_req_p95": 1.0020980178454537,
+        "reqGRF_over_BW_p95": 1.5721483432400323,
+        "unilaterality_violation_frac": 0.006598984771573604,
+        "zmp_out_of_support_frac": 0.49746321664129883,
+        "zmp_dist_out_p95_cm": 153.82233298981177,
+        "joint_jerk_rms": 4311.024431186918,
+        "root_jerk_rms": 174.9379103030898
+      },
+      "kinematic": {
+        "friction_slip_frac": 0.04296974319857615,
+        "mu_req_p95": 0.5631716501638624,
+        "reqGRF_over_BW_p95": 1.3555314784456105,
+        "unilaterality_violation_frac": 0.0015228426395939086,
+        "zmp_out_of_support_frac": 0.358701166920345,
+        "zmp_dist_out_p95_cm": 34.08697872291215,
+        "joint_jerk_rms": 311.82473689928497,
+        "root_jerk_rms": 15.85712301093019
+      },
+      "oracle": {
+        "friction_slip_frac": 0.005085176709890669,
+        "mu_req_p95": 0.2832921947310648,
+        "reqGRF_over_BW_p95": 1.3669119252538997,
+        "unilaterality_violation_frac": 0.0017766497461928934,
+        "zmp_out_of_support_frac": 0.09030948756976154,
+        "zmp_dist_out_p95_cm": 2.5089910771761357,
+        "joint_jerk_rms": 227.83807920131412,
+        "root_jerk_rms": 69.43948311107276
+      }
+    },
+    "fidelity": {
+      "oracle_kp_dev_mean_cm": 0.6532838997309192,
+      "oracle_pelvis_dev_mean_cm": 0.6315396710525313,
+      "oracle_kp_dev_p95_cm": 1.5866182397377595
+    },
+    "pct_captured_kinematically": {
+      "friction_slip_frac": 0.667125169582292,
+      "zmp_out_of_support_frac": 0.3408099688473521,
+      "mu_req_p95": 0.6106327377536307,
+      "zmp_dist_out_p95_cm": 0.7913073146982088,
+      "reqGRF_over_BW_p95": 1.0554504260011892
+    }
+  },
+  {
+    "robot": "unitree_g1",
+    "seq": "fight1",
+    "scored": {
+      "baseline": {
+        "friction_slip_frac": 0.07922149122807018,
+        "mu_req_p95": 0.7323154818033495,
+        "reqGRF_over_BW_p95": 1.7035408165944321,
+        "unilaterality_violation_frac": 0.005311180716328476,
+        "zmp_out_of_support_frac": 0.3409121851599728,
+        "zmp_dist_out_p95_cm": 87.56987705420404,
+        "joint_jerk_rms": 2313.470171390783,
+        "root_jerk_rms": 176.9749432676882
+      },
+      "kinematic": {
+        "friction_slip_frac": 0.039328144203195414,
+        "mu_req_p95": 0.5527702206823794,
+        "reqGRF_over_BW_p95": 1.471989192919873,
+        "unilaterality_violation_frac": 0.0019065776930409914,
+        "zmp_out_of_support_frac": 0.22845473110959835,
+        "zmp_dist_out_p95_cm": 22.88667221527359,
+        "joint_jerk_rms": 228.26913793513972,
+        "root_jerk_rms": 19.89904222001974
+      },
+      "oracle": {
+        "friction_slip_frac": 0.01161519540858158,
+        "mu_req_p95": 0.40816517023022236,
+        "reqGRF_over_BW_p95": 1.4866401405120437,
+        "unilaterality_violation_frac": 0.0029960506604929864,
+        "zmp_out_of_support_frac": 0.07079646017699115,
+        "zmp_dist_out_p95_cm": 2.4425842586570714,
+        "joint_jerk_rms": 165.89324694858783,
+        "root_jerk_rms": 99.34431687748216
+      }
+    },
+    "fidelity": {
+      "oracle_kp_dev_mean_cm": 0.5048437678698253,
+      "oracle_pelvis_dev_mean_cm": 0.4852906767019659,
+      "oracle_kp_dev_p95_cm": 1.236507671073537
+    },
+    "pct_captured_kinematically": {
+      "friction_slip_frac": 0.5900833131191144,
+      "zmp_out_of_support_frac": 0.4163306451612904,
+      "mu_req_p95": 0.5538950749410753,
+      "zmp_dist_out_p95_cm": 0.7598409712650236,
+      "reqGRF_over_BW_p95": 1.0675468046333139
+    }
+  },
+  {
+    "robot": "unitree_h1",
+    "seq": "walk1",
+    "scored": {
+      "baseline": {
+        "friction_slip_frac": 0.12475884244372991,
+        "mu_req_p95": 0.9220286124784483,
+        "reqGRF_over_BW_p95": 1.1000891867843052,
+        "unilaterality_violation_frac": 0.8010464522715671,
+        "zmp_out_of_support_frac": 0.9672110232202092,
+        "zmp_dist_out_p95_cm": 87.07253813745304,
+        "joint_jerk_rms": 870.2532660770098,
+        "root_jerk_rms": 99.78989851828665
+      },
+      "kinematic": {
+        "friction_slip_frac": 0.06286080821039128,
+        "mu_req_p95": 0.6373169663475177,
+        "reqGRF_over_BW_p95": 1.1829947295771182,
+        "unilaterality_violation_frac": 0.8006636038795304,
+        "zmp_out_of_support_frac": 0.9698902781321765,
+        "zmp_dist_out_p95_cm": 63.78475971639932,
+        "joint_jerk_rms": 145.6773152130592,
+        "root_jerk_rms": 15.778379456614243
+      },
+      "oracle": {
+        "friction_slip_frac": 0.05669737774627923,
+        "mu_req_p95": 0.6573928278507533,
+        "reqGRF_over_BW_p95": 1.1547454855329264,
+        "unilaterality_violation_frac": 0.8194231750893313,
+        "zmp_out_of_support_frac": 0.9656800204133708,
+        "zmp_dist_out_p95_cm": 59.97663630133708,
+        "joint_jerk_rms": 118.87631753834279,
+        "root_jerk_rms": 24.05300137877274
+      }
+    },
+    "fidelity": {
+      "oracle_kp_dev_mean_cm": 0.2879192029020793,
+      "oracle_pelvis_dev_mean_cm": 0.4268123796186651,
+      "oracle_kp_dev_p95_cm": 0.6586011876086463
+    },
+    "pct_captured_kinematically": {
+      "friction_slip_frac": 0.9094431703532984,
+      "zmp_out_of_support_frac": -1.7499999999999638,
+      "mu_req_p95": 1.07586223280982,
+      "zmp_dist_out_p95_cm": 0.8594575874206033,
+      "reqGRF_over_BW_p95": 1.516852488934852
+    }
+  },
+  {
+    "robot": "unitree_h1",
+    "seq": "dance1",
+    "scored": {
+      "baseline": {
+        "friction_slip_frac": 0.23401493021746186,
+        "mu_req_p95": 1.8740130117890819,
+        "reqGRF_over_BW_p95": 1.7487520829488792,
+        "unilaterality_violation_frac": 0.2152284263959391,
+        "zmp_out_of_support_frac": 0.9817351598173516,
+        "zmp_dist_out_p95_cm": 458.46465789713847,
+        "joint_jerk_rms": 4036.003282662205,
+        "root_jerk_rms": 274.9075120752407
+      },
+      "kinematic": {
+        "friction_slip_frac": 0.05154965211891208,
+        "mu_req_p95": 0.6039755755291357,
+        "reqGRF_over_BW_p95": 1.4015538197973938,
+        "unilaterality_violation_frac": 0.19746192893401016,
+        "zmp_out_of_support_frac": 0.9888381532217149,
+        "zmp_dist_out_p95_cm": 83.34349930122508,
+        "joint_jerk_rms": 315.26098493140825,
+        "root_jerk_rms": 20.587225136980237
+      },
+      "oracle": {
+        "friction_slip_frac": 0.018412698412698412,
+        "mu_req_p95": 0.39256874543584525,
+        "reqGRF_over_BW_p95": 1.395598563683011,
+        "unilaterality_violation_frac": 0.20025380710659899,
+        "zmp_out_of_support_frac": 0.9918822932521563,
+        "zmp_dist_out_p95_cm": 72.6328971648377,
+        "joint_jerk_rms": 233.36369400978612,
+        "root_jerk_rms": 39.5154500665856
+      }
+    },
+    "fidelity": {
+      "oracle_kp_dev_mean_cm": 0.5965565905516502,
+      "oracle_pelvis_dev_mean_cm": 0.7259130936529616,
+      "oracle_kp_dev_p95_cm": 1.498626421701574
+    },
+    "pct_captured_kinematically": {
+      "friction_slip_frac": 0.8463051452258596,
+      "zmp_out_of_support_frac": 0.7,
+      "mu_req_p95": 0.8572968049525784,
+      "zmp_dist_out_p95_cm": 0.9722402268904485,
+      "reqGRF_over_BW_p95": 0.9831369198110712
+    }
+  },
+  {
+    "robot": "unitree_h1",
+    "seq": "fight1",
+    "scored": {
+      "baseline": {
+        "friction_slip_frac": 0.17762623802565353,
+        "mu_req_p95": 1.4354311612054802,
+        "reqGRF_over_BW_p95": 1.8771915681691531,
+        "unilaterality_violation_frac": 0.1562031867084298,
+        "zmp_out_of_support_frac": 0.9759019741320626,
+        "zmp_dist_out_p95_cm": 378.4694523537748,
+        "joint_jerk_rms": 2238.895881647819,
+        "root_jerk_rms": 236.73042627788251
+      },
+      "kinematic": {
+        "friction_slip_frac": 0.0380952380952381,
+        "mu_req_p95": 0.5542286106943725,
+        "reqGRF_over_BW_p95": 1.5413926192591665,
+        "unilaterality_violation_frac": 0.14163148576875936,
+        "zmp_out_of_support_frac": 0.9763104152484684,
+        "zmp_dist_out_p95_cm": 78.40800774161617,
+        "joint_jerk_rms": 250.38909919437802,
+        "root_jerk_rms": 25.770060881977777
+      },
+      "oracle": {
+        "friction_slip_frac": 0.03151495760678291,
+        "mu_req_p95": 0.5220762326639898,
+        "reqGRF_over_BW_p95": 1.537615936880776,
+        "unilaterality_violation_frac": 0.14775977121067682,
+        "zmp_out_of_support_frac": 0.9801225323349217,
+        "zmp_dist_out_p95_cm": 72.82390716305775,
+        "joint_jerk_rms": 179.17383986224047,
+        "root_jerk_rms": 50.83872112910084
+      }
+    },
+    "fidelity": {
+      "oracle_kp_dev_mean_cm": 0.47545103871596106,
+      "oracle_pelvis_dev_mean_cm": 0.6690620112833972,
+      "oracle_kp_dev_p95_cm": 1.260100953429771
+    },
+    "pct_captured_kinematically": {
+      "friction_slip_frac": 0.9549639119608637,
+      "zmp_out_of_support_frac": 0.09677419354840747,
+      "mu_req_p95": 0.964797498731708,
+      "zmp_dist_out_p95_cm": 0.981730142426666,
+      "reqGRF_over_BW_p95": 0.9888782290882846
+    }
+  }
+]
